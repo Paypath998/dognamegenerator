@@ -1,6 +1,6 @@
 # DogNameGen
 
-DogNameGen is a warm, illustration-led dog name discovery website for `dognamegenerator.online`. It provides free browser-based naming tools, curated name meanings, filters, favorites, and original naming guidance for dog owners.
+DogNameGen is a warm, illustration-led dog name discovery website for `dognamegenerator.online`. The planned browser-based tools use curated names, filters, favorites, and original naming guidance for dog owners.
 
 ## Author
 
@@ -34,9 +34,14 @@ Open `http://localhost:3000`.
 Before deployment, run:
 
 ```powershell
+npm test
 npm run lint
 npm run build
 ```
+
+## Name database
+
+The versioned `data/names.v1.json` file contains 600 unique records for the client-side generator. Each record includes gender, life stage, size, personality, style, and a short meaning. Popularity ranks remain `null` until verified source data is available; no ranking values are fabricated.
 
 ## Build principles
 
@@ -49,7 +54,7 @@ npm run build
 
 ## Assets and licences
 
-The paw mark and site icons in this foundation are original, simple vector artwork created for this project; they use no third-party images or fonts. Licence details for illustrations and sound clips must be recorded here before those assets are added. AI-generated or licence-free assets only may be used, and all copied or external assets require a clear source and licence.
+The paw mark, site icons, homepage dog artwork, and dog-card illustrations are original vector artwork created for this project; they use no third-party images or fonts. `public/sounds/happy-dog-yip.wav` is a short original synthesized sound created for this project and contains no third-party recording. The sound is loaded only after the user generates names while sound is enabled; it is off by default. No external asset licences apply.
 
 ## Deployment
 

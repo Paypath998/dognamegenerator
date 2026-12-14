@@ -27,24 +27,24 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 
 ## Batch 2 - Names and generator logic
 
-- [ ] Create a versioned local JSON name database with at least 600 curated entries.
-- [ ] Include name, meaning, gender, stage, size, personality, style, popularity rank, and one-line meaning for each entry.
-- [ ] Balance every filter combination for at least 18 eligible names.
-- [ ] Generate six names per click from the selected filters.
-- [ ] Prevent repeats across regeneration until the filtered pool is exhausted.
-- [ ] Implement favorites persistence, copy, and share behavior with localStorage.
+- [x] Create a versioned local JSON name database with at least 600 curated entries.
+- [x] Include name, meaning, gender, stage, size, personality, style, popularity rank, and one-line meaning for each entry.
+- [x] Balance every filter combination for at least 18 eligible names.
+- [x] Generate six names per click from the selected filters.
+- [x] Prevent repeats across regeneration until the filtered pool is exhausted.
+- [x] Implement favorites persistence, copy, and share behavior with localStorage.
 
 **Done when:** filters return correct results, sets do not repeat early, and favorites work across refreshes.
 
 ## Batch 3 - Homepage hero tool
 
-- [ ] Put the usable generator tool in the hero above the fold.
-- [ ] Add the animated moving dog illustration.
-- [ ] Add floating name chips and paw/heart shapes.
-- [ ] Add the rotating dog-card strip with hover and touch pause behavior.
-- [ ] Add the Generate Names, Regenerate, favorite, copy, mute, and favorites interactions.
-- [ ] Play a short happy-dog sound only after a user action.
-- [ ] Make the mobile generate action visible and full-width while preserving 44px tap targets.
+- [x] Put the usable generator tool in the hero above the fold.
+- [x] Add the animated moving dog illustration.
+- [x] Add floating name chips and paw/heart shapes.
+- [x] Add the rotating dog-card strip with hover and touch pause behavior.
+- [x] Add the Generate Names, Regenerate, favorite, copy, mute, and favorites interactions.
+- [x] Play a short happy-dog sound only after a user action.
+- [x] Make the mobile generate action visible and full-width while preserving 44px tap targets.
 
 **Done when:** the tool is usable above the fold on mobile and the hero interaction passes visual and behavior testing.
 

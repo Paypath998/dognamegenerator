@@ -1,0 +1,456 @@
+"use client";
+
+import { useRef, useState, useSyncExternalStore } from "react";
+import {
+  DOG_SIZES,
+  NAME_STYLES,
+  PERSONALITIES,
+  type DogName,
+} from "@/lib/name-database";
+import {
+  generateNameBatch,
+  RESULTS_PER_GENERATION,
+  type GeneratorFilters,
+  type QuickFilter,
+} from "@/lib/name-generator";
+import {
+  copyFavoriteList,
+  getFavoritesSnapshot,
+  getServerFavoritesSnapshot,
+  removeFavorite,
+  saveFavorite,
+  shareFavoriteList,
+  subscribeToFavorites,
+} from "@/lib/favorites";
+import { playHappyDogSound } from "@/lib/happy-dog-sound";
+import {
+  getServerSoundEnabledSnapshot,
+  getSoundEnabledSnapshot,
+  saveSoundPreference,
+  subscribeToSoundPreference,
+} from "@/lib/sound-preference";
+import { HeroDog } from "@/components/hero-dog";
+import { RotatingDogCards } from "@/components/rotating-dog-cards";
+
+const quickFilters: Array<{ label: string; value: QuickFilter }> = [
+  { label: "Male", value: "male" },
+  { label: "Female", value: "female" },
+  { label: "Puppy", value: "puppy" },
+  { label: "Any", value: "any" },
+];
+
+function errorMessage(error: unknown, fallback: string): string {
+  return error instanceof Error ? error.message : fallback;
+}
+
+function isChoice<T extends string>(
+  value: string,
+  choices: readonly T[],
+): value is T {
+  return choices.some((choice) => choice === value);
+}
+
+function titleCase(value: string): string {
+  return value.charAt(0).toUpperCase() + value.slice(1);
+}
+
+type NameResultCardProps = {
+  name: DogName;
+  favorite: boolean;
+  onFavorite: () => void;
+  onCopy: () => void;
+  index: number;
+};
+
+function NameResultCard({
+  name,
+  favorite,
+  onFavorite,
+  onCopy,
+  index,
+}: NameResultCardProps) {
+  return (
+    <article
+      className="name-result-card"
+      data-gender={name.gender}
+      data-name={name.name}
+      data-stage={name.stage}
+      data-testid="result-card"
+    >
+      <div className="result-card-topline">
+        <span aria-hidden="true" className="result-paw">
+          ♥
+        </span>
+        <div className="result-card-actions">
+          <button
+            aria-label={`${favorite ? "Remove" : "Save"} ${name.name} ${favorite ? "from" : "to"} favorites`}
+            aria-pressed={favorite}
+            className="icon-action"
+            onClick={onFavorite}
+            type="button"
+          >
+            <span aria-hidden="true">{favorite ? "♥" : "♡"}</span>
+          </button>
+          <button
+            aria-label={`Copy ${name.name}`}
+            className="icon-action"
+            onClick={onCopy}
+            type="button"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <rect height="13" rx="2" width="11" x="9" y="8" />
+              <path d="M15 5H6a2 2 0 0 0-2 2v10" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <h3 className="result-name">{name.name}</h3>
+      <p className="result-meaning">{name.meaning}</p>
+      <p className="result-personality">
+        {name.personality.map(titleCase).join(" · ")}
+      </p>
+      <div className="result-tags">
+        <span>{name.gender === "unisex" ? "Unisex" : titleCase(name.gender)}</span>
+        <span>{name.stage === "any" ? "Any age" : titleCase(name.stage)}</span>
+        <span>{titleCase(name.size)}</span>
+      </div>
+      <span aria-hidden="true" className="result-order">
+        {String(index + 1).padStart(2, "0")}
+      </span>
+    </article>
+  );
+}
+
+export function HeroTool() {
+  const [filters, setFilters] = useState<GeneratorFilters>({
+    quickFilter: "any",
+    size: "any",
+    personality: "any",
+    style: "any",
+  });
+  const [results, setResults] = useState<DogName[]>([]);
+  const [hopCount, setHopCount] = useState(0);
+  const [notice, setNotice] = useState("");
+  const favorites = useSyncExternalStore(
+    subscribeToFavorites,
+    getFavoritesSnapshot,
+    getServerFavoritesSnapshot,
+  );
+  const soundEnabled = useSyncExternalStore(
+    subscribeToSoundPreference,
+    getSoundEnabledSnapshot,
+    getServerSoundEnabledSnapshot,
+  );
+  const previousFilterKey = useRef("");
+  const previouslyGenerated = useRef<string[]>([]);
+
+  function updateFilter<Key extends keyof GeneratorFilters>(
+    key: Key,
+    value: GeneratorFilters[Key],
+  ) {
+    setFilters((current) => ({ ...current, [key]: value }));
+    setResults([]);
+    previousFilterKey.current = "";
+    previouslyGenerated.current = [];
+    setNotice("");
+  }
+
+  async function generateNames() {
+    setNotice("");
+    const filterKey = JSON.stringify(filters);
+    if (previousFilterKey.current !== filterKey) {
+      previouslyGenerated.current = [];
+      previousFilterKey.current = filterKey;
+    }
+
+    const batch = generateNameBatch(filters, previouslyGenerated.current);
+    if (batch.length !== RESULTS_PER_GENERATION) {
+      setNotice(
+        `This filter combination returned ${batch.length} names instead of ${RESULTS_PER_GENERATION}.`,
+      );
+      return;
+    }
+
+    previouslyGenerated.current = Array.from(
+      new Set([
+        ...previouslyGenerated.current,
+        ...batch.map((name) => name.name),
+      ]),
+    );
+    setResults(batch);
+    setHopCount((count) => count + 1);
+
+    if (soundEnabled) {
+      try {
+        await playHappyDogSound();
+      } catch (error) {
+        setNotice(errorMessage(error, "The dog sound could not be played."));
+      }
+    }
+  }
+
+  function toggleSound() {
+    const nextEnabled = !soundEnabled;
+    try {
+      saveSoundPreference(nextEnabled);
+      setNotice("");
+    } catch (error) {
+      setNotice(errorMessage(error, "Unable to save the sound preference."));
+    }
+  }
+
+  function toggleFavorite(name: string) {
+    const isSaved = favorites.some((favorite) => favorite === name);
+    try {
+      if (isSaved) {
+        removeFavorite(name);
+      } else {
+        saveFavorite(name);
+      }
+      setNotice(isSaved ? `${name} removed from favorites.` : `${name} saved.`);
+    } catch (error) {
+      setNotice(errorMessage(error, "Unable to update favorites."));
+    }
+  }
+
+  async function copyName(name: string) {
+    try {
+      if (!navigator.clipboard) {
+        throw new Error("Clipboard access is not available in this browser.");
+      }
+      await navigator.clipboard.writeText(name);
+      setNotice(`${name} copied.`);
+    } catch (error) {
+      setNotice(errorMessage(error, `Unable to copy ${name}.`));
+    }
+  }
+
+  async function copyFavorites() {
+    try {
+      await copyFavoriteList(favorites);
+      setNotice("Favorite names copied.");
+    } catch (error) {
+      setNotice(errorMessage(error, "Unable to copy favorites."));
+    }
+  }
+
+  async function shareFavorites() {
+    try {
+      await shareFavoriteList(favorites);
+      setNotice("Favorite names shared.");
+    } catch (error) {
+      setNotice(errorMessage(error, "Unable to share favorites."));
+    }
+  }
+
+  return (
+    <>
+      <section aria-labelledby="home-title" className="home-tool-hero">
+        <div aria-hidden="true" className="hero-pattern" />
+        <div className="content-width home-tool-content">
+          <div className="hero-tool-grid">
+            <div className="hero-tool-copy">
+              <p className="hero-eyebrow">DogNameGen</p>
+              <h1 id="home-title">Dog Name Generator</h1>
+              <p className="hero-tool-description">
+                Explore names for your dog with simple filters for gender,
+                puppy stage, size, personality, and style.
+              </p>
+              <fieldset className="quick-filter-fieldset">
+                <legend>Choose a starting point</legend>
+                <div className="quick-filter-list">
+                  {quickFilters.map((filter) => (
+                    <button
+                      aria-pressed={filters.quickFilter === filter.value}
+                      className="quick-filter-button"
+                      key={filter.value}
+                      onClick={() => updateFilter("quickFilter", filter.value)}
+                      type="button"
+                    >
+                      {filter.label}
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+              <details className="advanced-filters">
+                <summary>Advanced filters</summary>
+                <div className="advanced-filter-grid">
+                  <label>
+                    <span>Size</span>
+                    <select
+                      onChange={(event) => {
+                        const value = event.currentTarget.value;
+                        if (value === "any" || isChoice(value, DOG_SIZES)) {
+                          updateFilter("size", value);
+                        }
+                      }}
+                      value={filters.size ?? "any"}
+                    >
+                      <option value="any">Any size</option>
+                      {DOG_SIZES.map((size) => (
+                        <option key={size} value={size}>
+                          {titleCase(size)}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label>
+                    <span>Personality</span>
+                    <select
+                      onChange={(event) => {
+                        const value = event.currentTarget.value;
+                        if (
+                          value === "any" ||
+                          isChoice(value, PERSONALITIES)
+                        ) {
+                          updateFilter("personality", value);
+                        }
+                      }}
+                      value={filters.personality ?? "any"}
+                    >
+                      <option value="any">Any personality</option>
+                      {PERSONALITIES.map((personality) => (
+                        <option key={personality} value={personality}>
+                          {titleCase(personality)}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label>
+                    <span>Style</span>
+                    <select
+                      onChange={(event) => {
+                        const value = event.currentTarget.value;
+                        if (value === "any" || isChoice(value, NAME_STYLES)) {
+                          updateFilter("style", value);
+                        }
+                      }}
+                      value={filters.style ?? "any"}
+                    >
+                      <option value="any">Any style</option>
+                      {NAME_STYLES.map((style) => (
+                        <option key={style} value={style}>
+                          {titleCase(style)}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                </div>
+              </details>
+              <div className="hero-tool-actions">
+                <button
+                  className="generate-button"
+                  onClick={generateNames}
+                  type="button"
+                >
+                  Generate Names
+                </button>
+                <button
+                  aria-label={soundEnabled ? "Mute sound" : "Unmute sound"}
+                  aria-pressed={soundEnabled}
+                  className="sound-toggle"
+                  onClick={toggleSound}
+                  type="button"
+                >
+                  <span aria-hidden="true">{soundEnabled ? "♫" : "♪"}</span>
+                  {soundEnabled ? "Sound on" : "Sound off"}
+                </button>
+              </div>
+              <p className="hero-trust-line">
+                100% free · No sign-up · 600 curated names
+              </p>
+            </div>
+            <div className="hero-dog-wrap">
+              <HeroDog hopping={hopCount > 0} key={hopCount} />
+            </div>
+          </div>
+          <RotatingDogCards />
+        </div>
+      </section>
+
+      <section
+        aria-labelledby="generated-names-title"
+        className="content-width generated-names-section"
+      >
+        {results.length > 0 && (
+          <>
+            <div className="generated-heading">
+              <div>
+                <h2 id="generated-names-title">Generated name ideas</h2>
+                <p>Save a favorite or copy a name to keep exploring.</p>
+              </div>
+              <button
+                className="secondary-action regenerate-button"
+                onClick={generateNames}
+                type="button"
+              >
+                Regenerate 6 more
+              </button>
+            </div>
+            <div aria-live="polite" className="name-results-grid">
+              {results.map((name, index) => (
+                <NameResultCard
+                  favorite={favorites.includes(name.name)}
+                  index={index}
+                  key={name.name}
+                  name={name}
+                  onCopy={() => void copyName(name.name)}
+                  onFavorite={() => toggleFavorite(name.name)}
+                />
+              ))}
+            </div>
+          </>
+        )}
+        {favorites.length > 0 ? (
+          <section aria-labelledby="favorites-title" className="favorites-panel">
+            <div className="favorites-heading">
+              <div>
+                <h2 id="favorites-title">Saved favorites</h2>
+                <p>Your saved names stay in this browser.</p>
+              </div>
+              <div className="favorite-list-actions">
+                <button
+                  className="secondary-action"
+                  onClick={copyFavorites}
+                  type="button"
+                >
+                  Copy list
+                </button>
+                <button
+                  className="secondary-action"
+                  onClick={shareFavorites}
+                  type="button"
+                >
+                  Share list
+                </button>
+              </div>
+            </div>
+            <ul className="favorite-name-list">
+              {favorites.map((name) => (
+                <li key={name}>
+                  <span>{name}</span>
+                  <button
+                    aria-label={`Remove ${name} from favorites`}
+                    className="icon-action"
+                    onClick={() => toggleFavorite(name)}
+                    type="button"
+                  >
+                    <span aria-hidden="true">×</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : (
+          <section aria-labelledby="favorites-title" className="favorites-panel">
+            <h2 id="favorites-title">Your favorites</h2>
+            <p>Save a name with its heart button and it will appear here.</p>
+          </section>
+        )}
+        <p aria-live="polite" className="tool-notice" role="status">
+          {notice}
+        </p>
+      </section>
+    </>
+  );
+}

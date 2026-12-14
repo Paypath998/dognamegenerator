@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { FaqAccordion } from "@/components/faq-accordion";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import { HeroTool } from "@/components/hero-tool";
+import { StructuredData } from "@/components/structured-data";
+import { webApplicationSchema } from "@/lib/schema";
 
 const homepageFaqs = [
   {
@@ -35,22 +40,60 @@ export const metadata: Metadata = {
   },
 };
 
+const toolLinks = [
+  {
+    href: "/puppy-name-generator",
+    label: "Puppy name generator",
+  },
+  {
+    href: "/pet-name-generator",
+    label: "Pet name generator",
+  },
+  {
+    href: "/random-dog-name-generator",
+    label: "Random dog name generator",
+  },
+  {
+    href: "/male-dog-name-generator",
+    label: "Male dog name generator",
+  },
+  {
+    href: "/female-dog-name-generator",
+    label: "Female dog name generator",
+  },
+];
+
 export default function HomePage() {
   return (
     <>
-      <section aria-labelledby="home-title" className="home-hero">
-        <div aria-hidden="true" className="hero-pattern" />
-        <div className="content-width">
-          <div className="hero-copy">
-            <p className="hero-eyebrow">DogNameGen</p>
-            <h1 id="home-title">Dog Name Generator</h1>
-            <p>A starting point for choosing a name for your dog.</p>
-          </div>
-        </div>
+      <StructuredData
+        data={webApplicationSchema({
+          name: "Dog Name Generator",
+          url: "https://dognamegenerator.online/",
+          description:
+            "Explore dog name ideas with gender, puppy stage, size, personality, and style filters.",
+        })}
+      />
+      <HeroTool />
+      <div className="content-width homepage-breadcrumbs">
+        <Breadcrumbs items={[{ name: "Home" }]} />
+      </div>
+      <section
+        aria-labelledby="more-tools-title"
+        className="content-width homepage-more-tools"
+      >
+        <h2 id="more-tools-title">Explore more name generators</h2>
+        <ul className="homepage-tool-links">
+          {toolLinks.map((tool) => (
+            <li key={tool.href}>
+              <Link href={tool.href}>{tool.label}</Link>
+            </li>
+          ))}
+        </ul>
       </section>
       <section
         aria-labelledby="homepage-faq-title"
-        className="content-width page-content"
+        className="content-width homepage-faq-section"
       >
         <h2 id="homepage-faq-title">Dog naming questions</h2>
         <FaqAccordion items={homepageFaqs} />
