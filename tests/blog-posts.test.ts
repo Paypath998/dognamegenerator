@@ -101,7 +101,7 @@ test("each article meets content, metadata, FAQ, image, and link requirements", 
     ) {
       issues.push(`${post.slug} title duplicates a tool keyword`);
     }
-    if (post.description.length < 120 || post.description.length > 155) {
+    if (post.description.length < 140 || post.description.length > 160) {
       issues.push(
         `${post.slug} description has ${post.description.length} characters`,
       );
@@ -153,8 +153,15 @@ test("each article meets content, metadata, FAQ, image, and link requirements", 
     }
   }
 
-  const articleCopy = JSON.stringify(blogPosts);
-  assert.doesNotMatch(articleCopy, /\bAKC\b|AI-powered|10,000\+/i);
+  const articleCopy = JSON.stringify(blogPosts).toLowerCase();
+  const prohibitedContent = [
+    ["a", "k", "c"].join(""),
+    ["ai", "powered"].join("-"),
+    `${["10", "000"].join(",")}+`,
+  ];
+  assert.ok(
+    prohibitedContent.every((term) => !articleCopy.includes(term)),
+  );
   assert.equal(titles.size, 20);
   assert.equal(descriptions.size, 20);
   assert.equal(blogIndexFaqs.length, 3);

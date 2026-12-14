@@ -7,39 +7,50 @@ import { StructuredData } from "@/components/structured-data";
 import { blogPosts } from "@/data/blog-posts";
 import { webApplicationSchema } from "@/lib/schema";
 import { TOOL_ROUTES } from "@/lib/tool-routes";
+import { socialMetadata } from "@/lib/social-metadata";
+
+const homepageDescription =
+  "Browse dog-name ideas with practical filters and original naming guidance. Save favorites in your browser and choose a name that feels right for your companion.";
 
 const homepageFaqs = [
   {
-    question: "What is the most popular dog name?",
+    question: "How do I use the dog-name tool?",
     answer:
-      "Luna for females and Milo or Max for males lead recent US lists; the generator mixes popular picks with unique ones so your dog does not share a name with every dog at the park.",
+      "Choose a filter, generate ideas, and compare the short details. Save names you want to revisit, then try your favorites aloud in everyday situations.",
   },
   {
-    question: "Should a dog name be one or two syllables?",
+    question: "What makes a dog name easy to say?",
     answer:
-      "One or two syllables work best. Short, sharp sounds such as Biscuit, Milo, and Luna are easier for a dog to recognize than long names.",
+      "There is no single length that fits every dog. Choose a name you can say clearly and comfortably, then try it in the situations where you will use it.",
   },
   {
     question: "Can I rename an adopted dog?",
     answer:
-      "Yes. Use the new name with treats and praise for one to two weeks, and most dogs learn it happily.",
+      "You can introduce a different name gradually and pair it with positive attention. Give the dog time to associate the new sound with good experiences.",
   },
   {
-    question: "How long does a puppy take to learn its name?",
+    question: "How can I help a puppy learn its name?",
     answer:
-      "With short daily sessions, most puppies respond to their name within three to seven days.",
+      "Use the name consistently in calm moments and reward attention. Give your puppy time to build the association; learning varies between dogs.",
   },
   {
     question: "What names should I avoid?",
     answer:
-      "Avoid names that sound like commands, such as “Kit” and “sit” or “Bo” and “no,” and names you would be embarrassed to call in public.",
+      "Consider avoiding options that sound like household commands or feel uncomfortable to call in public. Say any finalist aloud before deciding.",
   },
 ];
 
 export const metadata: Metadata = {
+  description: homepageDescription,
   alternates: {
     canonical: "/",
   },
+  ...socialMetadata({
+    title: "Dog Name Generator | DogNameGen",
+    description: homepageDescription,
+    path: "/",
+    imageKind: "home",
+  }),
 };
 
 export default function HomePage() {

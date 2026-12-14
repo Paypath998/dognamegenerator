@@ -66,3 +66,15 @@
 - Documented browser-local favorites and sound preference storage, the absence of an account, and the current lack of analytics, AdSense, and analytics/advertising cookies. Added a note that the privacy policy will be updated if those practices change.
 - Updated footer company labels and added all six pages to the HTML sitemap, XML sitemap, and `llms.txt`.
 - Validation: ESLint passed; all 16 tests passed; production build passed. All six pages returned HTTP 200; browser checks confirmed one H1 and no horizontal overflow at 320px. About and Write For Us accordions opened with `+` and closed with `−`. Sitemap resources returned HTTP 200, and all six information pages appear in each listing.
+
+## 2026-12-14 - Batches 7 and 8
+
+- Added `robots.txt` with public crawling allowed and the canonical XML sitemap URL. Confirmed the HTML sitemap, XML sitemap, and `llms.txt` include every canonical page; the HTML sitemap now links to itself as well as the XML and LLMs files.
+- Added static 1200×630 PNG social illustrations for the home, tool, blog index, blog post, and trust page types. Verified all five image URLs return valid PNGs and that Open Graph/Twitter metadata is present on all 34 sitemap pages.
+- Added page-specific social metadata, HTTPS/non-www redirects, consistent trailing-slash handling, and a themed 404 page. Verified all referenced favicon/app icon URLs return HTTP 200.
+- Removed unsupported popularity/training-time claims from the homepage FAQ and aligned blog meta descriptions with the project guide.
+- Validation: ESLint passed; all 19 tests passed; production build completed without warnings; `git diff --check` passed.
+- Route crawl: all 34 sitemap URLs returned HTTP 200 with unique titles and descriptions, one H1, canonical URLs, BreadcrumbList and page schema, and no broken internal links. Metadata lengths met the guide's limits.
+- Browser QA: all four filters produced six unique eligible results on the homepage and five tool pages; FAQ accordions opened/closed with plus/minus and allowed one open item at a time; keyboard Enter/Space worked. Sound was silent before interaction and while muted, and requested only after Generate when enabled.
+- Responsive/motion QA: all 34 pages had no horizontal overflow at 320px and no browser console, page, or request errors. The hero tail/head animations and Generate-triggered hop were observed; reduced-motion disabled animations. The dog-card carousel paused on hover/touch without changing its viewport geometry.
+- Content scan found no prohibited claims, incorrect support email, or unsupported large-number-plus claims in site content. Analytics is not installed. Production Core Web Vitals/security checks, deployment, Search Console verification, sitemap submission, and indexing requests remain pending owner/deployment access.

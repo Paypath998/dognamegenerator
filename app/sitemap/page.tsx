@@ -7,6 +7,10 @@ import { blogPosts } from "@/data/blog-posts";
 import { trustPageRoutes } from "@/data/trust-pages";
 import { TOOL_ROUTES } from "@/lib/tool-routes";
 import { webPageSchema } from "@/lib/schema";
+import { socialMetadata } from "@/lib/social-metadata";
+
+const sitemapDescription =
+  "Browse DogNameGen's name tools, dog-naming guides, and information pages. Open the XML sitemap or llms.txt for machine-readable site information.";
 
 const sitemapFaqs = [
   {
@@ -23,11 +27,16 @@ const sitemapFaqs = [
 
 export const metadata: Metadata = {
   title: "HTML Sitemap",
-  description:
-    "Browse DogNameGen's name tools, dog-naming guides, and information pages. Open the XML sitemap or llms.txt for machine-readable site information.",
+  description: sitemapDescription,
   alternates: {
     canonical: "/sitemap",
   },
+  ...socialMetadata({
+    title: "HTML Sitemap | DogNameGen",
+    description: sitemapDescription,
+    path: "/sitemap",
+    imageKind: "trust-page",
+  }),
 };
 
 export default function HtmlSitemapPage() {
@@ -78,16 +87,10 @@ export default function HtmlSitemapPage() {
             </li>
           ))}
         </ul>
-        <h2>Information pages</h2>
-        <ul className="sitemap-tool-list">
-          {trustPageRoutes.map((page) => (
-            <li key={page.href}>
-              <Link href={page.href}>{page.label}</Link>
-            </li>
-          ))}
-        </ul>
         <h2>Machine-readable site files</h2>
         <p>
+          <Link href="/sitemap">HTML Sitemap</Link>
+          {" · "}
           <a href="/sitemap.xml">XML sitemap</a>
           {" · "}
           <a href="/llms.txt">llms.txt</a>

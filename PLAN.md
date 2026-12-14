@@ -86,24 +86,26 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 
 ## Batch 7 - Discovery, analytics, and launch assets
 
-- [ ] Generate `/sitemap.xml`.
-- [ ] Add `/robots.txt` with the XML sitemap reference and crawler permissions.
-- [ ] Add `/llms.txt` with the site summary, tool list, blog index, and contact.
-- [ ] Add a 1200×630 Open Graph/Twitter illustration asset for each page type.
-- [ ] Add canonicals and consistent trailing-slash behavior.
-- [ ] Add analytics and prepare Search Console verification.
-- [ ] Validate structured data templates before launch.
+- [x] Generate and validate `/sitemap.xml` with all 34 site pages.
+- [x] Add `/robots.txt` with the XML sitemap reference and crawler permissions.
+- [x] Add `/llms.txt` with the site summary, page links, and contact.
+- [x] Generate 1200×630 Open Graph/Twitter illustrations for all five page types and verify their URLs.
+- [x] Add canonical URLs and consistent HTTPS, non-www, and trailing-slash behavior.
+- [x] Validate structured data templates and page-level metadata.
+- [ ] Configure analytics only if selected by the site owner, and verify Search Console ownership after deployment.
 
-**Done when:** sitemaps validate and discovery files are live.
+**Implementation done when:** discovery assets are valid and available locally. Analytics and Search Console remain account- and owner-dependent launch tasks.
 
 ## Batch 8 - QA and launch
 
-- [ ] Complete the guide’s tool and experience acceptance checklist.
-- [ ] Complete SEO and structured-data validation.
-- [ ] Complete content and trust checks.
-- [ ] Complete build, Core Web Vitals, accessibility, responsive, security, and console-error checks.
-- [ ] Deploy, verify HTTPS, submit the sitemap, and request indexing for the six tool pages.
-- [ ] Record final QA results in `CHANGELOG.md`.
+- [x] Complete the tool and experience acceptance checks: every filter on all six tools, six unique eligible results, FAQs, sound/mute, animation, and carousel behavior.
+- [x] Crawl every XML sitemap route for HTTP 200, unique metadata, one H1, canonical URLs, breadcrumbs/schema, and working internal links.
+- [x] Complete content, trust-page, sitemap-listing, and prohibited-claim/email checks.
+- [x] Run lint, all tests, production build, and `git diff --check`.
+- [x] Check all 34 pages at a 320px viewport and confirm no browser console, page, or request errors.
+- [x] Record local final QA results in `CHANGELOG.md`.
+- [ ] Measure live Core Web Vitals and complete production security checks after deployment.
+- [ ] Deploy, verify the live HTTPS site, submit the sitemap, and request indexing for the six tool pages.
 
-**Done when:** the live domain has zero launch checklist failures and is ready for Search Console follow-up.
+**Local QA done when:** all listed local checks pass. The live launch is not complete until the owner-dependent deployment and production checks above are finished.
 

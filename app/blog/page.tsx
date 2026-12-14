@@ -5,14 +5,23 @@ import { FaqAccordion } from "@/components/faq-accordion";
 import { StructuredData } from "@/components/structured-data";
 import { blogIndexFaqs, blogPosts } from "@/data/blog-posts";
 import { blogIndexSchema } from "@/lib/blog-schema";
+import { socialMetadata } from "@/lib/social-metadata";
+
+const blogDescription =
+  "Browse practical dog-naming guides on choosing a name, puppy routines, sounds, styles, personality, and common decisions. Find advice and related tools.";
 
 export const metadata: Metadata = {
-  title: "Dog Naming Guides | DogNameGen",
-  description:
-    "Browse practical dog-naming guides on choosing a name, puppy routines, sounds, styles, personality, and common decisions. Find advice and related tools.",
+  title: { absolute: "Dog Naming Guides | DogNameGen" },
+  description: blogDescription,
   alternates: {
     canonical: "/blog",
   },
+  ...socialMetadata({
+    title: "Dog Naming Guides | DogNameGen",
+    description: blogDescription,
+    path: "/blog",
+    imageKind: "blog-index",
+  }),
 };
 
 export default function BlogIndexPage() {

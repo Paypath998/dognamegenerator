@@ -366,7 +366,7 @@ export const blogPosts: BlogPost[] = [
     slug: "best-names-for-large-dogs",
     title: "Best Names for Large Dogs",
     description:
-      "Find a name for a large dog that feels confident and personal. Compare strong, gentle, classic, and playful ideas before choosing one.",
+      "Find a name for a large dog that feels confident and personal. Compare strong, gentle, classic, and playful ideas before choosing one at home or on walks.",
     excerpt:
       "A large dog may suit a powerful name, a gentle one, or a humorous contrast. Choose for the individual dog, not just the silhouette.",
     summary:
@@ -774,7 +774,7 @@ export const blogPosts: BlogPost[] = [
     slug: "classic-dog-names-that-never-go-out-of-style",
     title: "Classic Dog Names That Never Go Out of Style",
     description:
-      "Explore classic dog names and choose one for its sound, story, or familiarity. Compare traditional, vintage, and timeless-feeling options.",
+      "Explore classic dog names and choose one for its sound, story, or familiarity. Compare traditional, vintage, and timeless-feeling options for your home.",
     excerpt:
       "A classic name can feel familiar without being ordinary. Consider the sound and story that make a traditional choice feel right to you.",
     summary:
@@ -978,7 +978,7 @@ export const blogPosts: BlogPost[] = [
     slug: "girl-dog-names-sweet-strong-and-stylish-ideas",
     title: "Girl Dog Names: Sweet, Strong and Stylish Ideas",
     description:
-      "Compare sweet, strong, and stylish girl dog names by sound and meaning. Choose a favorite that feels personal and works in everyday life.",
+      "Compare sweet, strong, and stylish girl dog names by sound and meaning. Choose a favorite that feels personal and works in everyday life at home and on walks.",
     excerpt:
       "Explore feminine, unisex, gentle, and bold name styles without treating a dog’s personality as a rule about gender.",
     summary:
@@ -1080,7 +1080,7 @@ export const blogPosts: BlogPost[] = [
     slug: "boy-dog-names-strong-friendly-and-fun-ideas",
     title: "Boy Dog Names: Strong, Friendly and Fun Ideas",
     description:
-      "Compare strong, friendly, and fun boy dog names by sound, meaning, and daily use. Pick an option that feels right for your companion.",
+      "Compare strong, friendly, and fun boy dog names by sound, meaning, and daily use. Pick an option that feels right for your companion and household.",
     excerpt:
       "A male dog’s name can be confident, gentle, funny, or classic. Choose a style that fits your taste rather than a fixed idea of masculinity.",
     summary:
@@ -1182,7 +1182,7 @@ export const blogPosts: BlogPost[] = [
     slug: "puppy-names-for-your-first-week-together",
     title: "Puppy Names for Your First Week Together",
     description:
-      "Choose a puppy name for the first week at home with a simple shortlist, clear household routine, and patient, positive introductions.",
+      "Choose a puppy name for the first week at home with a simple shortlist, clear household routine, and patient, positive introductions to new routines.",
     excerpt:
       "The first week brings plenty of new experiences. A familiar name and a calm routine help everyone use the same word from the start.",
     summary:
@@ -1590,7 +1590,7 @@ export const blogPosts: BlogPost[] = [
     slug: "names-for-playful-and-energetic-dogs",
     title: "Names for Playful and Energetic Dogs",
     description:
-      "Explore playful dog names inspired by movement, games, and joyful moments. Choose a name that stays clear and comfortable in daily use.",
+      "Explore playful dog names inspired by movement, games, and joyful moments. Choose a name that stays clear and comfortable in daily use around your household.",
     excerpt:
       "A lively dog can inspire a bouncy, funny, or bright name. Let their character guide ideas without turning energy into a permanent label.",
     summary:
@@ -1692,7 +1692,7 @@ export const blogPosts: BlogPost[] = [
     slug: "names-for-brave-and-confident-dogs",
     title: "Names for Brave and Confident Dogs",
     description:
-      "Choose a name for a brave or confident dog with care. Explore steady, bold, and meaningful ideas without confusing a name with behavior.",
+      "Choose a name for a brave or confident dog with care. Explore steady, bold, and meaningful ideas without confusing a name with behavior as your dog grows.",
     excerpt:
       "Confidence can inspire a strong name, but a name does not create temperament. Choose a word that celebrates your dog without labeling them unfairly.",
     summary:
@@ -1998,7 +1998,7 @@ export const blogPosts: BlogPost[] = [
     slug: "dog-naming-mistakes-to-avoid",
     title: "Dog Naming Mistakes to Avoid",
     description:
-      "Avoid common dog-naming mistakes by testing pronunciation, household cues, nicknames, and public comfort before making your choice.",
+      "Avoid dog-naming mistakes by testing pronunciation, household cues, nicknames, and public comfort. A simple review can help you choose for everyday use.",
     excerpt:
       "A short practical check can prevent a name from feeling awkward later. Focus on clarity, kindness, and a choice your household can share.",
     summary:

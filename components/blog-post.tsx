@@ -9,6 +9,7 @@ import {
 } from "@/data/blog-posts";
 import { blogIllustrationDataUrl } from "@/lib/blog-illustrations";
 import { blogPostingSchema } from "@/lib/schema";
+import { socialMetadata } from "@/lib/social-metadata";
 
 const publishedAt = "2026-12-14";
 const siteUrl = "https://dognamegenerator.online";
@@ -148,7 +149,13 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
 }
 
 export function getBlogPostMeta(post: BlogPostContent) {
-  const image = blogIllustrationDataUrl(post.illustration);
+  const social = socialMetadata({
+    title: post.title,
+    description: post.description,
+    path: `/blog/${post.slug}`,
+    imageKind: "blog-post",
+    type: "article",
+  });
 
   return {
     title: { absolute: post.title },
@@ -157,20 +164,12 @@ export function getBlogPostMeta(post: BlogPostContent) {
       canonical: `/blog/${post.slug}`,
     },
     openGraph: {
+      ...social.openGraph,
       type: "article" as const,
-      title: post.title,
-      description: post.description,
-      url: `${siteUrl}/blog/${post.slug}`,
       publishedTime: publishedAt,
       modifiedTime: publishedAt,
       authors: ["Tahir Faheem"],
-      images: [{ url: image, width: 760, height: 360, alt: post.imageAlt }],
     },
-    twitter: {
-      card: "summary_large_image" as const,
-      title: post.title,
-      description: post.description,
-      images: [image],
-    },
+    twitter: social.twitter,
   };
 }

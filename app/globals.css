@@ -443,6 +443,28 @@ h3 {
   padding-block: 28px 56px;
 }
 
+.not-found-page {
+  max-width: 920px;
+  padding-block: 32px 72px;
+}
+
+.not-found-page > p {
+  max-width: 68ch;
+  color: var(--color-cocoa);
+}
+
+.not-found-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin-top: 24px;
+}
+
+.not-found-links a {
+  color: var(--color-cocoa);
+  font-weight: 600;
+}
+
 .trust-page {
   max-width: 920px;
   padding-block: 24px 60px;
