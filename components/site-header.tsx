@@ -23,7 +23,11 @@ export function SiteHeader() {
         </Link>
         <nav aria-label="Primary navigation" className="primary-nav">
           {navigation.map((item) => (
-            <Link href={item.href} key={item.href}>
+            <Link
+              href={item.href}
+              key={item.href}
+              prefetch={item.href !== "/blog"}
+            >
               {item.label}
             </Link>
           ))}

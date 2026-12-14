@@ -42,3 +42,19 @@
 - Updated the README with the homepage illustration and sound-asset details. No tool pages or blog pages were created.
 - Validation: 7 tests passed; ESLint and production build passed. Browser checks passed for all four quick filters, six unique results per set, regeneration without repeats, favorites persistence, mute preference persistence, no sound request before a user action, carousel pause, reduced motion, and the 320px mobile viewport with the Generate button visible and no horizontal overflow.
 - Development browser emitted Next.js font-preload warnings; no runtime errors were observed.
+
+## 2026-12-14 - Batch 4
+
+- Added the five guide-mapped tool pages using a shared template, with page-specific generator presets, original copy, database-backed examples, illustrated sections, FAQs, breadcrumbs, schema, metadata, and links to the homepage and sibling tools.
+- Added the HTML sitemap, generated XML sitemap, and `llms.txt` with the current tool routes, as required by the permanent project rules. The sitemap's links to static files use regular anchors to avoid invalid page-prefetch requests.
+- No blog page or post was created.
+- Validation: ESLint passed; all 10 tests passed; production build passed; all five tool routes and sitemap resources returned HTTP 200; each sitemap format contains all five tool routes; browser navigation across all five pages and the HTML sitemap recorded no failed requests.
+
+## 2026-12-14 - Batch 5
+
+- Added the blog index and all 20 requested static article routes with original, topic-specific guidance, unique metadata, canonical URLs, and one H1 per page.
+- Each article includes a warm original feature illustration plus two in-content illustrations with descriptive alt text and reserved dimensions, visible Home > Blog > Post breadcrumbs, three topic-specific FAQs, and an author box for Tahir Faheem.
+- Added BlogPosting/Person, breadcrumb, FAQ, and index collection schemas; linked each post to the homepage tool, two relevant sister tools, and two related posts. The homepage features the first six guides.
+- Updated the HTML sitemap, XML sitemap, and `llms.txt` with the blog index and all 20 article URLs. Updated README asset-license notes.
+- Validation: ESLint passed; all 12 tests passed; production build passed; visible article word counts are 946–1,093; all article titles are under 60 characters and descriptions are 131–150 characters. Browser checks passed for all 20 routes, FAQ open/close and single-open behavior, keyboard Enter/Space, article schemas and links, and 320px layouts with no horizontal overflow. No browser console errors or failed requests were recorded.
+- Trust pages remain deferred to Batch 6.

@@ -50,23 +50,23 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 
 ## Batch 4 - Remaining tool pages
 
-- [ ] Build `/puppy-name-generator` for the puppy naming intent.
-- [ ] Build `/pet-name-generator` for the pet naming intent.
-- [ ] Build `/random-dog-name-generator` for surprise-me and reroll intent.
-- [ ] Build `/male-dog-name-generator` for male naming intent.
-- [ ] Build `/female-dog-name-generator` for female naming intent.
-- [ ] Give each page the full template, 900–1,400 words of original content, unique examples, use cases, illustrations, FAQs, and one target keyword.
-- [ ] Link each tool from the other tools and relevant content.
+- [x] Build `/puppy-name-generator` for the puppy naming intent.
+- [x] Build `/pet-name-generator` for the pet naming intent.
+- [x] Build `/random-dog-name-generator` for surprise-me and reroll intent.
+- [x] Build `/male-dog-name-generator` for male naming intent.
+- [x] Build `/female-dog-name-generator` for female naming intent.
+- [x] Give each page the full template, 900–1,400 words of original content, unique examples, use cases, illustrations, FAQs, and one target keyword.
+- [x] Link each tool from the other tools and relevant content.
 
 **Done when:** every tool page follows the guide template and targets only its own keyword.
 
 ## Batch 5 - Blog
 
-- [ ] Build the blog index.
-- [ ] Publish 20 posts, either all at launch or in two waves of 10 within the first month.
-- [ ] Add a warm-style illustration feature image and 2–3 in-content illustrations to every post.
-- [ ] Add breadcrumbs, 3 FAQs, an author box, and links to at least two tool pages per post.
-- [ ] Finalize working titles only after quick keyword checks and keep one intent per post.
+- [x] Build the blog index.
+- [x] Publish 20 posts, either all at launch or in two waves of 10 within the first month.
+- [x] Add a warm-style illustration feature image and 2–3 in-content illustrations to every post.
+- [x] Add breadcrumbs, 3 FAQs, an author box, and links to at least two tool pages per post.
+- [x] Finalize working titles only after quick keyword checks and keep one intent per post.
 
 **Done when:** every post is complete, illustrated, internally linked, and connected to 2+ tool pages.
 

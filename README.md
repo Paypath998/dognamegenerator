@@ -54,7 +54,7 @@ The versioned `data/names.v1.json` file contains 600 unique records for the clie
 
 ## Assets and licences
 
-The paw mark, site icons, homepage dog artwork, and dog-card illustrations are original vector artwork created for this project; they use no third-party images or fonts. `public/sounds/happy-dog-yip.wav` is a short original synthesized sound created for this project and contains no third-party recording. The sound is loaded only after the user generates names while sound is enabled; it is off by default. No external asset licences apply.
+The paw mark, site icons, homepage dog artwork, dog-card illustrations, tool-page benefit illustrations, and blog illustrations are original vector artwork created for this project; they use no third-party images or fonts. `public/sounds/happy-dog-yip.wav` is a short original synthesized sound created for this project and contains no third-party recording. The sound is loaded only after the user generates names while sound is enabled; it is off by default. No external asset licences apply.
 
 ## Deployment
 

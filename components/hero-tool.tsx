@@ -39,6 +39,13 @@ const quickFilters: Array<{ label: string; value: QuickFilter }> = [
   { label: "Any", value: "any" },
 ];
 
+type HeroToolProps = {
+  heading?: string;
+  description?: string;
+  initialFilters?: GeneratorFilters;
+  pageKey?: string;
+};
+
 function errorMessage(error: unknown, fallback: string): string {
   return error instanceof Error ? error.message : fallback;
 }
@@ -74,7 +81,10 @@ function NameResultCard({
       className="name-result-card"
       data-gender={name.gender}
       data-name={name.name}
+      data-personality={name.personality.join(",")}
+      data-size={name.size}
       data-stage={name.stage}
+      data-style={name.style.join(",")}
       data-testid="result-card"
     >
       <div className="result-card-topline">
@@ -121,13 +131,21 @@ function NameResultCard({
   );
 }
 
-export function HeroTool() {
-  const [filters, setFilters] = useState<GeneratorFilters>({
-    quickFilter: "any",
-    size: "any",
-    personality: "any",
-    style: "any",
-  });
+export function HeroTool({
+  heading = "Dog Name Generator",
+  description = "Explore names for your dog with simple filters for gender, puppy stage, size, personality, and style.",
+  initialFilters,
+  pageKey = "home",
+}: HeroToolProps) {
+  const [filters, setFilters] = useState<GeneratorFilters>(() => ({
+    quickFilter: initialFilters?.quickFilter ?? "any",
+    gender: initialFilters?.gender,
+    stage: initialFilters?.stage,
+    size: initialFilters?.size ?? "any",
+    personality: initialFilters?.personality ?? "any",
+    style: initialFilters?.style ?? "any",
+  }));
+  const titleId = `${pageKey}-title`;
   const [results, setResults] = useState<DogName[]>([]);
   const [hopCount, setHopCount] = useState(0);
   const [notice, setNotice] = useState("");
@@ -245,17 +263,14 @@ export function HeroTool() {
 
   return (
     <>
-      <section aria-labelledby="home-title" className="home-tool-hero">
+      <section aria-labelledby={titleId} className="home-tool-hero">
         <div aria-hidden="true" className="hero-pattern" />
         <div className="content-width home-tool-content">
           <div className="hero-tool-grid">
             <div className="hero-tool-copy">
               <p className="hero-eyebrow">DogNameGen</p>
-              <h1 id="home-title">Dog Name Generator</h1>
-              <p className="hero-tool-description">
-                Explore names for your dog with simple filters for gender,
-                puppy stage, size, personality, and style.
-              </p>
+              <h1 id={titleId}>{heading}</h1>
+              <p className="hero-tool-description">{description}</p>
               <fieldset className="quick-filter-fieldset">
                 <legend>Choose a starting point</legend>
                 <div className="quick-filter-list">

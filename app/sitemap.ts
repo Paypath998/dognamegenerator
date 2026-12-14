@@ -1,0 +1,30 @@
+import type { MetadataRoute } from "next";
+import { blogPosts } from "@/data/blog-posts";
+import { TOOL_ROUTES } from "@/lib/tool-routes";
+
+const siteUrl = "https://dognamegenerator.online";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return [
+    ...TOOL_ROUTES.map((tool) => ({
+      url: `${siteUrl}${tool.href}`,
+      changeFrequency: "monthly" as const,
+      priority: tool.href === "/" ? 1 : 0.8,
+    })),
+    {
+      url: `${siteUrl}/blog`,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    },
+    ...blogPosts.map((post) => ({
+      url: `${siteUrl}/blog/${post.slug}`,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
+    {
+      url: `${siteUrl}/sitemap`,
+      changeFrequency: "yearly",
+      priority: 0.2,
+    },
+  ];
+}

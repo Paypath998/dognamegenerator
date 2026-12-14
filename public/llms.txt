@@ -1,0 +1,45 @@
+# DogNameGen
+
+DogNameGen is a dog-name discovery website with a local name database, filters, and original dog-naming guidance.
+
+## Name generators
+
+- [Dog Name Generator](https://dognamegenerator.online/): Explore names with filters and browser-based favorites.
+- [Puppy Name Generator](https://dognamegenerator.online/puppy-name-generator): Browse names for a puppy and its first days at home.
+- [Pet Name Generator](https://dognamegenerator.online/pet-name-generator): Find flexible ideas for dogs and other companions.
+- [Random Dog Name Generator](https://dognamegenerator.online/random-dog-name-generator): Explore unexpected dog-name ideas.
+- [Male Dog Name Generator](https://dognamegenerator.online/male-dog-name-generator): Browse male dog names by style and meaning.
+- [Female Dog Name Generator](https://dognamegenerator.online/female-dog-name-generator): Browse female dog names by style and meaning.
+
+## Blog
+
+- [Dog Naming Guides](https://dognamegenerator.online/blog): Index of practical dog-naming articles.
+- [How to Choose the Perfect Name for Your Dog](https://dognamegenerator.online/blog/how-to-choose-the-perfect-name-for-your-dog): Build a shortlist and test names in daily situations.
+- [How to Name a Puppy: A Step-by-Step Guide](https://dognamegenerator.online/blog/how-to-name-a-puppy-a-step-by-step-guide): Choose a puppy name and introduce it patiently.
+- [Best Names for Small Dogs](https://dognamegenerator.online/blog/best-names-for-small-dogs): Find small-dog name ideas that go beyond size stereotypes.
+- [Best Names for Large Dogs](https://dognamegenerator.online/blog/best-names-for-large-dogs): Compare confident, gentle, and playful name styles.
+- [Cute Dog Names and How to Pick One](https://dognamegenerator.online/blog/cute-dog-names-and-how-to-pick-one): Choose a sweet name that remains comfortable to use.
+- [Funny Dog Names That Still Work at the Park](https://dognamegenerator.online/blog/funny-dog-names-that-still-work-at-the-park): Find lighthearted names that are easy to call in public.
+- [Unique Dog Names Nobody Else Is Using](https://dognamegenerator.online/blog/unique-dog-names-nobody-else-is-using): Explore personal names without assuming they are unused elsewhere.
+- [Classic Dog Names That Never Go Out of Style](https://dognamegenerator.online/blog/classic-dog-names-that-never-go-out-of-style): Consider traditional names, personal meaning, and familiar sounds.
+- [Food-Inspired Dog Names](https://dognamegenerator.online/blog/food-inspired-dog-names): Find food-themed ideas inspired by taste, memories, and sound.
+- [Girl Dog Names: Sweet, Strong and Stylish Ideas](https://dognamegenerator.online/blog/girl-dog-names-sweet-strong-and-stylish-ideas): Compare feminine, bold, and unisex name styles.
+- [Boy Dog Names: Strong, Friendly and Fun Ideas](https://dognamegenerator.online/blog/boy-dog-names-strong-friendly-and-fun-ideas): Explore strong, friendly, and playful male dog names.
+- [Puppy Names for Your First Week Together](https://dognamegenerator.online/blog/puppy-names-for-your-first-week-together): Prepare a puppy name and use it gently at home.
+- [How Long Should a Dog Name Be?](https://dognamegenerator.online/blog/how-long-should-a-dog-name-be): Consider rhythm, pronunciation, nicknames, and everyday clarity.
+- [Dog Names That Are Easy to Call and Train With](https://dognamegenerator.online/blog/dog-names-that-are-easy-to-call-and-train-with): Choose a clear name and use it positively.
+- [Names for Calm Dogs](https://dognamegenerator.online/blog/names-for-calm-dogs): Find gentle ideas without treating one behavior as permanent.
+- [Names for Playful and Energetic Dogs](https://dognamegenerator.online/blog/names-for-playful-and-energetic-dogs): Explore lively ideas that still feel right at rest.
+- [Names for Brave and Confident Dogs](https://dognamegenerator.online/blog/names-for-brave-and-confident-dogs): Find steady name ideas without expecting a dog to be fearless.
+- [Names for Smart Dogs](https://dognamegenerator.online/blog/names-for-smart-dogs): Explore thoughtful names inspired by curiosity and learning.
+- [Should You Rename an Adopted Dog?](https://dognamegenerator.online/blog/should-you-rename-an-adopted-dog): Decide whether to keep or change a name with patience.
+- [Dog Naming Mistakes to Avoid](https://dognamegenerator.online/blog/dog-naming-mistakes-to-avoid): Check sound, spelling, household fit, and public comfort.
+
+## Site files
+
+- [HTML sitemap](https://dognamegenerator.online/sitemap)
+- [XML sitemap](https://dognamegenerator.online/sitemap.xml)
+
+## Contact
+
+supportwebmaster899@gmail.com

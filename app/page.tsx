@@ -4,7 +4,9 @@ import { FaqAccordion } from "@/components/faq-accordion";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { HeroTool } from "@/components/hero-tool";
 import { StructuredData } from "@/components/structured-data";
+import { blogPosts } from "@/data/blog-posts";
 import { webApplicationSchema } from "@/lib/schema";
+import { TOOL_ROUTES } from "@/lib/tool-routes";
 
 const homepageFaqs = [
   {
@@ -40,29 +42,6 @@ export const metadata: Metadata = {
   },
 };
 
-const toolLinks = [
-  {
-    href: "/puppy-name-generator",
-    label: "Puppy name generator",
-  },
-  {
-    href: "/pet-name-generator",
-    label: "Pet name generator",
-  },
-  {
-    href: "/random-dog-name-generator",
-    label: "Random dog name generator",
-  },
-  {
-    href: "/male-dog-name-generator",
-    label: "Male dog name generator",
-  },
-  {
-    href: "/female-dog-name-generator",
-    label: "Female dog name generator",
-  },
-];
-
 export default function HomePage() {
   return (
     <>
@@ -84,12 +63,28 @@ export default function HomePage() {
       >
         <h2 id="more-tools-title">Explore more name generators</h2>
         <ul className="homepage-tool-links">
-          {toolLinks.map((tool) => (
+          {TOOL_ROUTES.filter((tool) => tool.href !== "/").map((tool) => (
             <li key={tool.href}>
               <Link href={tool.href}>{tool.label}</Link>
             </li>
           ))}
         </ul>
+      </section>
+      <section
+        aria-labelledby="homepage-blog-title"
+        className="content-width homepage-more-tools"
+      >
+        <h2 id="homepage-blog-title">Dog naming guides</h2>
+        <ul className="homepage-tool-links">
+          {blogPosts.slice(0, 6).map((post) => (
+            <li key={post.slug}>
+              <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+            </li>
+          ))}
+        </ul>
+        <p className="homepage-blog-link">
+          <Link href="/blog">Browse all dog naming guides</Link>
+        </p>
       </section>
       <section
         aria-labelledby="homepage-faq-title"

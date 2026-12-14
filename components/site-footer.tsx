@@ -41,7 +41,9 @@ export function SiteFooter() {
             <ul>
               {toolLinks.map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href}>{item.label}</Link>
+                  <Link href={item.href} prefetch={false}>
+                    {item.label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -53,7 +55,9 @@ export function SiteFooter() {
               <ul>
                 {companyLinks.map((item) => (
                   <li key={item.href}>
-                    <Link href={item.href}>{item.label}</Link>
+                    <Link href={item.href} prefetch={false}>
+                      {item.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
