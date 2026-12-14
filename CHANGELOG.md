@@ -58,3 +58,11 @@
 - Updated the HTML sitemap, XML sitemap, and `llms.txt` with the blog index and all 20 article URLs. Updated README asset-license notes.
 - Validation: ESLint passed; all 12 tests passed; production build passed; visible article word counts are 946–1,093; all article titles are under 60 characters and descriptions are 131–150 characters. Browser checks passed for all 20 routes, FAQ open/close and single-open behavior, keyboard Enter/Space, article schemas and links, and 320px layouts with no horizontal overflow. No browser console errors or failed requests were recorded.
 - Trust pages remain deferred to Batch 6.
+
+## 2026-12-14 - Batch 6
+
+- Added static About Us, Contact Us, Privacy Policy, Terms of Use, Write For Us, and Disclaimer pages with unique metadata, one H1, shared header/footer, visible breadcrumbs, BreadcrumbList and WebPage schema, and contextual links.
+- Added real FAQ accordions and matching FAQ schema to About Us and Write For Us only. Contact details use the supplied email and WhatsApp link; the response-time note makes no specific promise.
+- Documented browser-local favorites and sound preference storage, the absence of an account, and the current lack of analytics, AdSense, and analytics/advertising cookies. Added a note that the privacy policy will be updated if those practices change.
+- Updated footer company labels and added all six pages to the HTML sitemap, XML sitemap, and `llms.txt`.
+- Validation: ESLint passed; all 16 tests passed; production build passed. All six pages returned HTTP 200; browser checks confirmed one H1 and no horizontal overflow at 320px. About and Write For Us accordions opened with `+` and closed with `−`. Sitemap resources returned HTTP 200, and all six information pages appear in each listing.

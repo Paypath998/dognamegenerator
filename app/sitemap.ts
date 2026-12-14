@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/data/blog-posts";
+import { trustPageRoutes } from "@/data/trust-pages";
 import { TOOL_ROUTES } from "@/lib/tool-routes";
 
 const siteUrl = "https://dognamegenerator.online";
@@ -20,6 +21,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/blog/${post.slug}`,
       changeFrequency: "yearly" as const,
       priority: 0.6,
+    })),
+    ...trustPageRoutes.map((page) => ({
+      url: `${siteUrl}${page.href}`,
+      changeFrequency: "yearly" as const,
+      priority: 0.3,
     })),
     {
       url: `${siteUrl}/sitemap`,

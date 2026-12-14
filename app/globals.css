@@ -443,6 +443,68 @@ h3 {
   padding-block: 28px 56px;
 }
 
+.trust-page {
+  max-width: 920px;
+  padding-block: 24px 60px;
+}
+
+.trust-page-header {
+  max-width: 820px;
+  margin-block: 32px 38px;
+}
+
+.trust-page-header h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+}
+
+.trust-page-intro {
+  max-width: 760px;
+  margin-bottom: 0;
+  color: var(--color-cocoa);
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+}
+
+.trust-page-section {
+  margin-top: 32px;
+}
+
+.trust-page-section h2 {
+  margin-bottom: 14px;
+}
+
+.trust-page-section p,
+.trust-page-list {
+  max-width: 78ch;
+  color: var(--color-cocoa);
+}
+
+.trust-page-list {
+  padding-left: 24px;
+}
+
+.trust-page-list li + li {
+  margin-top: 8px;
+}
+
+.trust-page-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trust-page-links a {
+  color: var(--color-cocoa);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.trust-page-faq {
+  max-width: 900px;
+}
+
 .sitemap-page > h1 {
   margin-top: 24px;
 }

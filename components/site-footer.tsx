@@ -12,11 +12,11 @@ const toolLinks = [
 ];
 
 const companyLinks = [
-  { label: "About", href: "/about" },
-  { label: "Contact", href: "/contact" },
+  { label: "About Us", href: "/about" },
+  { label: "Contact Us", href: "/contact" },
   { label: "Write for Us", href: "/write-for-us" },
   { label: "Privacy Policy", href: "/privacy-policy" },
-  { label: "Terms", href: "/terms" },
+  { label: "Terms of Use", href: "/terms" },
   { label: "Disclaimer", href: "/disclaimer" },
   { label: "HTML Sitemap", href: "/sitemap" },
 ];

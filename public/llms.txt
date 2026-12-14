@@ -40,6 +40,15 @@ DogNameGen is a dog-name discovery website with a local name database, filters, 
 - [HTML sitemap](https://dognamegenerator.online/sitemap)
 - [XML sitemap](https://dognamegenerator.online/sitemap.xml)
 
+## About and site information
+
+- [About Us](https://dognamegenerator.online/about): Learn who runs DogNameGen and how its name ideas are organized.
+- [Contact Us](https://dognamegenerator.online/contact): Contact supportwebmaster899@gmail.com.
+- [Privacy Policy](https://dognamegenerator.online/privacy-policy): Browser storage and current analytics and advertising practices.
+- [Terms of Use](https://dognamegenerator.online/terms): Terms for using name suggestions and site content.
+- [Write For Us](https://dognamegenerator.online/write-for-us): Guest-post topics and pitch guidelines.
+- [Disclaimer](https://dognamegenerator.online/disclaimer): Limits of the site's naming information.
+
 ## Contact
 
 supportwebmaster899@gmail.com

@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { StructuredData } from "@/components/structured-data";
 import { blogPosts } from "@/data/blog-posts";
+import { trustPageRoutes } from "@/data/trust-pages";
 import { TOOL_ROUTES } from "@/lib/tool-routes";
 import { webPageSchema } from "@/lib/schema";
 
@@ -11,19 +12,19 @@ const sitemapFaqs = [
   {
     question: "Which pages are included in this sitemap?",
     answer:
-      "It lists the home page, five name generators, the blog index, and all published dog-naming guides. The XML sitemap and llms.txt provide the same current page list in machine-readable formats.",
+      "It lists the home page, five name generators, the blog index, published dog-naming guides, and the site's information pages. The XML sitemap and llms.txt provide the current page list in machine-readable formats.",
   },
   {
     question: "Where can I find the XML sitemap?",
     answer:
-      "Use the XML sitemap link on this page to open the machine-readable list of the site's current tool and blog pages.",
+      "Use the XML sitemap link on this page to open the machine-readable list of the site's current tool, blog, and information pages.",
   },
 ];
 
 export const metadata: Metadata = {
   title: "HTML Sitemap",
   description:
-    "Browse DogNameGen's home page, five name tools, and dog-naming blog guides. Open the XML sitemap or llms.txt for machine-readable site information.",
+    "Browse DogNameGen's name tools, dog-naming guides, and information pages. Open the XML sitemap or llms.txt for machine-readable site information.",
   alternates: {
     canonical: "/sitemap",
   },
@@ -37,7 +38,7 @@ export default function HtmlSitemapPage() {
           name: "HTML Sitemap",
           url: "https://dognamegenerator.online/sitemap",
           description:
-            "A list of DogNameGen name-generator tools and dog-naming guides.",
+            "A list of DogNameGen name-generator tools, dog-naming guides, and information pages.",
         })}
       />
       <div className="content-width sitemap-page">
@@ -46,8 +47,9 @@ export default function HtmlSitemapPage() {
         />
         <h1>HTML Sitemap</h1>
         <p className="sitemap-intro">
-          Browse the home page, five name-generator tools, and dog-naming
-          articles. Each link opens its matching guide or tool.
+          Browse the home page, five name-generator tools, dog-naming
+          articles, and site information pages. Each link opens its matching
+          guide, tool, or information page.
         </p>
         <h2>Available name generators</h2>
         <ul className="sitemap-tool-list">
@@ -65,6 +67,22 @@ export default function HtmlSitemapPage() {
           {blogPosts.map((post) => (
             <li key={post.slug}>
               <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+            </li>
+          ))}
+        </ul>
+        <h2>Information pages</h2>
+        <ul className="sitemap-tool-list">
+          {trustPageRoutes.map((page) => (
+            <li key={page.href}>
+              <Link href={page.href}>{page.label}</Link>
+            </li>
+          ))}
+        </ul>
+        <h2>Information pages</h2>
+        <ul className="sitemap-tool-list">
+          {trustPageRoutes.map((page) => (
+            <li key={page.href}>
+              <Link href={page.href}>{page.label}</Link>
             </li>
           ))}
         </ul>

@@ -72,15 +72,15 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 
 ## Batch 6 - Trust pages and HTML sitemap
 
-- [ ] Build `/about`.
-- [ ] Build `/contact`.
-- [ ] Build `/write-for-us`.
-- [ ] Build `/privacy-policy`.
-- [ ] Build `/terms`.
-- [ ] Build `/disclaimer`.
-- [ ] Build `/sitemap` with links to every tool, post, and information page.
-- [ ] Add visible links from the HTML sitemap to `/sitemap.xml` and `/llms.txt`.
-- [ ] Verify every footer and page link resolves.
+- [x] Build `/about`.
+- [x] Build `/contact`.
+- [x] Build `/write-for-us`.
+- [x] Build `/privacy-policy`.
+- [x] Build `/terms`.
+- [x] Build `/disclaimer`.
+- [x] Build `/sitemap` with links to every tool, post, and information page.
+- [x] Add visible links from the HTML sitemap to `/sitemap.xml` and `/llms.txt`.
+- [x] Verify every footer and page link resolves.
 
 **Done when:** all trust pages and links resolve and the footer’s page links work.
 
