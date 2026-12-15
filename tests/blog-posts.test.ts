@@ -35,6 +35,29 @@ const expectedTitles = [
   "Dog Naming Mistakes to Avoid",
 ];
 
+const previousWordCounts: Record<string, number> = {
+  "how-to-choose-the-perfect-name-for-your-dog": 2325,
+  "how-to-name-a-puppy-a-step-by-step-guide": 2232,
+  "best-names-for-small-dogs": 2152,
+  "best-names-for-large-dogs": 2078,
+  "cute-dog-names-and-how-to-pick-one": 2075,
+  "funny-dog-names-that-still-work-at-the-park": 2056,
+  "unique-dog-names-nobody-else-is-using": 2036,
+  "classic-dog-names-that-never-go-out-of-style": 2145,
+  "food-inspired-dog-names": 2124,
+  "girl-dog-names-sweet-strong-and-stylish-ideas": 2109,
+  "boy-dog-names-strong-friendly-and-fun-ideas": 2107,
+  "puppy-names-for-your-first-week-together": 2010,
+  "how-long-should-a-dog-name-be": 2103,
+  "dog-names-that-are-easy-to-call-and-train-with": 2091,
+  "names-for-calm-dogs": 2020,
+  "names-for-playful-and-energetic-dogs": 2070,
+  "names-for-brave-and-confident-dogs": 2010,
+  "names-for-smart-dogs": 2010,
+  "should-you-rename-an-adopted-dog": 2057,
+  "dog-naming-mistakes-to-avoid": 2017,
+};
+
 function visibleWordCount(postIndex: number): number {
   const post = blogPosts[postIndex];
   const related = getRelatedBlogPosts(post);
@@ -112,8 +135,11 @@ test("each article meets content, metadata, FAQ, image, and link requirements", 
         `${post.slug} description has ${post.description.length} characters`,
       );
     }
-    if (wordCount < 2000) {
-      issues.push(`${post.slug} visible content has ${wordCount} words`);
+    const minimumWords = (previousWordCounts[post.slug] ?? 0) + 200;
+    if (wordCount < minimumWords) {
+      issues.push(
+        `${post.slug} visible content has ${wordCount} words; requires ${minimumWords}`,
+      );
     }
     if (getBlogPostSections(post).length < 11) {
       issues.push(`${post.slug} has fewer than eleven content sections`);

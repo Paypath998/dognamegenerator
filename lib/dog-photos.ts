@@ -141,16 +141,16 @@ export const footerDogPhotos = [
 
 export const blogFeaturedPhotos: Record<string, DogPhoto> = {
   "how-to-choose-the-perfect-name-for-your-dog": photo(
-    "dog-companion-portrait",
-    "A cheerful beagle looking attentively toward the camera",
+    "dog-beach-walk",
+    "A dog walking beside its companion on a beach",
   ),
   "how-to-name-a-puppy-a-step-by-step-guide": photo(
-    "puppy-labrador",
-    "A yellow Labrador puppy sitting for a portrait",
+    "german-shepherd-puppy-playing",
+    "A German shepherd puppy running on green grass",
   ),
   "best-names-for-small-dogs": photo(
-    "small-dog-portrait",
-    "A small dog sitting on a garden path",
+    "corgi-forest",
+    "A corgi running through a green forest",
   ),
   "best-names-for-large-dogs": photo(
     "dog-in-field",
@@ -161,8 +161,8 @@ export const blogFeaturedPhotos: Record<string, DogPhoto> = {
     "A gentle golden retriever holding a flower in its mouth",
   ),
   "funny-dog-names-that-still-work-at-the-park": photo(
-    "dog-outdoors",
-    "A curious dog enjoying time outside in a garden",
+    "dogs-playing",
+    "Two dogs playing together outdoors",
   ),
   "unique-dog-names-nobody-else-is-using": photo(
     "dog-with-friend",
@@ -177,8 +177,8 @@ export const blogFeaturedPhotos: Record<string, DogPhoto> = {
     "Several dogs gathered at an outdoor dog park",
   ),
   "girl-dog-names-sweet-strong-and-stylish-ideas": photo(
-    "dog-at-home",
-    "A person gently grooming a golden retriever at home",
+    "woman-dog-leash",
+    "A woman walking a brown dog outdoors",
   ),
   "boy-dog-names-strong-friendly-and-fun-ideas": photo(
     "golden-retriever-field",
@@ -213,8 +213,8 @@ export const blogFeaturedPhotos: Record<string, DogPhoto> = {
     "A border collie among wildflowers in a mountain meadow",
   ),
   "should-you-rename-an-adopted-dog": photo(
-    "adopted-dog",
-    "A friendly adopted dog resting in a welcoming home",
+    "family-dog-forest",
+    "A person walking with a dog on a forest path",
   ),
   "dog-naming-mistakes-to-avoid": photo(
     "dog-meeting-owner",

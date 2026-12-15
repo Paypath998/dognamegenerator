@@ -62,6 +62,14 @@ export const toolDepthSections: Record<string, ToolDepthSection[]> = {
         "Visitors can be told the chosen name before they meet the puppy. Ask them to use it gently and avoid calling repeatedly to get a response. The puppy may be tired, curious, or overwhelmed by a new room. A relaxed greeting gives the animal space while allowing the household to use the name in a positive way. Consistency does not require pressure or a strict practice schedule.",
       ],
     },
+    {
+      heading: "Give a puppy name room to become familiar",
+      subheading: "Build it into gentle, everyday moments",
+      paragraphs: [
+        "A new puppy is taking in a great deal about the home, so name practice can be part of ordinary moments rather than a separate event. Use the chosen sound before a meal, during a short play break, or when the puppy is resting nearby and seems available. Say it once in a warm voice, notice any attention, and respond positively. If the puppy is busy or tired, let the moment pass. A calm opportunity later is more useful than repeating the name over competing noise.",
+        "Caregivers can help by using the same main form and keeping early greetings simple. Let visitors know the name, but do not ask them to call from across a room or wait for a performance. If the household is still deciding, choose a temporary name only when needed and agree who will make the final choice. The puppy does not have to demonstrate a personality before receiving a name. A flexible shortlist and patient routine give the people time to choose while the puppy settles safely into a new environment. Write the pronunciation down if people say the name differently, and let the puppy rest instead of turning every quiet moment into practice.",
+      ],
+    },
   ],
   pet: [
     {
@@ -118,6 +126,14 @@ export const toolDepthSections: Record<string, ToolDepthSection[]> = {
       paragraphs: [
         "A shared naming process can bring a household together, but a name list is not a care guide. Animals differ in their needs, sensitivities, and responses to people. If you are naming a pet other than a dog, use species-appropriate information for training, handling, health, and behavior. The broad ideas here—clear pronunciation, a thoughtful shortlist, and agreement among caregivers—are naming prompts only.",
         "If you are choosing names for animals who will share a home, consider how each name sounds when called separately and as a pair. Keep the forms distinct enough for people to use comfortably, and avoid assuming that matching themes are necessary. A personal connection may link the names, or each companion may have a completely different style. Choose a set your household enjoys using and can communicate clearly.",
+      ],
+    },
+    {
+      heading: "Make a pet-name shortlist that fits your household",
+      subheading: "Keep dog results distinct from broader naming ideas",
+      paragraphs: [
+        "This page’s interactive results are dog-name records, even though the broader discussion can help people think about naming other companions. Keep those two uses separate while comparing suggestions. A dog result’s gender, size, personality, and stage labels describe its database record; they do not establish that the name is right for a cat, rabbit, or bird. If you are naming another species, take the sound and spelling as inspiration and consider that animal’s routine and the way your household communicates with it.",
+        "For a home with several pets, place each candidate beside the names already in use and say them as a group. Notice whether two names are easy for caregivers to distinguish, and check that everyone can pronounce the chosen form. A theme can connect the names, but it is not necessary for them to match. Write the spelling and any preferred pronunciation in a shared note for pet sitters or family members. The best shortlist is one that reflects your household without confusing naming prompts with species-specific care advice. For a pet other than a dog, use appropriate care resources for the animal and treat these ideas only as help with the naming conversation.",
       ],
     },
   ],
@@ -178,6 +194,14 @@ export const toolDepthSections: Record<string, ToolDepthSection[]> = {
         "Favorites are stored in the current browser and are not an account or a permanent record on the site. If you want to compare options with another caregiver, copy the list or share it using the controls provided. Then discuss the finalists away from the screen and try them in everyday phrases. A generated batch is only the beginning of a choice that belongs to your household.",
       ],
     },
+    {
+      heading: "Turn a surprise suggestion into a deliberate choice",
+      subheading: "Notice what appealed to you before generating again",
+      paragraphs: [
+        "A random result can be useful even when you do not keep the exact name. Pause over the candidates that create a reaction and describe what you noticed: perhaps the rhythm is easy to say, the spelling feels familiar, or the association reminds you of a place. Those details can guide a more focused search. If none stand out, that is useful too. You may prefer another style, or you may need time away from the list before your own preferences become clearer.",
+        "After saving a few possibilities, compare them in ordinary phrases and ask another caregiver to read the spellings aloud. Keep the names that still feel comfortable after the initial surprise has passed. You can also use the advanced controls to narrow a later batch by a preference you discovered. Random generation does not rank, recommend, or predict which name will suit a dog. It offers variety; your shortlist, conversations, and final choice supply the purpose. If a batch feels too broad, note one feature you did like before adjusting a filter; this keeps the next search connected to your own taste rather than a guess.",
+      ],
+    },
   ],
   male: [
     {
@@ -236,6 +260,14 @@ export const toolDepthSections: Record<string, ToolDepthSection[]> = {
         "If the dog is newly adopted or still learning the home’s routines, introduce the main form gently and use it in positive interactions. Do not expect a response every time, and avoid using the name only when interrupting behavior. The Male filter remains a precise way to browse male-labeled records, while your final choice can reflect any style or personal meaning you prefer.",
       ],
     },
+    {
+      heading: "Share a male-dog name with everyone who cares for him",
+      subheading: "A clear everyday form makes introductions simpler",
+      paragraphs: [
+        "After choosing from the male-only results, settle on one spelling and one main spoken form that regular caregivers can remember. Say it naturally in a greeting and in a calm request for attention, then ask another person whether it was easy to hear. If the name has an unfamiliar pronunciation, write a brief note for a pet sitter or clinic. You can still use affectionate nicknames; explaining which name is used most often helps people avoid introducing several different forms at once.",
+        "The Male filter returns only database entries marked male and excludes female and unisex records; Any is the option for browsing all categories together. The filter is a starting point, not a rule about the dog’s character or the name you must ultimately choose. A finalist can be bold, gentle, humorous, or traditional. Once the household agrees, use it warmly and consistently in everyday life. If the choice later feels uncomfortable, discuss one replacement together and introduce it patiently rather than changing direction after every comment. You can keep a favorite from another category in your personal shortlist while using the Male setting to browse only male records.",
+      ],
+    },
   ],
   female: [
     {
@@ -292,6 +324,14 @@ export const toolDepthSections: Record<string, ToolDepthSection[]> = {
       paragraphs: [
         "A name can begin with a favorite sound, a memory, or a detail you notice when you meet the dog. Over time, you will learn more about the companion’s routines and personality. Choose a name you can continue to enjoy even if the dog surprises you. A style label such as sweet, classic, or bold can help you browse, but it does not have to describe every part of the animal.",
         "The Female filter returns female-labeled records only; select Any if you want to compare female, male, and unisex entries together. Once you have a shortlist, focus on comfort, pronunciation, and personal meaning. You are free to choose a name from another category if it feels right. The tool’s categories support exploration, while the relationship gives the name its significance.",
+      ],
+    },
+    {
+      heading: "Choose a female-dog name for its everyday sound",
+      subheading: "Let personal preference lead after filtering",
+      paragraphs: [
+        "Once the female-only list gives you a focused set of ideas, compare candidates by how they sound in your own voice. Try an ordinary greeting, a quiet attention call, and an introduction to another person. Think about spelling, personal associations, and whether the name is comfortable for everyone who will use it. A traditional feminine style may appeal to you, or you may prefer a bold, playful, familiar, or unexpected choice. The database category does not decide which sound belongs with an individual dog.",
+        "Female returns only entries marked female and excludes male and unisex records; choose Any to see every gender category together. After you pick a finalist, share its spelling and pronunciation with regular caregivers and agree on any everyday nickname. Use the chosen form gently in pleasant moments without expecting an immediate response every time. If the name feels awkward after you have tried it in normal routines, you can revisit the shortlist as a household. The aim is a clear, comfortable choice, not a name that follows someone else’s idea of what a female dog should be called. You can also keep a separate note of names discovered through Any if you want to compare categories later.",
       ],
     },
   ],

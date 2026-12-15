@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import {
   DOG_SIZES,
@@ -33,6 +33,7 @@ import {
 } from "@/lib/sound-preference";
 import type { DogPhoto } from "@/lib/dog-photos";
 import { RotatingDogCards } from "@/components/rotating-dog-cards";
+import { FavoritesDog } from "@/components/favorites-dog";
 
 const quickFilters: Array<{
   icon: string;
@@ -151,7 +152,7 @@ function getPhotoCategory(filter?: QuickFilter) {
 
 export function HeroTool({
   heading = "Dog Name Generator",
-  description = "Explore names for your dog with simple filters for gender, puppy stage, size, personality, and style.",
+  description = "Use this dog name generator to explore names for your dog with simple filters for gender, puppy stage, size, personality, and style.",
   initialFilters,
   pageKey = "home",
 }: HeroToolProps) {
@@ -184,6 +185,27 @@ export function HeroTool({
   const previousFilterKey = useRef("");
   const previouslyGenerated = useRef<string[]>([]);
   const photoCategory = getPhotoCategory(filters.quickFilter);
+
+  useEffect(() => {
+    if (
+      results.length === 0 ||
+      !window.matchMedia("(max-width: 700px)").matches
+    ) {
+      return;
+    }
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    const frame = window.requestAnimationFrame(() => {
+      resultsRef.current?.scrollIntoView({
+        behavior: reducedMotion ? "auto" : "smooth",
+        block: "start",
+      });
+    });
+
+    return () => window.cancelAnimationFrame(frame);
+  }, [results]);
 
   function rotatePhoto(category: keyof typeof toolDogPhotos) {
     const nextPhoto = getDifferentDogPhoto(
@@ -232,18 +254,6 @@ export function HeroTool({
     );
     setResults(batch);
     rotatePhoto(photoCategory);
-
-    if (window.matchMedia("(max-width: 700px)").matches) {
-      const reducedMotion = window.matchMedia(
-        "(prefers-reduced-motion: reduce)",
-      ).matches;
-      window.requestAnimationFrame(() => {
-        resultsRef.current?.scrollIntoView({
-          behavior: reducedMotion ? "auto" : "smooth",
-          block: "start",
-        });
-      });
-    }
 
     if (soundEnabled) {
       try {
@@ -316,7 +326,7 @@ export function HeroTool({
           <div className="hero-tool-grid">
             <div className="generator-device">
               <div className="hero-tool-copy">
-                <p className="hero-eyebrow">DogNameGen</p>
+                <p className="hero-eyebrow">DOGNAMEGEN</p>
                 <h1 id={titleId}>{heading}</h1>
                 <p className="hero-tool-description">{description}</p>
                 <fieldset className="quick-filter-fieldset">
@@ -483,13 +493,19 @@ export function HeroTool({
       </section>
 
       <section className="content-width generated-names-section">
-        {favorites.length > 0 ? (
-          <section aria-labelledby="favorites-title" className="favorites-panel">
-            <div className="favorites-heading">
-              <div>
-                <h2 id="favorites-title">Saved favorites</h2>
-                <p>Your saved names stay in this browser.</p>
-              </div>
+        <section aria-labelledby="favorites-title" className="favorites-panel">
+          <div className="favorites-heading">
+            <div className="favorites-copy">
+              <h2 id="favorites-title">
+                {favorites.length > 0 ? "Saved favorites" : "Your favorites"}
+              </h2>
+              <p>
+                {favorites.length > 0
+                  ? "Your saved names stay in this browser."
+                  : "Save a name with its heart button and it will appear here."}
+              </p>
+            </div>
+            {favorites.length > 0 && (
               <div className="favorite-list-actions">
                 <button
                   className="secondary-action"
@@ -506,7 +522,10 @@ export function HeroTool({
                   Share list
                 </button>
               </div>
-            </div>
+            )}
+            <FavoritesDog />
+          </div>
+          {favorites.length > 0 && (
             <ul className="favorite-name-list">
               {favorites.map((name) => (
                 <li key={name}>
@@ -522,13 +541,8 @@ export function HeroTool({
                 </li>
               ))}
             </ul>
-          </section>
-        ) : (
-          <section aria-labelledby="favorites-title" className="favorites-panel">
-            <h2 id="favorites-title">Your favorites</h2>
-            <p>Save a name with its heart button and it will appear here.</p>
-          </section>
-        )}
+          )}
+        </section>
       </section>
     </>
   );

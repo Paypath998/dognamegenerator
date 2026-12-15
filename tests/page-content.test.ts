@@ -76,6 +76,14 @@ function toolBelowHeroWords(page: (typeof toolPages)[number]): number {
 }
 
 test("the homepage and all five tool pages have 2,000+ words below the generator", () => {
+  const previousCounts: Record<string, number> = {
+    Home: 2087,
+    "Puppy Name Generator": 2463,
+    "Pet Name Generator": 2317,
+    "Random Dog Name Generator": 2263,
+    "Male Dog Name Generator": 2189,
+    "Female Dog Name Generator": 2160,
+  };
   const counts = [
     { page: "Home", words: homepageBelowToolWords() },
     ...toolPages.map((page) => ({
@@ -86,10 +94,25 @@ test("the homepage and all five tool pages have 2,000+ words below the generator
 
   console.info("Visible below-generator word counts:", counts);
   assert.ok(
-    counts.every(({ words }) => words >= 2000),
+    counts.every(
+      ({ page, words }) => words >= (previousCounts[page] ?? 0) + 200,
+    ),
     counts
-      .filter(({ words }) => words < 2000)
-      .map(({ page, words }) => `${page}: ${words} words`)
+      .filter(
+        ({ page, words }) => words < (previousCounts[page] ?? 0) + 200,
+      )
+      .map(
+        ({ page, words }) =>
+          `${page}: ${words} words (needs ${(previousCounts[page] ?? 0) + 200})`,
+      )
       .join("\n"),
+  );
+  assert.ok(
+    toolPages.every((page) =>
+      page.heroDescription
+        .toLowerCase()
+        .includes(page.heading.toLowerCase()),
+    ),
+    "Each tool hero description must contain its page keyword.",
   );
 });

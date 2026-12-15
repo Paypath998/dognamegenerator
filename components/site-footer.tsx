@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { PawMark } from "@/components/paw-mark";
 import { DogPhotoImage } from "@/components/dog-photo";
+import { FavoritesDog } from "@/components/favorites-dog";
 import { footerDogPhotos } from "@/lib/dog-photos";
 
 const toolLinks = [
@@ -100,6 +101,17 @@ export function SiteFooter() {
             </p>
           </div>
         </div>
+        <div className="footer-story">
+          <div>
+            <p className="footer-story-eyebrow">A thoughtful name starts here</p>
+            <h2>Find a name your whole household loves to say.</h2>
+            <p>
+              Explore a few ideas, save the ones that feel right, and try them
+              aloud in your everyday routine.
+            </p>
+          </div>
+          <FavoritesDog />
+        </div>
         <div aria-label="Dogs and families outdoors" className="footer-travel-gallery">
           {footerDogPhotos.map((photo) => (
             <figure className="footer-travel-photo" key={photo.src}>
@@ -113,8 +125,13 @@ export function SiteFooter() {
           ))}
         </div>
         <div className="footer-bottom">
-          <p>Made with ❤️ by Web Master Team</p>
-          <p>© {new Date().getFullYear()} DogNameGen</p>
+          <p>
+            Made with ❤️ by Web Master Team — Tahir Faheem, Web Master —{" "}
+            <a href="https://api.whatsapp.com/send?phone=923014077533">
+              WhatsApp: +92 301 4077533
+            </a>
+          </p>
+          <p>© 2026 DogNameGen</p>
         </div>
       </div>
     </footer>

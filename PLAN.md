@@ -134,3 +134,15 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 
 **Completed locally:** 22 tests pass; lint and production build pass; all 34 routes return HTTP 200 with one H1 and no 320px overflow. Desktop results fit inside the generator panel without scrolling, and mobile generation scrolls to the results. Do not deploy or push without owner approval.
 
+## Final design corrections - completed 2026-12-15
+
+- [x] Include the matching target keyword in every hero description and give the DOGNAMEGEN eyebrow its blue premium treatment.
+- [x] Use fixed-height, non-cropping blog image frames and replace close-up featured-photo mappings with suitable credited local dog photos.
+- [x] Restyle homepage guide cards and the favorites panel in high-contrast warm colors; add a reduced-motion-aware SVG dog ornament.
+- [x] Fill the footer area above the two retained family/trail photos, keep mobile content compact, and apply the exact owner credit and WhatsApp link.
+- [x] Add at least 200 unique words to the homepage, five tools, and all 20 blog posts; update tests to enforce the measured previous-count baselines.
+- [x] Ensure generated results reliably scroll into view on mobile after render and let mobile navigation wrap without horizontal scrolling.
+- [x] Run lint, all tests, production build, 34-route browser checks, 320px overflow checks, all 20 blog-card and 20 article-photo checks at desktop/mobile sizes, and reduced-motion checks.
+
+**Completed locally:** Home 2,307 words; tool pages 2,375–2,676; blog articles 2,211–2,547. ESLint, all 22 tests, and production build pass. All 34 routes return HTTP 200 with one H1 and no 320px page overflow. Do not deploy or push without owner approval.
+

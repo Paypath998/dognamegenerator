@@ -102,3 +102,18 @@
 - Validation: 22 tests passed; ESLint and production build passed; `git diff --check` passed.
 - Browser QA: all 34 sitemap routes returned HTTP 200 and had one H1, the shared header/footer, and no horizontal overflow at 320px. Male and Female each generated six matching names inside the device; filter selection and Generate changed the real photo. Desktop cards fit within a 900px viewport without scrolling; mobile generation scrolled to the results.
 - No deployment or push was made; owner approval remains required.
+
+## 2026-12-15 - Final design corrections
+
+- Added the main keyword naturally to each hero description and styled the DOGNAMEGEN eyebrow with a restrained blue glow.
+- Changed blog-card and article photos to fixed-height, centered `object-fit: contain` frames; replaced close-up photo mappings with better-matched images from the existing credited real-dog pool.
+- Restyled the six homepage guide cards in a high-contrast warm palette and added hover lift.
+- Restyled the favorites panel as a deep warm card and filled its right side with a lightweight original shaded SVG dog animation. The animation stops for reduced-motion preferences.
+- Added a footer story band above the two existing trail photos and updated the exact owner credit line, WhatsApp link, and © 2026 line.
+- Added unique 200+ word sections to the homepage, each tool page, and all 20 blog posts. Moved mobile result scrolling to a post-render effect so results scroll reliably after the cards mount. Wrapped mobile navigation links instead of requiring horizontal scrolling.
+- Updated focused tests to enforce at least 200 added words against the previous page-count baselines and to check tool hero keywords.
+- Visible word counts — Home 2,307; Puppy 2,676; Pet 2,529; Random 2,467; Male 2,396; Female 2,375.
+- Blog word counts — Perfect Name 2,547; Name a Puppy 2,440; Small Dogs 2,360; Large Dogs 2,284; Cute Names 2,285; Funny Names 2,274; Unique Names 2,244; Classic Names 2,345; Food Names 2,326; Girl Names 2,314; Boy Names 2,323; First Week 2,211; Name Length 2,313; Easy to Call 2,303; Calm Dogs 2,221; Playful Dogs 2,278; Brave Dogs 2,225; Smart Dogs 2,213; Adopted Dog 2,272; Naming Mistakes 2,219.
+- Validation: ESLint passed; all 22 tests passed; production build passed; `git diff --check` passed.
+- Browser QA: all 34 routes returned HTTP 200 with one H1 and no 320px page overflow; all 20 blog-card images and all 20 featured images loaded at desktop and mobile sizes with full-image containment; Male/Female generated six matching names; filter and Generate actions changed the dog photo; reduced-motion disabled photo and SVG animations. Desktop/mobile screenshots were reviewed for the homepage hero, blog index, a blog post, favorites panel, and footer.
+- No deployment or push was made; owner approval remains required.

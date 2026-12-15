@@ -1127,6 +1127,209 @@ const supplementalSections: Record<string, BlogPostSection[]> = {
   ],
 };
 
+const thirdBatchSections: Record<string, BlogPostSection[]> = {
+  "how-to-choose-the-perfect-name-for-your-dog": [
+    {
+      heading: "Keep the shortlist useful after the first excitement",
+      subheading: "A familiar routine can reveal what you genuinely like",
+      paragraphs: [
+        "When a new dog arrives, friends and family may offer names quickly, and the first few can feel especially memorable. Give yourself room to revisit the list after the busiest introductions are over. Read each candidate without its description, then say it in the same ordinary phrases. Notice whether the name still feels natural or whether its appeal depended on the moment when you first heard it. You do not need to score every option or collect opinions from everyone you know. A small comparison with the people who will care for the dog is usually easier to discuss and more connected to everyday use.",
+        "Write down the reason each finalist matters to you: perhaps it has an easy rhythm, recalls a family story, or simply makes you smile. Compare that personal reason with practical details such as spelling, pronunciation, and whether it sounds distinct from other household words. If two people prefer different names, ask what they value rather than treating the conversation as a vote. A third option may suit the household better, or one person may be happy to keep a favorite as a nickname. The decision can be thoughtful without becoming a contest or a search for a universally perfect answer.",
+      ],
+    },
+  ],
+  "how-to-name-a-puppy-a-step-by-step-guide": [
+    {
+      heading: "Give a new puppy breathing room between name practice",
+      subheading: "Let the name become part of a calm home routine",
+      paragraphs: [
+        "A puppy arriving in a new home is meeting unfamiliar sounds, people, rooms, and schedules. Name practice does not need to happen constantly. Choose moments when the puppy is nearby and reasonably settled, say the name once in a warm voice, and respond positively to attention. If the puppy is exploring, resting, or focused on something else, wait for another opportunity rather than calling repeatedly. These quiet interactions help the household use the name in a friendly way while allowing the puppy time to adjust to everything else that is new.",
+        "Tell visitors and regular caregivers which form the household is using. Ask them to greet the puppy gently and not to call from different rooms just to see whether the name works. If you have not made a final choice, agree on a temporary option and a time to review it with the people responsible for care. A name can be changed thoughtfully, but switching among several candidates during the same interactions may make communication less clear. Keep the process kind, simple, and flexible; the puppy’s first days are for settling in as well as learning household routines.",
+      ],
+    },
+  ],
+  "best-names-for-small-dogs": [
+    {
+      heading: "Choose a small-dog name without shrinking its personality",
+      subheading: "Size can inspire a name, but it does not set the style",
+      paragraphs: [
+        "A small dog can suit a delicate-sounding name, a grand title, a familiar human name, or an unexpected choice. The contrast between a tiny companion and a bold name can be playful, while a gentle sound may feel right for another household. Neither approach is more correct. Try several styles instead of searching only for words that refer to size. This keeps the dog’s individual character and your personal taste at the center, rather than assuming that a small body must come with a cute or quiet label.",
+        "If you choose a name based on a current detail, such as a coat marking or a small puppy appearance, consider whether you will enjoy that reference later. It can remain affectionate as the dog grows, but it need not define the whole name. Say finalists in the phrases you expect to use at home and in public, and ask regular caregivers whether they can pronounce them comfortably. A name should feel natural to the people who will say it often. The best small-dog shortlist makes room for charm, clarity, and a little surprise without turning size into a rule.",
+      ],
+    },
+  ],
+  "best-names-for-large-dogs": [
+    {
+      heading: "Look beyond imposing names for a large companion",
+      subheading: "The dog’s size does not dictate its character or name",
+      paragraphs: [
+        "Large dogs are often paired with names meant to sound powerful, but a household may prefer a soft, playful, familiar, or understated choice. A gentle name can feel especially personal, while a grand one may be fun because of its contrast with a relaxed dog. Think about the individual companion you are welcoming rather than relying on a stereotype about size. A name does not need to predict confidence, strength, or behavior. It can be chosen for a sound you enjoy, a memory, or a connection that matters to your family.",
+        "Try each candidate in a greeting, a calm request for attention, and an introduction to someone who has not heard it before. Consider how the name will sound in a waiting room or on a walk, and whether caregivers can say it clearly without raising their voices. If the spelling is unusual, decide whether you are comfortable explaining it on a tag or in a care note. A large dog deserves the same thoughtful naming process as any companion: compare a few different styles, avoid assumptions, and choose a form your household can use warmly and consistently.",
+      ],
+    },
+  ],
+  "cute-dog-names-and-how-to-pick-one": [
+    {
+      heading: "Keep a cute name affectionate as your dog grows",
+      subheading: "Choose a sweet sound you will enjoy using in daily life",
+      paragraphs: [
+        "A cute name may come from a small puppy feature, a favorite character, a gentle sound, or a family joke. Before choosing, imagine using it after the first-day excitement has passed. Will it still feel warm when you introduce an adult dog to a neighbor or speak with a clinic? A playful or tender name can suit a dog at any age, but the choice should feel comfortable to the people who use it. You are not required to select the most adorable option on a list simply because the dog is young or small.",
+        "Keep a few candidates that express different kinds of charm and say them aloud in the same phrases. Notice whether you naturally shorten one, whether another caregiver finds the pronunciation easy, and whether the name resembles a common cue or another pet’s name. If a cute association is personal, jot it down so you remember why the name matters. The dog does not need to behave in a particular way to earn the name. A thoughtful choice can be sweet and practical at once, with its deeper meaning coming from the relationship you build together.",
+      ],
+    },
+  ],
+  "funny-dog-names-that-still-work-at-the-park": [
+    {
+      heading: "Make sure the joke stays kind in everyday settings",
+      subheading: "A funny name should still feel comfortable to share",
+      paragraphs: [
+        "Humor can make a dog’s name memorable, especially when it comes from a family story or a harmless contrast. Consider whether the joke will remain enjoyable when you say it around strangers, at a clinic, or while introducing the dog to a child. A name that embarrasses or targets another person may lose its charm outside the original conversation. You can keep a private nickname for home and choose a public everyday form that feels comfortable to everyone who cares for the dog.",
+        "Try the name aloud in a normal voice and ask another caregiver to imagine using it in a busy place. Check spelling and pronunciation, and consider whether the dog’s name could be confused with a cue or another pet’s name. The point is not to make every choice serious; it is to make sure the humor remains affectionate rather than burdensome. If the name still makes the household smile after several ordinary repetitions, it may be a strong finalist. A playful name can be distinctive while still being easy to say kindly and clearly. If the joke needs a long explanation every time, consider whether a simpler everyday version would preserve the warmth without making introductions uncomfortable.",
+      ],
+    },
+  ],
+  "unique-dog-names-nobody-else-is-using": [
+    {
+      heading: "Make a distinctive name easy to explain and remember",
+      subheading: "Originality can come from a personal detail",
+      paragraphs: [
+        "A name can feel unique because it connects to a place, a family memory, a favorite sound, or two ideas combined in a way that matters to you. You do not need to invent an unfamiliar spelling to make the choice personal. Start with words, people, landscapes, or stories you genuinely enjoy, then see whether any could become a comfortable name. If you borrow a word from another language or culture, check its meaning and context with a reliable source before presenting an origin as fact. A personal association is valid even when it is simply your own.",
+        "Distinctive spellings and uncommon sounds can require explanation, so test how you would share the name on a tag, at a clinic, or with a pet sitter. Ask someone to read it aloud without hearing the pronunciation first. If it is hard to say, you might keep the original spelling and choose a clear everyday nickname. Avoid claims that a name is unused everywhere; uniqueness is personal and changes with the people and places around you. The goal is not to prove rarity but to choose something meaningful, understandable, and comfortable in daily life.",
+      ],
+    },
+  ],
+  "classic-dog-names-that-never-go-out-of-style": [
+    {
+      heading: "Give a familiar name a connection of your own",
+      subheading: "A classic choice can still feel personal",
+      paragraphs: [
+        "A familiar dog name may feel appealing because it is easy to recognize, spell, and pronounce. It can still become personal through the way your household uses it or through a story that connects it to the dog. Consider whether the sound feels natural in your voice and whether you like it apart from its familiarity. You do not have to choose an uncommon name to make the decision meaningful. A classic option can be the right fit because it is warm, clear, and comfortable to say.",
+        "If you worry that a well-known name feels too ordinary, look at its spelling, nickname possibilities, or a private association that gives it a new layer. Check that the everyday form is distinct from other pets and household cues. You can also pair a classic first name with a less familiar middle name for tags or family use, while keeping one short form for attention. The name’s meaning will come from your life with the dog rather than from how many other people have chosen it. Choose based on comfort and connection, not pressure to be different.",
+      ],
+    },
+  ],
+  "food-inspired-dog-names": [
+    {
+      heading: "Keep food-themed names separate from feeding choices",
+      subheading: "A playful name is not a suggestion about what to offer",
+      paragraphs: [
+        "Food can provide vivid sounds and affectionate associations for a dog name, from a familiar fruit to a favorite dessert. Choose the word because you enjoy saying it, not because it describes a diet or recommends a treat. A name is a label for your companion; it does not make a food safe for dogs. Keep feeding decisions separate and rely on veterinary guidance when you have questions about a dog’s diet or an ingredient. This distinction is especially important when the name is shared with children or visitors.",
+        "Try a food-inspired finalist in an everyday greeting and imagine introducing it to someone who does not know the reference. If the spelling is unfamiliar, write down how you want it pronounced. Some names may sound like common kitchen words or commands, so say them beside household cues and other pet names before deciding. A personal recipe, a travel memory, or a family tradition can make the association meaningful, but you do not need to explain it every time. Keep the name simple enough for regular caregivers and let the story remain an enjoyable extra.",
+      ],
+    },
+  ],
+  "girl-dog-names-sweet-strong-and-stylish-ideas": [
+    {
+      heading: "Choose a girl-dog name without relying on expectations",
+      subheading: "Sweet, bold, classic, and unusual are all options",
+      paragraphs: [
+        "A female dog can have a traditionally feminine name, a confident short sound, a humorous choice, or a name that carries no gender association for your household. Consider the dog in front of you and the sound you enjoy rather than assuming a particular style is required. If a meaning matters, confirm its origin through a reliable reference; short descriptions on a name list are prompts, not formal histories. A personal connection can be reason enough, even when it does not fit a familiar naming theme.",
+        "The Female filter returns female-only records, while Any opens the search to male and unisex entries as well. After browsing, choose a manageable shortlist and say each name in an ordinary greeting and introduction. Check whether caregivers can pronounce the choice and whether its spelling is easy to share. A name should not impose a personality or role on the dog. You are choosing a sound for a relationship that will develop over time, so prioritize comfort, kindness, and a form the household can use consistently. If you like an unexpected name from another category, your own preference matters more than a label.",
+      ],
+    },
+  ],
+  "boy-dog-names-strong-friendly-and-fun-ideas": [
+    {
+      heading: "Let a male dog’s name reflect your taste, not a stereotype",
+      subheading: "A masculine-sounding name is only one possible direction",
+      paragraphs: [
+        "Some households like a strong rhythm for a male dog; others prefer a gentle, familiar, or humorous name. You can explore all of those styles without assuming that a boy dog should appear tough or behave in a particular way. A name does not predict confidence, size, or temperament. If you are drawn to a bold option, compare it with a softer sound and see which feels natural when spoken. The contrast can help you identify your preference rather than simply following a convention.",
+        "The Male filter returns only male-labeled names and does not include unisex entries; choose Any to browse every gender category. Use that focused list as a starting point, then make the final choice based on sound, spelling, and personal meaning. Ask regular caregivers to try the finalists and agree on a main spoken form. If the name has a story, describe it as your reason for choosing it unless you have checked a factual origin. A thoughtful name can be strong, friendly, playful, or understated, and the dog does not need to match a label. Keep names you like from other categories in a separate note if you want to compare them later.",
+      ],
+    },
+  ],
+  "puppy-names-for-your-first-week-together": [
+    {
+      heading: "Make the first week about settling in, not testing a name",
+      subheading: "Use calm moments and leave space for rest",
+      paragraphs: [
+        "A puppy’s first week includes new rooms, people, sounds, and routines. Name practice can happen naturally during a greeting, a quiet play moment, or a meal, but it does not need to fill the day. Say the chosen name once in a warm voice when the puppy is nearby and available, then notice any attention without demanding a response. If the puppy seems tired or busy, allow a break. A relaxed rhythm makes the name part of a welcoming home rather than another source of pressure.",
+        "Ask household members and visitors to use the same main form. Explain its pronunciation and avoid calling the puppy from several directions to see who gets a reaction. If the name is still undecided, keep a short shared list and choose a temporary form only when necessary. Review the finalists after the busiest moments have passed, using sound and comfort rather than a single response as your guide. The puppy may need time to settle, and the people may need time to become used to a name. Both can happen patiently without rushing a final decision.",
+      ],
+    },
+  ],
+  "how-long-should-a-dog-name-be": [
+    {
+      heading: "Think about the spoken form as well as the written name",
+      subheading: "A longer name can have a comfortable everyday version",
+      paragraphs: [
+        "There is no required length for a dog’s name. A longer choice may feel expressive or carry a story, while a short name may be convenient to say quickly. What matters is whether the household can pronounce it naturally and distinguish it from other names and common cues. Try the full version in a greeting and a calm attention call. If people naturally shorten it, decide whether that nickname will be the main form used for everyday communication. The best test is how the chosen form feels to the people who will use it regularly, not a syllable count.",
+        "Write down the full spelling and any preferred spoken version for other caregivers. A pet sitter or clinic may see the formal name, while family members use a nickname at home; that arrangement can work when everyone understands it. Avoid assuming that a certain number of syllables guarantees clarity or learning. Say the candidate from a few steps away at a normal volume and ask someone else whether it is easy to understand. Choose a length that feels right to your household, then use one consistent spoken form in familiar moments.",
+      ],
+    },
+  ],
+  "dog-names-that-are-easy-to-call-and-train-with": [
+    {
+      heading: "Keep a name distinct from cues without treating it as a command",
+      subheading: "A name can invite attention while separate words guide actions",
+      paragraphs: [
+        "A dog’s name is often used to get attention, while a separate cue can communicate what action you want. Keeping those roles clear can make everyday communication easier for people. Compare the candidate with words you commonly use at home and with other pet names. If two sounds are very similar, consider a nickname or a different finalist. These are practical checks rather than strict language rules; a name that matters to your household may still be the right choice when used thoughtfully.",
+        "When practicing, say the name once in a calm voice and respond positively to attention. Avoid repeating it as a warning or using it only when you need to interrupt behavior. If you are working on training beyond name familiarity, use a qualified trainer or other suitable guidance for the specific skill. A name does not teach a command by itself, and a clear name cannot replace patient instruction. Choose a word caregivers can pronounce consistently, then let its everyday use remain friendly and distinct from other cues. If a cue and name sound alike, changing one form may make them easier for people to keep separate.",
+      ],
+    },
+  ],
+  "names-for-calm-dogs": [
+    {
+      heading: "Do not let a calm-sounding name become a fixed label",
+      subheading: "A dog’s behavior can vary with the moment and setting",
+      paragraphs: [
+        "A gentle or quiet name may appeal because of its soft rhythm, a peaceful association, or the way it sounds with the dog’s appearance. Choose it for that reason rather than expecting the dog to remain calm in every situation. A companion may be relaxed at home and curious outdoors, or may still be settling into a new environment. Names can express what you enjoy without predicting personality. If the dog’s temperament is not yet familiar, a sound-based or personally meaningful choice can leave room for change.",
+        "Say the finalists in both a quiet greeting and a brighter everyday voice. Consider whether the name remains clear without needing to call loudly, and whether another household word sounds similar. If a name has a cultural or language association, verify factual details separately instead of relying on a short label. Keep the shortlist balanced with different styles so you can notice what feels comfortable. The final choice belongs to the people who care for the dog, and it can be gentle, bold, classic, or playful regardless of the dog’s behavior in one moment.",
+      ],
+    },
+  ],
+  "names-for-playful-and-energetic-dogs": [
+    {
+      heading: "Choose a lively name without making energy an expectation",
+      subheading: "Playfulness is inspiration, not a promise about behavior",
+      paragraphs: [
+        "A lively name can celebrate a favorite game, a funny household moment, or a sound that feels upbeat. It does not need to imply that the dog should be active all the time. Puppies and adult dogs need rest, and behavior can vary with age, health, environment, and mood. If the dog is new to your home, give it time to settle before treating one burst of excitement as a complete picture. A playful name can remain affectionate even as routines change.",
+        "Compare candidates in a cheerful greeting and in a quieter introduction so you know how they feel across settings. Ask whether the spelling is clear to other caregivers and whether the name resembles a cue or another pet’s name. If a humorous reference is involved, check that it remains kind and comfortable to use in public. Choose the sound because you enjoy it, then use it consistently in ordinary interactions. The name should welcome the dog as an individual, not require the animal to perform an energetic personality for the people around it. A lively word can still suit a dog that rests quietly or prefers a slower routine.",
+      ],
+    },
+  ],
+  "names-for-brave-and-confident-dogs": [
+    {
+      heading: "Keep confidence-themed names separate from protection claims",
+      subheading: "A bold name does not define a dog’s role or behavior",
+      paragraphs: [
+        "A brave-sounding name may reflect a favorite story, a family value, or a playful contrast. It should not be treated as a promise that the dog will protect a home or behave in a particular way. Confidence can look different across situations, and a new companion may need time to feel comfortable. Choose a name for the sound or meaning you enjoy, not as a label the dog must live up to. For behavior and safety questions, seek appropriate professional guidance rather than relying on a name.",
+        "Say each candidate in an everyday greeting and imagine sharing it with a veterinarian, neighbor, or pet sitter. A bold name can still be easy to pronounce and warm in tone. Check that it does not resemble a common cue or another pet’s name, and verify any claimed origin if that detail matters to you. You can balance a strong choice with a gentle nickname, or choose something understated instead. The best fit is one the household can say comfortably and that leaves the dog room to show its own personality over time. A name can express your sense of humor or admiration without assigning a job to the dog.",
+      ],
+    },
+  ],
+  "names-for-smart-dogs": [
+    {
+      heading: "Treat an intelligent-sounding name as a lighthearted choice",
+      subheading: "A name should not become a test or a claim",
+      paragraphs: [
+        "A clever name may connect to a favorite inventor, a book character, a puzzle, or an amusing wordplay idea. It can be a fun reference without making a claim about a dog’s intelligence. Dogs learn and respond in individual ways, and a name does not measure ability. If the dog is newly adopted or still learning the home, avoid treating missed responses as proof that the name is unsuitable. Choose the candidate because you like its sound and association, then allow the relationship to develop without a performance expectation.",
+        "Try saying the name in a calm greeting and in an introduction to someone who does not know the reference. Make sure caregivers can pronounce it and that its spelling is easy to share. If the name comes from a language, a cultural figure, or a historical source, check its context before explaining the origin as fact. A private joke or personal association needs no public explanation. Keep a few finalists with different levels of wordplay, and select the one that remains enjoyable in everyday use rather than the one that seems cleverest on a list.",
+      ],
+    },
+  ],
+  "should-you-rename-an-adopted-dog": [
+    {
+      heading: "Coordinate a name change with the dog’s new routines",
+      subheading: "Keep the rest of the transition calm and familiar",
+      paragraphs: [
+        "An adopted dog may be adjusting to a new household, schedule, people, and sounds. If you decide to change the name, make the plan simple for everyone involved: choose one form, share its pronunciation, and use it in calm, positive moments. You do not need to test the dog repeatedly or decide based on one response. Ask a shelter, foster caregiver, or previous owner how the existing name was used when that information is available, but remember that the final choice belongs to the people responsible for the dog’s care.",
+        "Some households prefer a name with a sound similar to the previous one; others choose a completely different word. Neither approach is mandatory. Consider which option feels natural and whether the dog seems familiar with the old sound, then keep the surrounding routine predictable. If the dog is having broader adjustment or behavior difficulties, seek help from a qualified trainer or veterinarian. A name change should be one considerate part of a transition, not a substitute for patient handling, rest, and time to become comfortable in the new home. Share the decision with everyone who will care for the dog so the new form is used consistently.",
+      ],
+    },
+  ],
+  "dog-naming-mistakes-to-avoid": [
+    {
+      heading: "Do not confuse a useful checklist with a universal rule",
+      subheading: "The right name depends on your dog and household",
+      paragraphs: [
+        "Advice about pronunciation, spelling, length, or public comfort can help you notice details, but no checklist can choose a name for every family. A longer name may work well with a familiar nickname; an unusual spelling may carry a personal story; a common name may still feel completely right. Treat each suggestion as a question to consider, not a rule that automatically disqualifies a favorite. The goal is to make a thoughtful choice the household can use, not to satisfy an abstract standard or win approval from strangers.",
+        "It is also a mistake to treat a name as a promise about behavior, training, or personality. A name does not guarantee attention, create confidence, or prove that a dog is calm or clever. If you need help with training, health, or behavior, look for guidance suited to that concern. For naming, compare a manageable list, say the options aloud, and agree on one everyday form. You can revisit a choice if it becomes uncomfortable, but there is no need to change a name only because it is familiar, different, or not another person’s favorite.",
+      ],
+    },
+  ],
+};
+
 const additionalFaqs: Record<string, FaqItem[]> = {
   "boy-dog-names-strong-friendly-and-fun-ideas": [
     {
@@ -1375,6 +1578,7 @@ export function getBlogPostSections(post: BlogPost): BlogPostSection[] {
     ...post.sections,
     ...(longformSections[post.slug] ?? []),
     ...(supplementalSections[post.slug] ?? []),
+    ...(thirdBatchSections[post.slug] ?? []),
   ];
 }
 

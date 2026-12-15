@@ -58,7 +58,7 @@ export const puppyToolPage: ToolPageDefinition = {
   metaDescription:
     "Use the puppy name generator to explore gentle, playful, and easy-to-call ideas. Filter by size, personality, or style, then save favorites as you decide.",
   heroDescription:
-    "Explore puppy name ideas with the puppy filter already selected. Add size, personality, or style preferences, then save names that feel right.",
+    "Use this puppy name generator to explore puppy names with filters for size, personality, and style.",
   initialFilters: { quickFilter: "puppy" },
   updatedLabel,
   overviewHeading: "What the puppy name generator offers",
@@ -202,7 +202,7 @@ export const petToolPage: ToolPageDefinition = {
   metaDescription:
     "Try the pet name generator for dog-first ideas and inspiration for cats and small pets. Filter name ideas, compare meanings, and save favorites in your browser.",
   heroDescription:
-    "Start with dog-name ideas, then explore a separate set of prompts for cats and small pets. The filters are ready for a broad dog-name search.",
+    "Use this pet name generator to browse dog-name ideas and compare size, personality, and style.",
   initialFilters: { quickFilter: "any" },
   updatedLabel,
   overviewHeading: "How the pet name generator works",
@@ -349,7 +349,7 @@ export const randomToolPage: ToolPageDefinition = {
   metaDescription:
     "Use the random dog name generator to discover playful, funny ideas in six-name batches. Adjust style and other filters, save favorites, or reroll for more.",
   heroDescription:
-    "Get a surprise batch of funny dog names. The funny style filter is preset, and you can change it or add other preferences before generating.",
+    "Use this random dog name generator to uncover ideas, then narrow them by size, personality, or style.",
   initialFilters: { quickFilter: "any", style: "funny" },
   updatedLabel,
   overviewHeading: "What the random dog name generator does",
@@ -493,7 +493,7 @@ export const maleToolPage: ToolPageDefinition = {
   metaDescription:
     "Browse male dog names with meanings, from classic, strong, and tough-sounding ideas to playful picks. Filter by size, personality, or style and save favorites.",
   heroDescription:
-    "Browse names for male dogs with the Male filter selected. Compare short meanings, then refine by size, personality, or style.",
+    "Use this male dog name generator to explore male-only names with filters for size, personality, and style.",
   initialFilters: { quickFilter: "male" },
   updatedLabel,
   overviewHeading: "How the male dog name generator helps",
@@ -637,7 +637,7 @@ export const femaleToolPage: ToolPageDefinition = {
   metaDescription:
     "Explore female dog names with meanings, from sweet, elegant, or sassy choices to bold, playful ideas. Filter by size, personality, or style and save favorites.",
   heroDescription:
-    "Explore names for female dogs with the Female filter selected. Compare short meanings, then refine by size, personality, or style.",
+    "Use this female dog name generator to explore female-only names with filters for size, personality, and style.",
   initialFilters: { quickFilter: "female" },
   updatedLabel,
   overviewHeading: "How the female dog name generator helps",

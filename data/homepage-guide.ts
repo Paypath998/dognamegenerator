@@ -101,4 +101,12 @@ export const homepageGuideSections: HomeGuideSection[] = [
       "Keep introductions warm and unhurried. A visitor does not need to repeat the name or test whether the dog responds. Encourage them to speak gently and give the dog space to approach or rest. The name is one part of welcoming a companion; calm handling, familiar routines, and patience also matter. Clear communication among caregivers makes the name easier to use without turning it into a performance.",
     ],
   },
+  {
+    heading: "Make the final choice practical and personal",
+    subheading: "A name should feel good to say in the life you share",
+    paragraphs: [
+      "Once a few names remain, compare them in the same ordinary situations instead of trying to imagine a perfect answer. Say each one in a greeting, a calm request for attention, and a short introduction to someone else. Notice whether the pronunciation comes naturally, whether the spelling is easy to share, and whether you still enjoy the sound after repeating it several times. If the dog has already joined your household, remember that a quiet or distracted response is not a verdict on a name. You are checking how the choice feels to the people who will use it.",
+      "A personal connection can be meaningful even when it is not obvious to anyone else. Write down the memory, sound, or association that made a candidate stand out, and keep that reason beside the practical notes. Ask regular caregivers to try the finalists and agree on one everyday form before visitors start offering alternatives. You may keep affectionate nicknames, but a shared main name makes handoffs clearer. There is no need to find a rare word or a name with a grand origin story. Choose one your household can use comfortably and warmly, then let its meaning grow through daily life together.",
+    ],
+  },
 ];
