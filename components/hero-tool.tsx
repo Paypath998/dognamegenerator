@@ -24,13 +24,14 @@ import {
   subscribeToFavorites,
 } from "@/lib/favorites";
 import { playHappyDogSound } from "@/lib/happy-dog-sound";
-import { toolDogPhotos } from "@/lib/dog-photos";
+import { getDifferentDogPhoto, toolDogPhotos } from "@/lib/dog-photos";
 import {
   getServerSoundEnabledSnapshot,
   getSoundEnabledSnapshot,
   saveSoundPreference,
   subscribeToSoundPreference,
 } from "@/lib/sound-preference";
+import type { DogPhoto } from "@/lib/dog-photos";
 import { RotatingDogCards } from "@/components/rotating-dog-cards";
 
 const quickFilters: Array<{
@@ -43,6 +44,10 @@ const quickFilters: Array<{
   { icon: "🐾", label: "Puppy", value: "puppy" },
   { icon: "✦", label: "Any", value: "any" },
 ];
+
+const quickFilterValues: QuickFilter[] = ["male", "female", "puppy", "any"];
+const resultIcons = ["✿", "🐶", "🐾", "♥", "✦", "❋"];
+const resultTones = ["orange", "pink", "blue", "purple", "brown", "teal"];
 
 type HeroToolProps = {
   heading?: string;
@@ -81,9 +86,11 @@ function NameResultCard({
   onCopy,
   index,
 }: NameResultCardProps) {
+  const genderLabel = name.gender === "unisex" ? "Unisex" : titleCase(name.gender);
   return (
     <article
       className="name-result-card"
+      data-tone={resultTones[index % resultTones.length]}
       data-gender={name.gender}
       data-name={name.name}
       data-personality={name.personality.join(",")}
@@ -93,9 +100,7 @@ function NameResultCard({
       data-testid="result-card"
     >
       <div className="result-card-topline">
-        <span aria-hidden="true" className="result-paw">
-          ♥
-        </span>
+        <span className="result-card-label">Name idea {index + 1}</span>
         <div className="result-card-actions">
           <button
             aria-label={`${favorite ? "Remove" : "Save"} ${name.name} ${favorite ? "from" : "to"} favorites`}
@@ -119,22 +124,29 @@ function NameResultCard({
           </button>
         </div>
       </div>
-      <h3 className="result-name">{name.name}</h3>
+      <h3 className="result-name">
+        <span aria-hidden="true" className="result-name-icon">
+          {resultIcons[index % resultIcons.length]}
+        </span>
+        {name.name}
+      </h3>
       <p className="result-meaning">{name.meaning}</p>
       <p className="result-personality">
-        {name.personality.slice(0, 2).map(titleCase).join(" · ")}
+        {titleCase(name.stage)} · {titleCase(name.size)} size
       </p>
       <div className="result-tags">
-        <span>{name.gender === "unisex" ? "Unisex" : titleCase(name.gender)}</span>
-        <span>{name.stage === "any" ? "Any age" : titleCase(name.stage)}</span>
-        <span>{titleCase(name.size)}</span>
+        <span>{titleCase(name.personality[0])}</span>
         <span>{titleCase(name.style[0])}</span>
+        <span>{genderLabel} style</span>
       </div>
-      <span aria-hidden="true" className="result-order">
-        {String(index + 1).padStart(2, "0")}
-      </span>
     </article>
   );
+}
+
+function getPhotoCategory(filter?: QuickFilter) {
+  return filter === "male" || filter === "female" || filter === "puppy"
+    ? filter
+    : "any";
 }
 
 export function HeroTool({
@@ -154,6 +166,9 @@ export function HeroTool({
   const titleId = `${pageKey}-title`;
   const [results, setResults] = useState<DogName[]>([]);
   const [photoCycle, setPhotoCycle] = useState(0);
+  const [dogPhoto, setDogPhoto] = useState<DogPhoto>(
+    () => toolDogPhotos[getPhotoCategory(initialFilters?.quickFilter)][0],
+  );
   const [notice, setNotice] = useState("");
   const resultsRef = useRef<HTMLDivElement>(null);
   const favorites = useSyncExternalStore(
@@ -168,24 +183,24 @@ export function HeroTool({
   );
   const previousFilterKey = useRef("");
   const previouslyGenerated = useRef<string[]>([]);
-  const photoCategory =
-    filters.quickFilter === "male" ||
-    filters.quickFilter === "female" ||
-    filters.quickFilter === "puppy"
-      ? filters.quickFilter
-      : "any";
-  const photos = toolDogPhotos[photoCategory];
-  const dogPhoto = photos[photoCycle % photos.length];
+  const photoCategory = getPhotoCategory(filters.quickFilter);
+
+  function rotatePhoto(category: keyof typeof toolDogPhotos) {
+    const nextPhoto = getDifferentDogPhoto(
+      toolDogPhotos[category],
+      dogPhoto.src,
+    );
+    setDogPhoto(nextPhoto);
+    setPhotoCycle((cycle) => cycle + 1);
+  }
 
   function updateFilter<Key extends keyof GeneratorFilters>(
     key: Key,
     value: GeneratorFilters[Key],
   ) {
     setFilters((current) => ({ ...current, [key]: value }));
-    if (key === "quickFilter") {
-      setPhotoCycle((cycle) =>
-        value === filters.quickFilter ? cycle + 1 : 0,
-      );
+    if (key === "quickFilter" && typeof value === "string" && isChoice(value, quickFilterValues)) {
+      rotatePhoto(getPhotoCategory(value));
     }
     setResults([]);
     previousFilterKey.current = "";
@@ -216,7 +231,7 @@ export function HeroTool({
       ]),
     );
     setResults(batch);
-    setPhotoCycle((cycle) => cycle + 1);
+    rotatePhoto(photoCategory);
 
     if (window.matchMedia("(max-width: 700px)").matches) {
       const reducedMotion = window.matchMedia(
@@ -225,7 +240,7 @@ export function HeroTool({
       window.requestAnimationFrame(() => {
         resultsRef.current?.scrollIntoView({
           behavior: reducedMotion ? "auto" : "smooth",
-          block: "nearest",
+          block: "start",
         });
       });
     }

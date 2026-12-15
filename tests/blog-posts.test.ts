@@ -5,6 +5,11 @@ import {
   blogPosts,
   getRelatedBlogPosts,
 } from "@/data/blog-posts";
+import {
+  getBlogPostFaqs,
+  getBlogPostSections,
+} from "@/data/blog-depth";
+import { blogFeaturedPhotos } from "@/lib/dog-photos";
 import { TOOL_ROUTES } from "@/lib/tool-routes";
 
 const expectedTitles = [
@@ -42,14 +47,15 @@ function visibleWordCount(postIndex: number): number {
     "Explore related name tools",
     post.toolsIntro,
     ...post.toolLinks.flatMap((tool) => [tool.label, tool.reason]),
-    ...post.sections.flatMap((section) => [
+    ...getBlogPostSections(post).flatMap((section) => [
       section.heading,
+      section.subheading ?? "",
       ...section.paragraphs,
     ]),
     "Related reading",
     ...related.flatMap((item) => [item.title, item.excerpt]),
     "Frequently asked questions",
-    ...post.faqs.flatMap((faq) => [faq.question, faq.answer]),
+    ...getBlogPostFaqs(post).flatMap((faq) => [faq.question, faq.answer]),
     "About the author",
     "Tahir Faheem writes practical dog-naming guidance for DogNameGen. He focuses on clear, original advice that helps owners make a thoughtful choice for their companion.",
     "Contact supportwebmaster899@gmail.com or use WhatsApp for development or marketing.",
@@ -106,16 +112,19 @@ test("each article meets content, metadata, FAQ, image, and link requirements", 
         `${post.slug} description has ${post.description.length} characters`,
       );
     }
-    if (wordCount < 900 || wordCount > 1500) {
+    if (wordCount < 2000) {
       issues.push(`${post.slug} visible content has ${wordCount} words`);
     }
-    if (post.sections.length < 5) {
-      issues.push(`${post.slug} has fewer than five content sections`);
+    if (getBlogPostSections(post).length < 11) {
+      issues.push(`${post.slug} has fewer than eleven content sections`);
     }
-    if (post.faqs.length !== 3) {
-      issues.push(`${post.slug} does not have three FAQs`);
+    if (getBlogPostFaqs(post).length !== 5) {
+      issues.push(`${post.slug} does not have five FAQs`);
     }
-    if (post.inContentIllustrations.length !== 2 || !post.imageAlt.trim()) {
+    if (
+      post.inContentIllustrations.length !== 2 ||
+      !blogFeaturedPhotos[post.slug]?.alt.trim()
+    ) {
       issues.push(`${post.slug} does not have complete illustrations`);
     }
     if (
@@ -148,12 +157,29 @@ test("each article meets content, metadata, FAQ, image, and link requirements", 
     if (incomingPages < 2) {
       issues.push(`${post.slug} is not linked from two other pages`);
     }
-    if (post.faqs.some((faq) => !faq.question.trim() || !faq.answer.trim())) {
+    if (
+      getBlogPostFaqs(post).some(
+        (faq) => !faq.question.trim() || !faq.answer.trim(),
+      )
+    ) {
       issues.push(`${post.slug} has an empty FAQ`);
     }
   }
 
-  const articleCopy = JSON.stringify(blogPosts).toLowerCase();
+  const articleCopy = JSON.stringify(
+    blogPosts.map((post) => ({
+      ...post,
+      sections: getBlogPostSections(post),
+      faqs: getBlogPostFaqs(post),
+    })),
+  ).toLowerCase();
+  console.info(
+    "Visible blog article word counts:",
+    blogPosts.map((post, index) => ({
+      page: post.title,
+      words: visibleWordCount(index),
+    })),
+  );
   const prohibitedContent = [
     ["a", "k", "c"].join(""),
     ["ai", "powered"].join("-"),

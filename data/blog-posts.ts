@@ -27,6 +27,7 @@ export type BlogIllustrationKind =
 
 export type BlogPostSection = {
   heading: string;
+  subheading?: string;
   paragraphs: [string, string];
 };
 

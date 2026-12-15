@@ -8,6 +8,10 @@ import {
   getRelatedBlogPosts,
   type BlogPost as BlogPostContent,
 } from "@/data/blog-posts";
+import {
+  getBlogPostFaqs,
+  getBlogPostSections,
+} from "@/data/blog-depth";
 import { blogFeaturedPhotos } from "@/lib/dog-photos";
 import { blogPostingSchema } from "@/lib/schema";
 import { socialMetadata } from "@/lib/social-metadata";
@@ -17,10 +21,9 @@ const siteUrl = "https://dognamegenerator.online";
 
 export function BlogPostPage({ post }: { post: BlogPostContent }) {
   const relatedPosts = getRelatedBlogPosts(post);
-  const featuredPhoto = {
-    ...blogFeaturedPhotos[post.slug],
-    alt: post.imageAlt,
-  };
+  const sections = getBlogPostSections(post);
+  const faqs = getBlogPostFaqs(post);
+  const featuredPhoto = blogFeaturedPhotos[post.slug];
   const bodyIllustrations = new Map([
     [0, post.inContentIllustrations[0]],
     [2, post.inContentIllustrations[1]],
@@ -81,11 +84,12 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
         </aside>
 
         <div className="blog-article-body">
-          {post.sections.map((section, index) => {
+          {sections.map((section, index) => {
             const illustration = bodyIllustrations.get(index);
             return (
               <section className="blog-content-section" key={section.heading}>
                 <h2>{section.heading}</h2>
+                {section.subheading && <h3>{section.subheading}</h3>}
                 {section.paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
@@ -115,7 +119,7 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
           className="blog-faq-section"
         >
           <h2 id="blog-faq-title">Frequently asked questions</h2>
-          <FaqAccordion items={post.faqs} />
+          <FaqAccordion items={faqs} />
         </section>
 
         <aside aria-labelledby="author-title" className="blog-author-box">

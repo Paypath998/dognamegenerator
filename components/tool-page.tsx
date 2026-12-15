@@ -9,6 +9,7 @@ import {
   getToolExamples,
   type ToolPageDefinition,
 } from "@/data/tool-pages";
+import { getToolDepthSections } from "@/data/tool-depth";
 import { TOOL_ROUTES } from "@/lib/tool-routes";
 import {
   howToSchema,
@@ -167,6 +168,20 @@ export function ToolPage({ page }: { page: ToolPageDefinition }) {
             </table>
           </div>
         </section>
+
+        {getToolDepthSections(page.key).map((section, index) => (
+          <section
+            aria-labelledby={`${page.key}-deep-${index}-title`}
+            className="tool-content-section tool-depth-section"
+            key={section.heading}
+          >
+            <h2 id={`${page.key}-deep-${index}-title`}>{section.heading}</h2>
+            <h3>{section.subheading}</h3>
+            {section.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </section>
+        ))}
 
         <section
           aria-labelledby={`${page.key}-accuracy-title`}

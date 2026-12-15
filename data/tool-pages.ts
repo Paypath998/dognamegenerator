@@ -498,14 +498,14 @@ export const maleToolPage: ToolPageDefinition = {
   updatedLabel,
   overviewHeading: "How the male dog name generator helps",
   overview: [
-    "This male dog name generator starts with the Male filter selected and returns male and unisex database entries. Each result includes a short meaning and descriptive tags, giving you context as you compare classic, strong, tough-sounding, playful, or understated choices.",
+    "This male dog name generator starts with the Male filter selected and returns only database entries marked male. Each result includes a short meaning and descriptive tags, giving you context as you compare classic, strong, tough-sounding, playful, or understated choices. Unisex and female entries are available when you choose Any.",
     "The page is for anyone choosing a name for a male dog, whether you already have a tone in mind or are still exploring. The filter does not decide what a dog should be called, and a name's category does not define the animal's character. Use the results as a practical shortlist and select a name that feels right to say every day.",
   ],
   benefits: [
     {
       title: "Start with the male filter",
       description:
-        "Male is selected on arrival and includes male and unisex entries, so the first batch matches a broad male-dog search.",
+        "Male is selected on arrival and returns only entries marked male. Choose Any when you want to include unisex names.",
       illustration: "choice",
       alt: "Illustration of a male dog name card",
     },
@@ -536,7 +536,7 @@ export const maleToolPage: ToolPageDefinition = {
   steps: [
     {
       name: "Start with male suggestions",
-      text: "The Male quick filter is preselected and includes unisex records too. Keep it in place for a broad search aimed at male dogs.",
+      text: "The Male quick filter is preselected and returns only male records. Choose Any to browse male, female, and unisex entries together.",
     },
     {
       name: "Choose a style or quality",
@@ -557,15 +557,15 @@ export const maleToolPage: ToolPageDefinition = {
   ],
   examplesHeading: "Male dog names with meanings",
   examplesIntro:
-    "These entries match the male quick filter, which includes male and unisex records. The meaning column repeats the database description so the page's examples stay consistent with the generator.",
+    "These examples match the Male quick filter and contain only records marked male. The meaning column repeats the database description so the page's examples stay consistent with the generator.",
   exampleFilters: { quickFilter: "male" },
   accuracy: [
-    "The Male quick filter includes records marked male and records marked unisex. It does not include female-only records. Life stage is open unless you select another quick filter or adjust other preferences.",
+    "The Male quick filter returns only records marked male. It excludes female and unisex records; choose Any to include all three gender labels. Life stage is open unless you select Puppy or adjust another preference.",
     "Style and personality tags are categories assigned to the name records, not measurements of a dog's behavior. A strong or classic impression is also subjective. Use the tags to explore and rely on your own experience when judging whether a name suits your dog.",
   ],
   relationships: [
     "For a broader search, use the homepage dog name generator with Any selected. The female and puppy pages offer different presets, while the random page starts with its Funny style selection for a more playful browse.",
-    "You can also compare names by sound rather than by gender label. Some households prefer a unisex name; the male filter already includes those records. Save a small set and say each candidate alongside your family name, common cues, and the names of other pets.",
+    "You can compare names by sound rather than by gender label. To consider unisex choices, switch to Any; the Male filter stays limited to male records. Save a small set and say each candidate alongside your family name, common cues, and the names of other pets.",
   ],
   useCases: [
     {
@@ -597,9 +597,9 @@ export const maleToolPage: ToolPageDefinition = {
     "For questions about the male dog naming page, email supportwebmaster899@gmail.com. The Write for Us page explains how to propose an original article for the site.",
   faqs: [
     {
-      question: "Does the Male filter include unisex names?",
+      question: "Which gender labels appear with the Male filter?",
       answer:
-        "Yes. It returns names marked male and names marked unisex. Female-only entries are excluded from this filter.",
+        "The Male filter returns only names marked male. Female and unisex records are excluded; choose Any when you want to browse all gender labels together.",
     },
     {
       question: "How can I find a strong-sounding male dog name?",
@@ -642,14 +642,14 @@ export const femaleToolPage: ToolPageDefinition = {
   updatedLabel,
   overviewHeading: "How the female dog name generator helps",
   overview: [
-    "This female dog name generator opens with the Female filter selected and includes female and unisex records. You can browse sweet, elegant, sassy, or playful-sounding ideas, then use size, personality, or style to narrow the results to a more useful shortlist.",
+    "This female dog name generator opens with the Female filter selected and returns only database entries marked female. You can browse sweet, elegant, sassy, or playful-sounding ideas, then use size, personality, or style to narrow the results to a more useful shortlist. Unisex and male entries are available when you choose Any.",
     "Each card includes a short meaning and descriptive tags, but the labels do not determine a dog's personality. The page is for people choosing a name for a female dog and wanting ideas with context. Read the names, say them in your own voice, and save only the ones that feel comfortable for the dog and the household.",
   ],
   benefits: [
     {
       title: "Begin with female names",
       description:
-        "The Female quick filter is already selected and includes female and unisex entries from the local database.",
+        "The Female quick filter is already selected and returns only female entries. Choose Any to include unisex names.",
       illustration: "choice",
       alt: "Illustration of a female dog name card",
     },
@@ -680,7 +680,7 @@ export const femaleToolPage: ToolPageDefinition = {
   steps: [
     {
       name: "Start with the female preset",
-      text: "Female is selected at the beginning and includes unisex names. Keep the preset for a broad female-dog search.",
+      text: "Female is selected at the beginning and returns only female records. Choose Any to browse female, male, and unisex entries together.",
     },
     {
       name: "Set a helpful preference",
@@ -701,15 +701,15 @@ export const femaleToolPage: ToolPageDefinition = {
   ],
   examplesHeading: "Female dog names with meanings",
   examplesIntro:
-    "These examples match the Female quick filter, which includes female and unisex records. Meanings are reproduced from the local database as brief descriptive prompts.",
+    "These examples match the Female quick filter and contain only records marked female. Meanings are reproduced from the local database as brief descriptive prompts.",
   exampleFilters: { quickFilter: "female" },
   accuracy: [
-    "The Female filter returns records marked female or unisex and excludes male-only records. It leaves the life-stage pool open unless you select Puppy or add other advanced preferences.",
+    "The Female filter returns only records marked female. It excludes male and unisex records; choose Any to include all three gender labels. The life-stage pool stays open unless you select Puppy or add other preferences.",
     "Descriptions such as sweet, elegant, or sassy refer to naming styles and impressions, not a dog's traits. The personality tags are database categories, not a behavior test. Use them to sort possibilities, then choose based on your own connection to the name.",
   ],
   relationships: [
     "For an open-ended browse, compare the female results with the main dog name generator. The puppy page is useful when life-stage names are the priority, while the male page begins with a different gender filter and the random page starts with a funny style.",
-    "A unisex choice can work just as well as a traditionally gendered name. Because the female preset includes unisex entries, you can compare both kinds in the same batch. Save the names that feel right instead of treating the filter label as a rule.",
+    "A unisex choice can work just as well as a traditionally gendered name. Switch to Any to compare unisex names; the Female filter remains limited to female records. Save the names that feel right instead of treating the filter label as a rule.",
   ],
   useCases: [
     {
@@ -741,9 +741,9 @@ export const femaleToolPage: ToolPageDefinition = {
     "Questions or corrections about the female dog name generator can be sent to supportwebmaster899@gmail.com. See Write for Us for details about original guest contributions.",
   faqs: [
     {
-      question: "Does the Female filter include unisex names?",
+      question: "Which gender labels appear with the Female filter?",
       answer:
-        "Yes. It includes female and unisex records and excludes names marked male only.",
+        "The Female filter returns only names marked female. Male and unisex records are excluded; choose Any when you want to browse all gender labels together.",
     },
     {
       question: "How do I choose between sweet and bold names?",

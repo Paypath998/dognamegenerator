@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { PawMark } from "@/components/paw-mark";
 
 const navigation = [
@@ -12,6 +15,8 @@ const navigation = [
 ];
 
 export function SiteHeader() {
+  const pathname = usePathname().replace(/\/$/, "") || "/";
+
   return (
     <header className="site-header">
       <div className="content-width header-inner">
@@ -28,6 +33,24 @@ export function SiteHeader() {
         <nav aria-label="Primary navigation" className="primary-nav">
           {navigation.map((item) => (
             <Link
+              aria-current={
+                item.href === "/blog"
+                  ? pathname.startsWith("/blog")
+                    ? "page"
+                    : undefined
+                  : pathname === item.href
+                    ? "page"
+                    : undefined
+              }
+              className={
+                item.href === "/blog"
+                  ? pathname.startsWith("/blog")
+                    ? "is-active"
+                    : undefined
+                  : pathname === item.href
+                    ? "is-active"
+                    : undefined
+              }
               href={item.href}
               key={item.href}
               prefetch={item.href !== "/blog"}

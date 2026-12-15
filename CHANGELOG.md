@@ -89,3 +89,16 @@
 - Validation: 19 tests passed; ESLint and production build passed. All 34 sitemap pages and `robots.txt`/`llms.txt` returned HTTP 200.
 - Browser QA: all six generator routes showed six results inside the panel within a 900px desktop viewport; Male and Female produced exclusively matching names; photos changed with the selection animation and on Generate. At 320px, all 34 pages had no horizontal overflow and Generate scrolled to results.
 - No AI, competitor, or unsupported large-number claims were found in site content. Deployment and production-only checks remain pending owner access.
+
+## 2026-12-15 - Premium polish and content depth
+
+- Enlarged hero headings and supporting copy, refined the raised generator panel, and tightened the desktop layout so all six generated cards fit inside the panel and viewport without scrolling.
+- Added colorful name-card treatments, warm patterned surfaces, pill navigation with active-page styling, and richer high-contrast content panels.
+- Expanded the locally stored, credited real-dog photo pool to 47 images; corrected photo descriptions, kept puppy imagery in the puppy pool, and added two dog-and-family trail photos to the footer.
+- Kept blog feature images at a consistent card-friendly aspect ratio and use descriptive photo-specific alt text.
+- Added unique long-form content to the homepage, five generator pages, and 20 blog articles. Updated Male/Female copy to describe strict gender filtering and Any for unisex entries.
+- Added tests for page word-count thresholds, photo files and credits, and selection of a different photo on interaction.
+- Measured visible text: homepage 2,087 words; tool pages 2,160–2,463; blog articles 2,010–2,325.
+- Validation: 22 tests passed; ESLint and production build passed; `git diff --check` passed.
+- Browser QA: all 34 sitemap routes returned HTTP 200 and had one H1, the shared header/footer, and no horizontal overflow at 320px. Male and Female each generated six matching names inside the device; filter selection and Generate changed the real photo. Desktop cards fit within a 900px viewport without scrolling; mobile generation scrolled to the results.
+- No deployment or push was made; owner approval remains required.

@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { PawMark } from "@/components/paw-mark";
+import { DogPhotoImage } from "@/components/dog-photo";
+import { footerDogPhotos } from "@/lib/dog-photos";
 
 const toolLinks = [
   { label: "Dog Name Generator", href: "/" },
@@ -97,6 +99,18 @@ export function SiteFooter() {
               </a>
             </p>
           </div>
+        </div>
+        <div aria-label="Dogs and families outdoors" className="footer-travel-gallery">
+          {footerDogPhotos.map((photo) => (
+            <figure className="footer-travel-photo" key={photo.src}>
+              <DogPhotoImage
+                className="footer-travel-image"
+                photo={photo}
+                sizes="(max-width: 700px) 100vw, 45vw"
+              />
+              <figcaption>{photo.caption}</figcaption>
+            </figure>
+          ))}
         </div>
         <div className="footer-bottom">
           <p>Made with ❤️ by Web Master Team</p>

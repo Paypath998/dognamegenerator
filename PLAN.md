@@ -55,7 +55,7 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 - [x] Build `/random-dog-name-generator` for surprise-me and reroll intent.
 - [x] Build `/male-dog-name-generator` for male naming intent.
 - [x] Build `/female-dog-name-generator` for female naming intent.
-- [x] Give each page the full template, 900–1,400 words of original content, unique examples, use cases, illustrations, FAQs, and one target keyword.
+- [x] Give each page the full template, 2,000+ words of original content, unique examples, use cases, illustrations, FAQs, and one target keyword.
 - [x] Link each tool from the other tools and relevant content.
 
 **Done when:** every tool page follows the guide template and targets only its own keyword.
@@ -65,7 +65,7 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 - [x] Build the blog index.
 - [x] Publish 20 posts, either all at launch or in two waves of 10 within the first month.
 - [x] Add a warm-style illustration feature image and 2–3 in-content illustrations to every post.
-- [x] Add breadcrumbs, 3 FAQs, an author box, and links to at least two tool pages per post.
+- [x] Add breadcrumbs, 5 FAQs, an author box, and links to at least two tool pages per post.
 - [x] Finalize working titles only after quick keyword checks and keep one intent per post.
 
 **Done when:** every post is complete, illustrated, internally linked, and connected to 2+ tool pages.
@@ -120,4 +120,17 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 - [x] Validate lint, tests, production build, all 34 HTTP routes, desktop generator behavior, mobile scrolling, and 320px overflow in a real browser.
 
 **Completed locally:** 19 tests pass; lint and production build pass; all 34 sitemap routes return HTTP 200; no 320px horizontal overflow was found. Deployment, live Core Web Vitals, and production security checks remain owner-dependent.
+
+## Premium polish and content depth - completed 2026-12-15
+
+- [x] Enlarge hero keywords and supporting copy, keep the photo-led generator beside the tool, and use patterned cream page surfaces.
+- [x] Apply pill-style active navigation, colourful result-card titles, varied icons, and warm high-contrast content and FAQ panels.
+- [x] Expand the local photo pool to 47 credited real dog photos and add dog-and-family travel imagery to the footer.
+- [x] Keep featured blog photos at a consistent card-friendly aspect ratio.
+- [x] Correct Male/Female page copy so the presets are described as gender-only and Any is the route to unisex records.
+- [x] Add unique long-form content to the homepage, five tool pages, and all 20 articles; add focused word-count tests.
+- [x] Run final lint, all tests, production build, real-browser interactions, responsive checks, and 34-route HTTP verification.
+- [x] Record measured word counts and final QA in `CHANGELOG.md`.
+
+**Completed locally:** 22 tests pass; lint and production build pass; all 34 routes return HTTP 200 with one H1 and no 320px overflow. Desktop results fit inside the generator panel without scrolling, and mobile generation scrolls to the results. Do not deploy or push without owner approval.
 

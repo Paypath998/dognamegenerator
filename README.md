@@ -48,8 +48,10 @@ The versioned `data/names.v1.json` file contains over 600 unique records for the
 - The tool is the first interaction on every tool page.
 - Every page uses breadcrumbs, a visible FAQ accordion where applicable, schema, and internal links.
 - Poppins is the only site font.
-- Headings carry the approved colour treatment; body text and card text remain plain cocoa on cream.
+- Headings carry the approved colour treatment; body text stays readable on warm cream, with colourful name-card titles.
 - Real dog photos are downloaded into `public/images/real-dogs/`, optimized on delivery with `next/image`, and described with meaningful alt text.
+- A rotating pool of 47 locally stored dog photos supports the generator, photo strip, editorial features, and footer.
+- The homepage, five generator pages, and 20 blog posts include at least 2,000 visible words of page-specific guidance below their primary tools or article introductions.
 - The website is static and the generator runs client-side with no server-side user-data storage.
 
 ## Assets and licences
