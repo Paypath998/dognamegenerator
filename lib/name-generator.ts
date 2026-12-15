@@ -26,7 +26,7 @@ function matchesGender(name: DogName, gender: GenderFilter): boolean {
     return true;
   }
 
-  return name.gender === gender || name.gender === "unisex";
+  return name.gender === gender;
 }
 
 function matchesStage(name: DogName, stage: LifeStage | "any"): boolean {

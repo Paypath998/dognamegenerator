@@ -109,3 +109,15 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 
 **Local QA done when:** all listed local checks pass. The live launch is not complete until the owner-dependent deployment and production checks above are finished.
 
+## Experience redesign - completed 2026-12-15
+
+- [x] Put the full generator experience and six generated-name cards inside one raised panel on the homepage and all five tool pages.
+- [x] Keep all six desktop results visible inside the panel without scrolling; smoothly scroll mobile users to results.
+- [x] Make Male and Female filters return only names with the matching gender and preserve balanced advanced-filter pools.
+- [x] Add real, local dog photos with selection/generation transitions, per-tool starting photos, rotating photo cards, and reduced-motion support.
+- [x] Use topic-matched real dog photos and descriptive alt text on the blog index, all 20 posts, and About; record photo sources in `CREDITS.md`.
+- [x] Apply the shared warm patterned header/footer and the requested owner contact details to every route.
+- [x] Validate lint, tests, production build, all 34 HTTP routes, desktop generator behavior, mobile scrolling, and 320px overflow in a real browser.
+
+**Completed locally:** 19 tests pass; lint and production build pass; all 34 sitemap routes return HTTP 200; no 320px horizontal overflow was found. Deployment, live Core Web Vitals, and production security checks remain owner-dependent.
+

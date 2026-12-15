@@ -5,6 +5,8 @@ import { FaqAccordion } from "@/components/faq-accordion";
 import { StructuredData } from "@/components/structured-data";
 import { blogIndexFaqs, blogPosts } from "@/data/blog-posts";
 import { blogIndexSchema } from "@/lib/blog-schema";
+import { blogFeaturedPhotos } from "@/lib/dog-photos";
+import { DogPhotoImage } from "@/components/dog-photo";
 import { socialMetadata } from "@/lib/social-metadata";
 
 const blogDescription =
@@ -46,6 +48,16 @@ export default function BlogIndexPage() {
           <div className="blog-card-grid">
             {blogPosts.map((post) => (
               <article className="blog-card" key={post.slug}>
+                <Link
+                  aria-label={`Read ${post.title}`}
+                  className="blog-card-photo"
+                  href={`/blog/${post.slug}`}
+                >
+                  <DogPhotoImage
+                    photo={blogFeaturedPhotos[post.slug]}
+                    sizes="(max-width: 700px) 100vw, 33vw"
+                  />
+                </Link>
                 <h3>
                   <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                 </h3>

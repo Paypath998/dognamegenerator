@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, useSyncExternalStore } from "react";
+import Image from "next/image";
 import {
   DOG_SIZES,
   NAME_STYLES,
@@ -23,20 +24,24 @@ import {
   subscribeToFavorites,
 } from "@/lib/favorites";
 import { playHappyDogSound } from "@/lib/happy-dog-sound";
+import { toolDogPhotos } from "@/lib/dog-photos";
 import {
   getServerSoundEnabledSnapshot,
   getSoundEnabledSnapshot,
   saveSoundPreference,
   subscribeToSoundPreference,
 } from "@/lib/sound-preference";
-import { HeroDog } from "@/components/hero-dog";
 import { RotatingDogCards } from "@/components/rotating-dog-cards";
 
-const quickFilters: Array<{ label: string; value: QuickFilter }> = [
-  { label: "Male", value: "male" },
-  { label: "Female", value: "female" },
-  { label: "Puppy", value: "puppy" },
-  { label: "Any", value: "any" },
+const quickFilters: Array<{
+  icon: string;
+  label: string;
+  value: QuickFilter;
+}> = [
+  { icon: "♂", label: "Male", value: "male" },
+  { icon: "♀", label: "Female", value: "female" },
+  { icon: "🐾", label: "Puppy", value: "puppy" },
+  { icon: "✦", label: "Any", value: "any" },
 ];
 
 type HeroToolProps = {
@@ -117,12 +122,13 @@ function NameResultCard({
       <h3 className="result-name">{name.name}</h3>
       <p className="result-meaning">{name.meaning}</p>
       <p className="result-personality">
-        {name.personality.map(titleCase).join(" · ")}
+        {name.personality.slice(0, 2).map(titleCase).join(" · ")}
       </p>
       <div className="result-tags">
         <span>{name.gender === "unisex" ? "Unisex" : titleCase(name.gender)}</span>
         <span>{name.stage === "any" ? "Any age" : titleCase(name.stage)}</span>
         <span>{titleCase(name.size)}</span>
+        <span>{titleCase(name.style[0])}</span>
       </div>
       <span aria-hidden="true" className="result-order">
         {String(index + 1).padStart(2, "0")}
@@ -147,8 +153,9 @@ export function HeroTool({
   }));
   const titleId = `${pageKey}-title`;
   const [results, setResults] = useState<DogName[]>([]);
-  const [hopCount, setHopCount] = useState(0);
+  const [photoCycle, setPhotoCycle] = useState(0);
   const [notice, setNotice] = useState("");
+  const resultsRef = useRef<HTMLDivElement>(null);
   const favorites = useSyncExternalStore(
     subscribeToFavorites,
     getFavoritesSnapshot,
@@ -161,12 +168,25 @@ export function HeroTool({
   );
   const previousFilterKey = useRef("");
   const previouslyGenerated = useRef<string[]>([]);
+  const photoCategory =
+    filters.quickFilter === "male" ||
+    filters.quickFilter === "female" ||
+    filters.quickFilter === "puppy"
+      ? filters.quickFilter
+      : "any";
+  const photos = toolDogPhotos[photoCategory];
+  const dogPhoto = photos[photoCycle % photos.length];
 
   function updateFilter<Key extends keyof GeneratorFilters>(
     key: Key,
     value: GeneratorFilters[Key],
   ) {
     setFilters((current) => ({ ...current, [key]: value }));
+    if (key === "quickFilter") {
+      setPhotoCycle((cycle) =>
+        value === filters.quickFilter ? cycle + 1 : 0,
+      );
+    }
     setResults([]);
     previousFilterKey.current = "";
     previouslyGenerated.current = [];
@@ -196,7 +216,19 @@ export function HeroTool({
       ]),
     );
     setResults(batch);
-    setHopCount((count) => count + 1);
+    setPhotoCycle((cycle) => cycle + 1);
+
+    if (window.matchMedia("(max-width: 700px)").matches) {
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+      window.requestAnimationFrame(() => {
+        resultsRef.current?.scrollIntoView({
+          behavior: reducedMotion ? "auto" : "smooth",
+          block: "nearest",
+        });
+      });
+    }
 
     if (soundEnabled) {
       try {
@@ -267,155 +299,175 @@ export function HeroTool({
         <div aria-hidden="true" className="hero-pattern" />
         <div className="content-width home-tool-content">
           <div className="hero-tool-grid">
-            <div className="hero-tool-copy">
-              <p className="hero-eyebrow">DogNameGen</p>
-              <h1 id={titleId}>{heading}</h1>
-              <p className="hero-tool-description">{description}</p>
-              <fieldset className="quick-filter-fieldset">
-                <legend>Choose a starting point</legend>
-                <div className="quick-filter-list">
-                  {quickFilters.map((filter) => (
+            <div className="generator-device">
+              <div className="hero-tool-copy">
+                <p className="hero-eyebrow">DogNameGen</p>
+                <h1 id={titleId}>{heading}</h1>
+                <p className="hero-tool-description">{description}</p>
+                <fieldset className="quick-filter-fieldset">
+                  <legend>Choose a starting point</legend>
+                  <div className="quick-filter-list">
+                    {quickFilters.map((filter) => (
+                      <button
+                        aria-pressed={filters.quickFilter === filter.value}
+                        className="quick-filter-button"
+                        key={filter.value}
+                        onClick={() => updateFilter("quickFilter", filter.value)}
+                        type="button"
+                      >
+                        <span aria-hidden="true">{filter.icon}</span>
+                        {filter.label}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+                <details className="advanced-filters">
+                  <summary>Advanced filters</summary>
+                  <div className="advanced-filter-grid">
+                    <label>
+                      <span>Size</span>
+                      <select
+                        onChange={(event) => {
+                          const value = event.currentTarget.value;
+                          if (value === "any" || isChoice(value, DOG_SIZES)) {
+                            updateFilter("size", value);
+                          }
+                        }}
+                        value={filters.size ?? "any"}
+                      >
+                        <option value="any">Any size</option>
+                        {DOG_SIZES.map((size) => (
+                          <option key={size} value={size}>
+                            {titleCase(size)}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <label>
+                      <span>Personality</span>
+                      <select
+                        onChange={(event) => {
+                          const value = event.currentTarget.value;
+                          if (
+                            value === "any" ||
+                            isChoice(value, PERSONALITIES)
+                          ) {
+                            updateFilter("personality", value);
+                          }
+                        }}
+                        value={filters.personality ?? "any"}
+                      >
+                        <option value="any">Any personality</option>
+                        {PERSONALITIES.map((personality) => (
+                          <option key={personality} value={personality}>
+                            {titleCase(personality)}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <label>
+                      <span>Style</span>
+                      <select
+                        onChange={(event) => {
+                          const value = event.currentTarget.value;
+                          if (value === "any" || isChoice(value, NAME_STYLES)) {
+                            updateFilter("style", value);
+                          }
+                        }}
+                        value={filters.style ?? "any"}
+                      >
+                        <option value="any">Any style</option>
+                        {NAME_STYLES.map((style) => (
+                          <option key={style} value={style}>
+                            {titleCase(style)}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  </div>
+                </details>
+                <div className="hero-tool-actions">
+                  <button
+                    className="generate-button"
+                    onClick={generateNames}
+                    type="button"
+                  >
+                    Generate Names
+                  </button>
+                  <button
+                    aria-label={soundEnabled ? "Mute sound" : "Unmute sound"}
+                    aria-pressed={soundEnabled}
+                    className="sound-toggle"
+                    onClick={toggleSound}
+                    type="button"
+                  >
+                    <span aria-hidden="true">{soundEnabled ? "♫" : "♪"}</span>
+                    {soundEnabled ? "Sound on" : "Sound off"}
+                  </button>
+                </div>
+              </div>
+              {results.length > 0 && (
+                <div
+                  aria-labelledby="generated-names-title"
+                  className="generator-results"
+                  ref={resultsRef}
+                >
+                  <div className="generated-heading">
+                    <div>
+                      <h2 id="generated-names-title">Generated name ideas</h2>
+                      <p>Save a favorite or copy a name to keep exploring.</p>
+                    </div>
                     <button
-                      aria-pressed={filters.quickFilter === filter.value}
-                      className="quick-filter-button"
-                      key={filter.value}
-                      onClick={() => updateFilter("quickFilter", filter.value)}
+                      className="secondary-action regenerate-button"
+                      onClick={generateNames}
                       type="button"
                     >
-                      {filter.label}
+                      Regenerate 6
                     </button>
-                  ))}
+                  </div>
+                  <div aria-live="polite" className="name-results-grid">
+                    {results.map((name, index) => (
+                      <NameResultCard
+                        favorite={favorites.includes(name.name)}
+                        index={index}
+                        key={name.name}
+                        name={name}
+                        onCopy={() => void copyName(name.name)}
+                        onFavorite={() => toggleFavorite(name.name)}
+                      />
+                    ))}
+                  </div>
                 </div>
-              </fieldset>
-              <details className="advanced-filters">
-                <summary>Advanced filters</summary>
-                <div className="advanced-filter-grid">
-                  <label>
-                    <span>Size</span>
-                    <select
-                      onChange={(event) => {
-                        const value = event.currentTarget.value;
-                        if (value === "any" || isChoice(value, DOG_SIZES)) {
-                          updateFilter("size", value);
-                        }
-                      }}
-                      value={filters.size ?? "any"}
-                    >
-                      <option value="any">Any size</option>
-                      {DOG_SIZES.map((size) => (
-                        <option key={size} value={size}>
-                          {titleCase(size)}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                  <label>
-                    <span>Personality</span>
-                    <select
-                      onChange={(event) => {
-                        const value = event.currentTarget.value;
-                        if (
-                          value === "any" ||
-                          isChoice(value, PERSONALITIES)
-                        ) {
-                          updateFilter("personality", value);
-                        }
-                      }}
-                      value={filters.personality ?? "any"}
-                    >
-                      <option value="any">Any personality</option>
-                      {PERSONALITIES.map((personality) => (
-                        <option key={personality} value={personality}>
-                          {titleCase(personality)}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                  <label>
-                    <span>Style</span>
-                    <select
-                      onChange={(event) => {
-                        const value = event.currentTarget.value;
-                        if (value === "any" || isChoice(value, NAME_STYLES)) {
-                          updateFilter("style", value);
-                        }
-                      }}
-                      value={filters.style ?? "any"}
-                    >
-                      <option value="any">Any style</option>
-                      {NAME_STYLES.map((style) => (
-                        <option key={style} value={style}>
-                          {titleCase(style)}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                </div>
-              </details>
-              <div className="hero-tool-actions">
-                <button
-                  className="generate-button"
-                  onClick={generateNames}
-                  type="button"
-                >
-                  Generate Names
-                </button>
-                <button
-                  aria-label={soundEnabled ? "Mute sound" : "Unmute sound"}
-                  aria-pressed={soundEnabled}
-                  className="sound-toggle"
-                  onClick={toggleSound}
-                  type="button"
-                >
-                  <span aria-hidden="true">{soundEnabled ? "♫" : "♪"}</span>
-                  {soundEnabled ? "Sound on" : "Sound off"}
-                </button>
-              </div>
-              <p className="hero-trust-line">
-                100% free · No sign-up · 600 curated names
+              )}
+              <p aria-live="polite" className="tool-notice" role="status">
+                {notice}
               </p>
             </div>
-            <div className="hero-dog-wrap">
-              <HeroDog hopping={hopCount > 0} key={hopCount} />
-            </div>
+            <aside aria-label="Featured dog photo" className="hero-dog-wrap">
+              <div
+                className="showroom-photo"
+                key={`${dogPhoto.src}-${photoCycle}`}
+              >
+                <Image
+                  alt={dogPhoto.alt}
+                  className="showroom-dog-photo"
+                  height={1200}
+                  priority
+                  sizes="(max-width: 700px) 100vw, 42vw"
+                  src={dogPhoto.src}
+                  width={960}
+                />
+              </div>
+              <p className="showroom-caption">
+                A new companion for every naming idea
+              </p>
+            </aside>
           </div>
           <RotatingDogCards />
         </div>
       </section>
 
-      <section
-        aria-labelledby="generated-names-title"
-        className="content-width generated-names-section"
-      >
-        {results.length > 0 && (
-          <>
-            <div className="generated-heading">
-              <div>
-                <h2 id="generated-names-title">Generated name ideas</h2>
-                <p>Save a favorite or copy a name to keep exploring.</p>
-              </div>
-              <button
-                className="secondary-action regenerate-button"
-                onClick={generateNames}
-                type="button"
-              >
-                Regenerate 6 more
-              </button>
-            </div>
-            <div aria-live="polite" className="name-results-grid">
-              {results.map((name, index) => (
-                <NameResultCard
-                  favorite={favorites.includes(name.name)}
-                  index={index}
-                  key={name.name}
-                  name={name}
-                  onCopy={() => void copyName(name.name)}
-                  onFavorite={() => toggleFavorite(name.name)}
-                />
-              ))}
-            </div>
-          </>
-        )}
+      <section className="content-width generated-names-section">
         {favorites.length > 0 ? (
           <section aria-labelledby="favorites-title" className="favorites-panel">
             <div className="favorites-heading">
@@ -462,9 +514,6 @@ export function HeroTool({
             <p>Save a name with its heart button and it will appear here.</p>
           </section>
         )}
-        <p aria-live="polite" className="tool-notice" role="status">
-          {notice}
-        </p>
       </section>
     </>
   );

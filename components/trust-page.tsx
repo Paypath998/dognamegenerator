@@ -7,6 +7,8 @@ import type {
   TrustPageLink,
 } from "@/data/trust-pages";
 import { webPageSchema } from "@/lib/schema";
+import { DogPhotoImage } from "@/components/dog-photo";
+import { aboutDogPhoto } from "@/lib/dog-photos";
 
 const siteUrl = "https://dognamegenerator.online";
 
@@ -38,6 +40,15 @@ export function TrustPage({ page }: { page: TrustPageDefinition }) {
         <header className="trust-page-header">
           <h1>{page.heading}</h1>
           <p className="trust-page-intro">{page.intro}</p>
+          {page.slug === "about" && (
+            <figure className="trust-feature-photo">
+              <DogPhotoImage
+                photo={aboutDogPhoto}
+                priority
+                sizes="(max-width: 700px) 100vw, 900px"
+              />
+            </figure>
+          )}
         </header>
         {page.sections.map((section, index) => {
           const sectionId = `trust-${page.slug}-${index + 1}`;

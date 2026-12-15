@@ -66,7 +66,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "The best name is one your household enjoys saying and your dog can learn through kind, consistent practice. Start with a few naming directions, test a short list in normal situations, and choose the option that remains comfortable after the novelty wears off.",
     imageAlt:
-      "Warm illustrated dog considering a short list of possible names",
+      "A cheerful beagle looking attentively toward the camera",
     illustration: "compass",
     inContentIllustrations: [
       {
@@ -168,7 +168,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "Choose a puppy name before you need it in a busy moment. A short list, a household agreement, and kind repetition make the first days easier without expecting a young dog to understand the word immediately.",
     imageAlt:
-      "Illustrated puppy beside a name card and a small training treat",
+      "A yellow Labrador puppy sitting for a portrait",
     illustration: "puppy",
     inContentIllustrations: [
       {
@@ -270,7 +270,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "Small dogs do not need small-sounding names. Start with the traits you enjoy, consider how a name sounds when called from a distance, and choose a style that suits your dog without reducing them to their size.",
     imageAlt:
-      "Warm illustration of a small dog beside several name tags",
+      "A small dog sitting on a garden path",
     illustration: "small",
     inContentIllustrations: [
       {
@@ -372,7 +372,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A larger dog can carry a bold name, but size is only one part of the picture. Consider temperament, sound, and the feeling you want when introducing your companion, then test your favorite options in ordinary situations.",
     imageAlt:
-      "Illustration of a large friendly dog beside a confident name card",
+      "A large dog standing in an open grassy field",
     illustration: "large",
     inContentIllustrations: [
       {
@@ -474,7 +474,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A cute dog name works best when it makes you smile and still feels natural in daily conversation. Look for an affectionate sound or personal association, then test the name beyond the first adorable moment.",
     imageAlt:
-      "Warm illustration of a happy dog surrounded by soft heart and paw shapes",
+      "A gentle golden retriever holding a flower in its mouth",
     illustration: "cute",
     inContentIllustrations: [
       {
@@ -576,7 +576,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "The best funny dog names make you smile and remain easy to say when you need your dog’s attention. Choose a joke that is affectionate, clear at a distance, and comfortable to use around other people.",
     imageAlt:
-      "Illustrated dog at a park with a playful name tag and a ball",
+      "A curious dog enjoying time outside in a garden",
     illustration: "funny",
     inContentIllustrations: [
       {
@@ -678,7 +678,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A distinctive name is one that feels personal to you, not a guarantee that no other dog shares it. Use a meaningful reference or sound, then make sure the name remains easy for your household to say and remember.",
     imageAlt:
-      "Illustrated dog beside an open notebook of unusual name ideas",
+      "Two dogs enjoying a friendly run together",
     illustration: "unique",
     inContentIllustrations: [
       {
@@ -780,7 +780,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "Classic names often feel comfortable because they are easy to say and carry familiar associations. Rather than relying on a popularity claim, decide which sounds, stories, and styles you want to keep close.",
     imageAlt:
-      "Illustrated dog with a timeless name card and a small keepsake book",
+      "A calm dog sitting attentively for a portrait",
     illustration: "classic",
     inContentIllustrations: [
       {
@@ -882,7 +882,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "Food-inspired names offer a wide range of moods, from warm and familiar to bright and silly. Start with a dish, ingredient, or shared memory you like, then make sure the name is easy to use in daily life.",
     imageAlt:
-      "Illustration of a friendly dog beside a bowl and food-themed name cards",
+      "A relaxed dog resting comfortably at home",
     illustration: "food",
     inContentIllustrations: [
       {
@@ -984,7 +984,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A girl dog’s name can be sweet, confident, classic, funny, or any style you enjoy. Use sound and personal meaning to build a shortlist, then test each option in everyday situations.",
     imageAlt:
-      "Illustrated female dog beside a balanced selection of sweet and bold names",
+      "A happy beagle smiling in a close-up portrait",
     illustration: "girl",
     inContentIllustrations: [
       {
@@ -1086,7 +1086,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "Strong, friendly, and fun are different naming moods, not rules about how a male dog should act. Choose the sound or story you enjoy, then test it in the situations where you will use it.",
     imageAlt:
-      "Illustrated male dog beside a friendly, strong, and playful name shortlist",
+      "A confident golden retriever sitting outdoors",
     illustration: "boy",
     inContentIllustrations: [
       {
@@ -1188,7 +1188,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A puppy’s first week is a time for settling in, not testing whether they recognize every sound. Choose one name your household can use, introduce it gently, and make short practice part of ordinary, positive moments.",
     imageAlt:
-      "Illustrated puppy at home beside a first-week name and routine card",
+      "A young Cavalier puppy resting its paws on a soft blanket",
     illustration: "first-week",
     inContentIllustrations: [
       {
@@ -1290,7 +1290,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "There is no required number of letters or syllables for a dog’s name. The useful test is whether you can say it naturally, distinguish it from household cues, and choose a consistent form for everyday use.",
     imageAlt:
-      "Illustrated dog beside name cards showing short and longer choices",
+      "A playful puppy running toward the camera",
     illustration: "syllables",
     inContentIllustrations: [
       {
@@ -1392,7 +1392,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "An easy-to-call name is familiar to the people using it, distinct enough to hear, and comfortable to repeat. Pair the sound with positive attention, but keep the name separate from formal behavior cues.",
     imageAlt:
-      "Illustrated caregiver calling a dog during a calm practice moment",
+      "Two dogs responding to each other during outdoor play",
     illustration: "calling",
     inContentIllustrations: [
       {
@@ -1494,7 +1494,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A calm dog can inspire names with soft sounds, peaceful meanings, or personal associations. Choose a name you enjoy using, while remembering that one quiet moment does not define a dog forever.",
     imageAlt:
-      "Illustrated relaxed dog resting beside a calm, nature-inspired name card",
+      "A calm dog sitting quietly beside a window",
     illustration: "calm",
     inContentIllustrations: [
       {
@@ -1596,7 +1596,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "Playful behavior can spark lively name ideas, from cheerful sounds to references to games and motion. Choose a word that makes you smile and remains practical when your dog is resting or focused.",
     imageAlt:
-      "Illustrated energetic dog playing with a ball beside bright name cards",
+      "An energetic dog playing in a grassy park",
     illustration: "playful",
     inContentIllustrations: [
       {
@@ -1698,7 +1698,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A brave or self-assured dog may inspire a strong, steady, or adventurous name. Let the name celebrate qualities you appreciate, while recognizing that behavior is shaped by many experiences.",
     imageAlt:
-      "Illustrated confident dog standing beside a steady, bold name card",
+      "A confident dog looking alert in a field",
     illustration: "brave",
     inContentIllustrations: [
       {
@@ -1800,7 +1800,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "A dog who learns routines quickly or enjoys exploring may inspire a thoughtful name. Choose a reference that makes you smile, while remembering that a name cannot measure or guarantee a dog’s abilities.",
     imageAlt:
-      "Illustrated curious dog looking at a notebook with thoughtful name ideas",
+      "An attentive dog exploring outdoors with its owner",
     illustration: "smart",
     inContentIllustrations: [
       {
@@ -1902,7 +1902,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "You can keep an adopted dog’s name or choose a new one. Consider whether the current sound is known, whether the dog responds comfortably, and what name your household can use with patience and consistency.",
     imageAlt:
-      "Illustrated adopted dog beside two name cards and a welcoming home",
+      "A friendly adopted dog resting in a welcoming home",
     illustration: "adopted",
     inContentIllustrations: [
       {
@@ -2004,7 +2004,7 @@ export const blogPosts: BlogPost[] = [
     summary:
       "Most naming problems are easier to avoid when you test a name in ordinary situations before settling. Check its sound, spelling, meaning, household fit, and how comfortable you feel using it in public.",
     imageAlt:
-      "Illustrated dog beside a simple checklist for choosing a thoughtful name",
+      "A joyful dog greeting a person at home",
     illustration: "checklist",
     inContentIllustrations: [
       {

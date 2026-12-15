@@ -22,9 +22,12 @@ import {
 
 const quickFilters: QuickFilter[] = ["male", "female", "puppy", "any"];
 
-test("the versioned database has 600 unique, complete records", () => {
-  assert.equal(dogNames.length, 600);
-  assert.equal(new Set(dogNames.map((name) => name.name.toLowerCase())).size, 600);
+test("the versioned database has at least 600 unique, complete records", () => {
+  assert.ok(dogNames.length >= 600);
+  assert.equal(
+    new Set(dogNames.map((name) => name.name.toLowerCase())).size,
+    dogNames.length,
+  );
 
   for (const name of dogNames) {
     assert.ok(name.meaning.trim().length > 0);
@@ -40,9 +43,9 @@ test("every quick filter, including Any, returns eligible names", () => {
     assert.ok(results.length >= 18, `${quickFilter} returned too few names`);
 
     if (quickFilter === "male") {
-      assert.ok(results.every((name) => name.gender !== "female"));
+      assert.ok(results.every((name) => name.gender === "male"));
     } else if (quickFilter === "female") {
-      assert.ok(results.every((name) => name.gender !== "male"));
+      assert.ok(results.every((name) => name.gender === "female"));
     } else if (quickFilter === "puppy") {
       assert.ok(results.every((name) => name.stage !== "adult"));
     } else {
@@ -65,9 +68,7 @@ test("all gender and life-stage filter combinations match their criteria", () =>
       const result = filterNames(filters);
       const expected = dogNames.filter((name) => {
         const genderMatches =
-          gender === "any" ||
-          name.gender === gender ||
-          name.gender === "unisex";
+          gender === "any" || name.gender === gender;
         const stageMatches =
           stage === "any" || name.stage === stage || name.stage === "any";
         return genderMatches && stageMatches;

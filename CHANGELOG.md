@@ -78,3 +78,14 @@
 - Browser QA: all four filters produced six unique eligible results on the homepage and five tool pages; FAQ accordions opened/closed with plus/minus and allowed one open item at a time; keyboard Enter/Space worked. Sound was silent before interaction and while muted, and requested only after Generate when enabled.
 - Responsive/motion QA: all 34 pages had no horizontal overflow at 320px and no browser console, page, or request errors. The hero tail/head animations and Generate-triggered hop were observed; reduced-motion disabled animations. The dog-card carousel paused on hover/touch without changing its viewport geometry.
 - Content scan found no prohibited claims, incorrect support email, or unsupported large-number-plus claims in site content. Analytics is not installed. Production Core Web Vitals/security checks, deployment, Search Console verification, sitemap submission, and indexing requests remain pending owner/deployment access.
+
+## 2026-12-15 - Generator device and photo-led redesign
+
+- Rebuilt the shared homepage and five tool-page generators as raised device panels with filters, advanced options, Generate and sound controls, and all six result cards inside the same panel.
+- Added mobile smooth scrolling to results and a rotating showroom photo that changes on filter selection and generation. Respects reduced-motion settings.
+- Made Male and Female filters exclude Unisex names, then added gender-specific entries so all tested advanced filter combinations still return at least 18 options.
+- Replaced the hero and rotating dog-card artwork with locally downloaded Unsplash dog photos. Added topic-matched photo features to all 20 blog posts and About, descriptive alt text, Next.js Image optimization, and `CREDITS.md`.
+- Updated the shared patterned header/footer, DogNameGen wordmark, footer Resources/Legal sections, and required owner contact details.
+- Validation: 19 tests passed; ESLint and production build passed. All 34 sitemap pages and `robots.txt`/`llms.txt` returned HTTP 200.
+- Browser QA: all six generator routes showed six results inside the panel within a 900px desktop viewport; Male and Female produced exclusively matching names; photos changed with the selection animation and on Generate. At 320px, all 34 pages had no horizontal overflow and Generate scrolled to results.
+- No AI, competitor, or unsupported large-number claims were found in site content. Deployment and production-only checks remain pending owner access.

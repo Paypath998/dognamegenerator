@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BlogIllustration } from "@/components/blog-illustration";
+import { DogPhotoImage } from "@/components/dog-photo";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { StructuredData } from "@/components/structured-data";
@@ -7,7 +8,7 @@ import {
   getRelatedBlogPosts,
   type BlogPost as BlogPostContent,
 } from "@/data/blog-posts";
-import { blogIllustrationDataUrl } from "@/lib/blog-illustrations";
+import { blogFeaturedPhotos } from "@/lib/dog-photos";
 import { blogPostingSchema } from "@/lib/schema";
 import { socialMetadata } from "@/lib/social-metadata";
 
@@ -16,6 +17,10 @@ const siteUrl = "https://dognamegenerator.online";
 
 export function BlogPostPage({ post }: { post: BlogPostContent }) {
   const relatedPosts = getRelatedBlogPosts(post);
+  const featuredPhoto = {
+    ...blogFeaturedPhotos[post.slug],
+    alt: post.imageAlt,
+  };
   const bodyIllustrations = new Map([
     [0, post.inContentIllustrations[0]],
     [2, post.inContentIllustrations[1]],
@@ -29,7 +34,7 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
           name: post.title,
           url: postUrl,
           description: post.description,
-          image: blogIllustrationDataUrl(post.illustration),
+          image: new URL(featuredPhoto.src, siteUrl).toString(),
           datePublished: publishedAt,
           dateModified: publishedAt,
         })}
@@ -52,12 +57,14 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
             By Tahir Faheem <span aria-hidden="true">·</span>{" "}
             <time dateTime={publishedAt}>December 14, 2026</time>
           </p>
-          <BlogIllustration
-            alt={post.imageAlt}
-            caption={post.title}
-            kind={post.illustration}
-            loading="eager"
-          />
+          <figure className="blog-feature-photo">
+            <DogPhotoImage
+              photo={featuredPhoto}
+              priority
+              sizes="(max-width: 700px) 100vw, 920px"
+            />
+            <figcaption>{post.title}</figcaption>
+          </figure>
         </header>
 
         <aside aria-label="Related name tools" className="blog-tool-box">

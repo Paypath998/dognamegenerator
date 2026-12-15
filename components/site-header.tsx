@@ -19,7 +19,11 @@ export function SiteHeader() {
           <span className="paw-mark">
             <PawMark />
           </span>
-          <span>DogNameGen</span>
+          <span className="brand-wordmark">
+            <span>Dog</span>
+            <span>Name</span>
+            <span>Gen</span>
+          </span>
         </Link>
         <nav aria-label="Primary navigation" className="primary-nav">
           {navigation.map((item) => (

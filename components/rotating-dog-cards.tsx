@@ -1,28 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import {
-  DogCardIllustration,
-  type DogPortraitVariant,
-} from "@/components/dog-card-illustration";
-
-const inspirationCards: Array<{
-  breed: string;
-  name: string;
-  variant: DogPortraitVariant;
-}> = [
-  { breed: "Golden Retriever", name: "Sunny", variant: "retriever" },
-  { breed: "French Bulldog", name: "Mochi", variant: "bulldog" },
-  { breed: "Beagle", name: "Cooper", variant: "beagle" },
-  { breed: "Cocker Spaniel", name: "Luna", variant: "spaniel" },
-  { breed: "Dachshund", name: "Biscuit", variant: "dachshund" },
-];
+import { DogPhotoImage } from "@/components/dog-photo";
+import { inspirationDogPhotos } from "@/lib/dog-photos";
 
 export function RotatingDogCards() {
   const [paused, setPaused] = useState(false);
 
   return (
-    <section aria-label="Illustrated dog name ideas" className="dog-card-carousel">
+    <section aria-label="Dog name ideas with real dogs" className="dog-card-carousel">
       <div
         className="dog-card-viewport"
         data-paused={paused}
@@ -40,13 +26,17 @@ export function RotatingDogCards() {
               key={duplicate ? "duplicate" : "original"}
               role="presentation"
             >
-              {inspirationCards.map((card) => (
+              {inspirationDogPhotos.map((card) => (
                 <article
                   className="dog-inspiration-card"
-                  key={card.breed}
+                  key={`${duplicate ? "copy" : "original"}-${card.breed}`}
                   role="listitem"
                 >
-                  <DogCardIllustration variant={card.variant} />
+                  <DogPhotoImage
+                    className="dog-card-photo"
+                    photo={card}
+                    sizes="172px"
+                  />
                   <p className="dog-card-name">{card.name}</p>
                   <p className="dog-card-breed">{card.breed}</p>
                 </article>

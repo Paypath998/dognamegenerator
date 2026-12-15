@@ -1,6 +1,6 @@
 # DogNameGen
 
-DogNameGen is a warm, illustration-led dog name discovery website for `dognamegenerator.online`. The planned browser-based tools use curated names, filters, favorites, and original naming guidance for dog owners.
+DogNameGen is a warm, photo-led dog name discovery website for `dognamegenerator.online`. The browser-based tools use curated names, filters, favorites, and original naming guidance for dog owners.
 
 ## Author
 
@@ -41,7 +41,7 @@ npm run build
 
 ## Name database
 
-The versioned `data/names.v1.json` file contains 600 unique records for the client-side generator. Each record includes gender, life stage, size, personality, style, and a short meaning. Popularity ranks remain `null` until verified source data is available; no ranking values are fabricated.
+The versioned `data/names.v1.json` file contains over 600 unique records for the client-side generator. Each record includes gender, life stage, size, personality, style, and a short meaning. Popularity ranks remain `null` until verified source data is available; no ranking values are fabricated.
 
 ## Build principles
 
@@ -49,12 +49,12 @@ The versioned `data/names.v1.json` file contains 600 unique records for the clie
 - Every page uses breadcrumbs, a visible FAQ accordion where applicable, schema, and internal links.
 - Poppins is the only site font.
 - Headings carry the approved colour treatment; body text and card text remain plain cocoa on cream.
-- Images are illustration-based, original or licence-free, with descriptive file names and alt text.
+- Real dog photos are downloaded into `public/images/real-dogs/`, optimized on delivery with `next/image`, and described with meaningful alt text.
 - The website is static and the generator runs client-side with no server-side user-data storage.
 
 ## Assets and licences
 
-The paw mark, site icons, homepage dog artwork, dog-card illustrations, tool-page benefit illustrations, blog illustrations, and Open Graph artwork are original artwork created for this project; no third-party photos are used. Open Graph images are rendered as 1200×630 PNGs with Next.js `ImageResponse`. Their Poppins font files are from [Google Fonts' Poppins family](https://github.com/google/fonts/tree/main/ofl/poppins) and are distributed under the SIL Open Font License included at `assets/fonts/OFL.txt`; local font copies are used only when rendering those images. The site UI loads Poppins through `next/font/google`. `public/sounds/happy-dog-yip.wav` is a short original synthesized sound created for this project and contains no third-party recording. The sound is loaded only after the user generates names while sound is enabled; it is off by default.
+The paw mark, site icons, tool-page benefit illustrations, in-content blog illustrations, and Open Graph artwork are original artwork created for this project. The real dog photographs are sourced from Unsplash and their direct source URLs and local filenames are listed in `CREDITS.md`. The downloaded local images are served through Next.js `Image` for responsive optimization. Open Graph images are rendered as 1200×630 PNGs with Next.js `ImageResponse`. The Poppins font files are from [Google Fonts' Poppins family](https://github.com/google/fonts/tree/main/ofl/poppins) and are distributed under the SIL Open Font License included at `assets/fonts/OFL.txt`; local font copies are used only when rendering those images. The site UI loads Poppins through `next/font/google`. `public/sounds/happy-dog-yip.wav` is a short original synthesized sound created for this project and contains no third-party recording. The sound is loaded only after the user generates names while sound is enabled; it is off by default.
 
 ## Deployment
 
