@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { HeroTool } from "@/components/hero-tool";
+import { PawMark } from "@/components/paw-mark";
 import { StructuredData } from "@/components/structured-data";
 import { ToolIllustration } from "@/components/tool-illustration";
 import {
@@ -210,10 +211,7 @@ export function ToolPage({ page }: { page: ToolPageDefinition }) {
               <ul className="companion-idea-list">
                 {getCompanionExamples().map((example) => (
                   <li key={example.name}>
-                    <ToolIllustration
-                      alt={`Illustrated name idea: ${example.name}`}
-                      kind="variety"
-                    />
+                    <PawMark className="companion-idea-paw" />
                     <span>
                       <strong>{example.name}</strong>
                       <span>{example.meaning}</span>

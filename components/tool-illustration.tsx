@@ -1,4 +1,6 @@
 import type { ToolIllustrationKind } from "@/data/tool-pages";
+import { DogPhotoImage } from "@/components/dog-photo";
+import { playfulDogPhoto } from "@/lib/dog-photos";
 
 type ToolIllustrationProps = {
   kind: ToolIllustrationKind;
@@ -6,6 +8,16 @@ type ToolIllustrationProps = {
 };
 
 export function ToolIllustration({ kind, alt }: ToolIllustrationProps) {
+  if (kind === "variety") {
+    return (
+      <DogPhotoImage
+        className="tool-benefit-photo"
+        photo={playfulDogPhoto}
+        sizes="88px"
+      />
+    );
+  }
+
   return (
     <svg
       aria-label={alt}
@@ -127,22 +139,6 @@ export function ToolIllustration({ kind, alt }: ToolIllustrationProps) {
             strokeWidth="3"
           />
           <circle cx="59" cy="24" fill="#C96A24" r="7" />
-        </>
-      )}
-      {kind === "variety" && (
-        <>
-          <circle cx="31" cy="38" fill="#FFFDF9" r="13" />
-          <circle cx="57" cy="38" fill="#FFFDF9" r="13" />
-          <path
-            d="m23 29-3-7 9 4m30 3 3-7-9 4M25 44c3 4 9 4 12 0m14 0c3 4 9 4 12 0"
-            fill="none"
-            stroke="#3A2415"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth="2.5"
-          />
-          <circle cx="31" cy="36" fill="#3A2415" r="1.5" />
-          <circle cx="57" cy="36" fill="#3A2415" r="1.5" />
         </>
       )}
       {kind === "reroll" && (

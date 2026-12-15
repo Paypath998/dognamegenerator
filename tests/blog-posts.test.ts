@@ -9,7 +9,10 @@ import {
   getBlogPostFaqs,
   getBlogPostSections,
 } from "@/data/blog-depth";
-import { blogFeaturedPhotos } from "@/lib/dog-photos";
+import {
+  blogFeaturedPhotos,
+  blogSupplementalPhotos,
+} from "@/lib/dog-photos";
 import { TOOL_ROUTES } from "@/lib/tool-routes";
 
 const expectedTitles = [
@@ -149,9 +152,14 @@ test("each article meets content, metadata, FAQ, image, and link requirements", 
     }
     if (
       post.inContentIllustrations.length !== 2 ||
-      !blogFeaturedPhotos[post.slug]?.alt.trim()
+      !blogFeaturedPhotos[post.slug]?.alt.trim() ||
+      blogSupplementalPhotos[post.slug]?.length !== 2 ||
+      blogSupplementalPhotos[post.slug]?.some(
+        (photo) =>
+          !photo.src.startsWith("/images/real-dogs/") || !photo.alt.trim(),
+      )
     ) {
-      issues.push(`${post.slug} does not have complete illustrations`);
+      issues.push(`${post.slug} does not have complete real dog photos`);
     }
     if (
       post.toolLinks.length < 2 ||

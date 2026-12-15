@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- ImageResponse needs a native img for its embedded local photo. */
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
@@ -55,6 +56,11 @@ export async function GET(
   if (!content) {
     return new Response("Open Graph image not found", { status: 404 });
   }
+
+  const dogPhoto = await readFile(
+    join(process.cwd(), "public", "images", "real-dogs", "playful-dog.jpg"),
+  );
+  const dogPhotoSource = `data:image/jpeg;base64,${dogPhoto.toString("base64")}`;
 
   return new ImageResponse(
     (
@@ -144,67 +150,22 @@ export async function GET(
             alignItems: "center",
             backgroundColor: "rgba(255, 246, 234, 0.9)",
             border: "3px solid rgba(201, 106, 36, 0.2)",
-            borderRadius: 999,
+            borderRadius: 32,
             display: "flex",
-            height: 330,
+            height: 360,
             justifyContent: "center",
             position: "relative",
             width: 330,
           }}
         >
-          <div
+          <img
+            alt="A happy dog playing outside in a green park"
+            src={dogPhotoSource}
             style={{
-              backgroundColor: "#C96A24",
-              borderRadius: "52% 52% 48% 48%",
-              height: 132,
-              left: 91,
-              position: "absolute",
-              top: 146,
-              width: 148,
-            }}
-          />
-          <div
-            style={{
-              backgroundColor: "#F2A950",
-              borderRadius: "50%",
-              height: 82,
-              left: 36,
-              position: "absolute",
-              top: 89,
-              width: 66,
-            }}
-          />
-          <div
-            style={{
-              backgroundColor: "#F2A950",
-              borderRadius: "50%",
-              height: 82,
-              left: 107,
-              position: "absolute",
-              top: 47,
-              width: 66,
-            }}
-          />
-          <div
-            style={{
-              backgroundColor: "#F2A950",
-              borderRadius: "50%",
-              height: 82,
-              left: 180,
-              position: "absolute",
-              top: 47,
-              width: 66,
-            }}
-          />
-          <div
-            style={{
-              backgroundColor: "#F2A950",
-              borderRadius: "50%",
-              height: 82,
-              left: 247,
-              position: "absolute",
-              top: 89,
-              width: 66,
+              borderRadius: 26,
+              height: 344,
+              objectFit: "cover",
+              width: 314,
             }}
           />
         </div>

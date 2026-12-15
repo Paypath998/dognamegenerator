@@ -5,6 +5,7 @@ import test from "node:test";
 import {
   aboutDogPhoto,
   blogFeaturedPhotos,
+  blogSupplementalPhotos,
   footerDogPhotos,
   getDifferentDogPhoto,
   inspirationDogPhotos,
@@ -16,6 +17,7 @@ import { blogPosts } from "@/data/blog-posts";
 const referencedPhotos: DogPhoto[] = [
   ...Object.values(toolDogPhotos).flat(),
   ...Object.values(blogFeaturedPhotos),
+  ...Object.values(blogSupplementalPhotos).flat(),
   aboutDogPhoto,
   ...footerDogPhotos,
   ...inspirationDogPhotos,
@@ -46,6 +48,10 @@ test("the real-dog photo pool is locally available, credited, and 40-50 photos",
   );
   assert.deepEqual(
     Object.keys(blogFeaturedPhotos).sort(),
+    blogPosts.map((post) => post.slug).sort(),
+  );
+  assert.deepEqual(
+    Object.keys(blogSupplementalPhotos).sort(),
     blogPosts.map((post) => post.slug).sort(),
   );
   assert.equal(footerDogPhotos.length, 2);

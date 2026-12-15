@@ -1,30 +1,15 @@
-import Image from "next/image";
-import { blogIllustrationDataUrl } from "@/lib/blog-illustrations";
-import type { BlogIllustrationKind } from "@/data/blog-posts";
+import { DogPhotoImage } from "@/components/dog-photo";
+import type { DogPhoto } from "@/lib/dog-photos";
 
 type BlogIllustrationProps = {
-  alt: string;
   caption: string;
-  kind: BlogIllustrationKind;
-  loading?: "eager" | "lazy";
+  photo: DogPhoto;
 };
 
-export function BlogIllustration({
-  alt,
-  caption,
-  kind,
-  loading = "lazy",
-}: BlogIllustrationProps) {
+export function BlogIllustration({ caption, photo }: BlogIllustrationProps) {
   return (
     <figure className="blog-illustration">
-      <Image
-        alt={alt}
-        height={360}
-        loading={loading}
-        src={blogIllustrationDataUrl(kind)}
-        unoptimized
-        width={760}
-      />
+      <DogPhotoImage photo={photo} sizes="(max-width: 700px) 100vw, 560px" />
       <figcaption>{caption}</figcaption>
     </figure>
   );

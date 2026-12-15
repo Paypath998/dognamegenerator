@@ -12,7 +12,10 @@ import {
   getBlogPostFaqs,
   getBlogPostSections,
 } from "@/data/blog-depth";
-import { blogFeaturedPhotos } from "@/lib/dog-photos";
+import {
+  blogFeaturedPhotos,
+  blogSupplementalPhotos,
+} from "@/lib/dog-photos";
 import { blogPostingSchema } from "@/lib/schema";
 import { socialMetadata } from "@/lib/social-metadata";
 
@@ -24,9 +27,25 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
   const sections = getBlogPostSections(post);
   const faqs = getBlogPostFaqs(post);
   const featuredPhoto = blogFeaturedPhotos[post.slug];
+  const supplementalPhotos = blogSupplementalPhotos[post.slug];
+  if (!supplementalPhotos) {
+    throw new Error(`Missing supplemental dog photos for blog post: ${post.slug}`);
+  }
   const bodyIllustrations = new Map([
-    [0, post.inContentIllustrations[0]],
-    [2, post.inContentIllustrations[1]],
+    [
+      0,
+      {
+        caption: post.inContentIllustrations[0].caption,
+        photo: supplementalPhotos[0],
+      },
+    ],
+    [
+      2,
+      {
+        caption: post.inContentIllustrations[1].caption,
+        photo: supplementalPhotos[1],
+      },
+    ],
   ]);
   const postUrl = `${siteUrl}/blog/${post.slug}`;
 
@@ -93,7 +112,12 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
                 {section.paragraphs.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>
                 ))}
-                {illustration && <BlogIllustration {...illustration} />}
+                {illustration && (
+                  <BlogIllustration
+                    caption={illustration.caption}
+                    photo={illustration.photo}
+                  />
+                )}
               </section>
             );
           })}

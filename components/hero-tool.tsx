@@ -505,6 +505,10 @@ export function HeroTool({
                   : "Save a name with its heart button and it will appear here."}
               </p>
             </div>
+            <p className="favorites-guidance">
+              Say your finalists aloud in greetings, walks, and daily routines
+              to compare how each one feels.
+            </p>
             {favorites.length > 0 && (
               <div className="favorite-list-actions">
                 <button

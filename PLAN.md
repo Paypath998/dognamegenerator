@@ -146,3 +146,14 @@ This plan follows the Developer Guide in its required batch order. Do not start 
 
 **Completed locally:** Home 2,307 words; tool pages 2,375–2,676; blog articles 2,211–2,547. ESLint, all 22 tests, and production build pass. All 34 routes return HTTP 200 with one H1 and no 320px page overflow. Do not deploy or push without owner approval.
 
+## H1, favorites, and real-photo cleanup - completed 2026-12-15
+
+- [x] Add line-height and bottom space to the shared generator H1s so descenders remain visible across the homepage and all five tool pages.
+- [x] Replace remaining visible dog illustrations in blog content, the dog-photo benefit, and Open Graph images with credited local real-dog photos.
+- [x] Replace the favorites/footer cartoon with an animated real playing-dog photo and add short name-comparison guidance to the favorites bar.
+- [x] Disable the photo animation for reduced-motion preferences and keep it silent.
+- [x] Capture homepage hero and favorites screenshots at desktop and 320px; check all 34 sitemap routes, image rendering, and mobile overflow.
+- [x] Run lint, all tests, production build, and `git diff --check`.
+
+**Completed locally:** all six generator H1s have visible descender space at desktop and 320px; no mobile overflow was found. All 34 sitemap routes return HTTP 200, five social-image routes return PNGs, lint and all 22 tests pass, and the production build succeeds. Do not deploy or push without owner approval.
+

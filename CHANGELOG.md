@@ -117,3 +117,13 @@
 - Validation: ESLint passed; all 22 tests passed; production build passed; `git diff --check` passed.
 - Browser QA: all 34 routes returned HTTP 200 with one H1 and no 320px page overflow; all 20 blog-card images and all 20 featured images loaded at desktop and mobile sizes with full-image containment; Male/Female generated six matching names; filter and Generate actions changed the dog photo; reduced-motion disabled photo and SVG animations. Desktop/mobile screenshots were reviewed for the homepage hero, blog index, a blog post, favorites panel, and footer.
 - No deployment or push was made; owner approval remains required.
+
+## 2026-12-15 - H1, favorites, and real-photo cleanup
+
+- Increased the shared generator H1 line-height and bottom space so the final “g” descender is visible on the homepage and all five tool pages at desktop and 320px widths.
+- Replaced the favorites/footer SVG dog with a locally credited playing-dog photo, animated with a five-second CSS loop that stops for reduced-motion preferences; added guidance for comparing saved names aloud.
+- Replaced the remaining visible dog illustrations in blog-body images, the variety benefit, and generated Open Graph cards with real local dog photos. Removed obsolete dog-art components and the unused blog SVG generator; retained non-dog interface icons.
+- Reused the existing photo pool and credits; no video or new stock assets were needed.
+- Validation: ESLint passed; all 22 tests passed; production build passed; all 34 sitemap routes returned HTTP 200; all five social-image routes returned PNGs.
+- Browser QA: all six generator H1s had positive space below their text at desktop and 320px with no horizontal overflow. Homepage hero and favorites-bar screenshots were captured at desktop and 320px; the favorites photo loaded and its animation resolved to `none` under reduced motion. A blog article rendered its feature and two in-content photos from the credited local pool.
+- No deployment or push was made; owner approval remains required.
