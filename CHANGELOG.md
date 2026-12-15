@@ -127,3 +127,9 @@
 - Validation: ESLint passed; all 22 tests passed; production build passed; all 34 sitemap routes returned HTTP 200; all five social-image routes returned PNGs.
 - Browser QA: all six generator H1s had positive space below their text at desktop and 320px with no horizontal overflow. Homepage hero and favorites-bar screenshots were captured at desktop and 320px; the favorites photo loaded and its animation resolved to `none` under reduced motion. A blog article rendered its feature and two in-content photos from the credited local pool.
 - No deployment or push was made; owner approval remains required.
+
+## 2026-12-15 - Homepage breadcrumb removal
+
+- Removed the Home breadcrumb and its breadcrumb schema from the homepage only; all other page breadcrumb components remain unchanged.
+- Validation: ESLint passed; all 22 tests passed; production build passed.
+- No push or deployment was made.

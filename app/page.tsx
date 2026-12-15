@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FaqAccordion } from "@/components/faq-accordion";
-import { Breadcrumbs } from "@/components/breadcrumbs";
 import { HeroTool } from "@/components/hero-tool";
 import { HomepageGuide } from "@/components/homepage-guide";
 import { StructuredData } from "@/components/structured-data";
@@ -66,9 +65,6 @@ export default function HomePage() {
         })}
       />
       <HeroTool />
-      <div className="content-width homepage-breadcrumbs">
-        <Breadcrumbs items={[{ name: "Home" }]} />
-      </div>
       <HomepageGuide />
       <section
         aria-labelledby="more-tools-title"
