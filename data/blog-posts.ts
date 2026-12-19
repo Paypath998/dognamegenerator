@@ -51,7 +51,7 @@ export type BlogPost = {
   ];
   toolsIntro: string;
   toolLinks: BlogToolLink[];
-  relatedSlugs: [string, string];
+  relatedSlugs: string[];
   sections: BlogPostSection[];
   faqs: [FaqItem, FaqItem, FaqItem];
 };
@@ -101,9 +101,10 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedSlugs: [
-      "should-you-rename-an-adopted-dog",
-      "dog-naming-mistakes-to-avoid",
-    ],
+  "should-you-rename-an-adopted-dog",
+  "dog-naming-mistakes-to-avoid",
+  "how-long-should-a-dog-name-be",
+],
     sections: [
       {
         heading: "Begin with the dog you know",
@@ -2039,9 +2040,10 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     relatedSlugs: [
-      "how-to-choose-the-perfect-name-for-your-dog",
-      "dog-names-that-are-easy-to-call-and-train-with",
-    ],
+  "how-to-choose-the-perfect-name-for-your-dog",
+  "dog-names-that-are-easy-to-call-and-train-with",
+  "how-long-should-a-dog-name-be",
+],
     sections: [
       {
         heading: "Mistake: choosing only for a temporary trait",
