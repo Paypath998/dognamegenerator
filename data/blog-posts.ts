@@ -72,6 +72,9 @@ export const blogPosts: BlogPost[] = [
       "A thoughtful naming process balances sound, personality, household preferences, and the places you will use a name every day.",
     summary:
       "The best name is one your household enjoys saying and your dog can learn through kind, consistent practice. Start with a few naming directions, test a short list in normal situations, and choose the option that remains comfortable after the novelty wears off.",
+    answerBox:
+      "Quick answer: the best dog name is one your whole household enjoys saying and your dog can learn through kind, consistent practice. Shortlist a few directions, say each name aloud in normal situations, and pick the one that still feels comfortable after the novelty wears off.",
+    dateModified: "2026-12-23",
     imageAlt:
       "A cheerful beagle looking attentively toward the camera",
     illustration: "compass",
@@ -175,6 +178,9 @@ export const blogPosts: BlogPost[] = [
       "A puppy name should suit your home now and remain comfortable as your new companion grows into an adult dog.",
     summary:
       "Choose a puppy name before you need it in a busy moment. A short list, a household agreement, and kind repetition make the first days easier without expecting a young dog to understand the word immediately.",
+    answerBox:
+      "Quick answer: gather ideas, test clear sounds aloud, agree on one name as a household, then introduce it with short, patient daily practice. Choose before a busy moment forces the decision, and do not expect a young puppy to understand the word immediately.",
+    dateModified: "2026-12-23",
     imageAlt:
       "A yellow Labrador puppy sitting for a portrait",
     illustration: "puppy",
@@ -1636,6 +1642,9 @@ export const blogPosts: BlogPost[] = [
       "The first week brings plenty of new experiences. A familiar name and a calm routine help everyone use the same word from the start.",
     summary:
       "A puppy’s first week is a time for settling in, not testing whether they recognize every sound. Choose one name your household can use, introduce it gently, and make short practice part of ordinary, positive moments.",
+    answerBox:
+      "Quick answer: pick one name your household can all use, introduce it gently, and make brief practice part of ordinary positive moments. The first week is for settling in, not for testing whether the puppy recognises every sound.",
+    dateModified: "2026-12-23",
     imageAlt:
       "A young Cavalier puppy resting its paws on a soft blanket",
     illustration: "first-week",
@@ -1887,6 +1896,9 @@ export const blogPosts: BlogPost[] = [
       "A practical name is one you can say clearly and use consistently. It is not a training shortcut or a substitute for patient teaching.",
     summary:
       "An easy-to-call name is familiar to the people using it, distinct enough to hear, and comfortable to repeat. Pair the sound with positive attention, but keep the name separate from formal behavior cues.",
+    answerBox:
+      "Quick answer: an easy-to-call name is comfortable to repeat, clear to pronounce, and distinct from household cues like sit or stay. Pair it with positive attention, but keep the name separate from formal behaviour commands — it is not a training shortcut.",
+    dateModified: "2026-12-23",
     imageAlt:
       "Two dogs responding to each other during outdoor play",
     illustration: "calling",
@@ -2585,6 +2597,9 @@ export const blogPosts: BlogPost[] = [
       "Keeping or changing an adopted dog’s name can both be reasonable. Let the dog’s comfort and your household’s needs guide the decision.",
     summary:
       "You can keep an adopted dog’s name or choose a new one. Consider whether the current sound is known, whether the dog responds comfortably, and what name your household can use with patience and consistency.",
+    answerBox:
+      "Quick answer: you can keep an adopted dog's name or choose a new one — both can be reasonable. Consider whether the dog knows and responds comfortably to the current sound, then introduce any change patiently and consistently with kind attention.",
+    dateModified: "2026-12-23",
     imageAlt:
       "A friendly adopted dog resting in a welcoming home",
     illustration: "adopted",
@@ -2687,6 +2702,9 @@ export const blogPosts: BlogPost[] = [
       "A short practical check can prevent a name from feeling awkward later. Focus on clarity, kindness, and a choice your household can share.",
     summary:
       "Most naming problems are easier to avoid when you test a name in ordinary situations before settling. Check its sound, spelling, meaning, household fit, and how comfortable you feel using it in public.",
+    answerBox:
+      "Quick answer: test a name before settling — check its sound, spelling, nicknames, similarity to household cues, and how comfortable you feel calling it in public. A short practical review prevents most naming regrets.",
+    dateModified: "2026-12-23",
     imageAlt:
       "A joyful dog greeting a person at home",
     illustration: "checklist",
