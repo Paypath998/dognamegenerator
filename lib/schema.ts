@@ -41,6 +41,17 @@ export function organizationSchema(): JsonLdValue {
     url: siteUrl,
     logo: `${siteUrl}/icon-512.png`,
     email: "supportwebmaster899@gmail.com",
+    founder: {
+      "@type": "Person",
+      name: "Tahir Faheem",
+      url: `${siteUrl}/about`,
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer support",
+      email: "supportwebmaster899@gmail.com",
+      url: `${siteUrl}/contact`,
+    },
   };
 }
 
@@ -70,11 +81,8 @@ export function webApplicationSchema({
     url,
     description,
     applicationCategory: "LifestyleApplication",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "USD",
-    },
+    operatingSystem: "Any",
+    browserRequirements: "Requires JavaScript",
   };
 }
 
@@ -164,11 +172,16 @@ export function blogPostingSchema({
     author: {
       "@type": "Person",
       name: "Tahir Faheem",
+      url: `${siteUrl}/about`,
     },
     publisher: {
       "@type": "Organization",
       name: "DogNameGen",
       url: siteUrl,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteUrl}/icon-512.png`,
+      },
     },
   };
 }

@@ -2,6 +2,10 @@
 
 DogNameGen is a dog-name discovery website with a local name database, filters, and original dog-naming guidance.
 
+Creator: Tahir Faheem. Contact: supportwebmaster899@gmail.com. Last reviewed: December 2026.
+
+Key facts: the generator is free, needs no sign-up, and favorites are saved in the visitor's browser. The girl and boy name guides each list 45 curated names grouped by style (sweet/strong/stylish and strong/friendly/fun).
+
 ## Name generators
 
 - [Dog Name Generator](https://dognamegenerator.online/): Explore names with filters and browser-based favorites.
@@ -23,8 +27,8 @@ DogNameGen is a dog-name discovery website with a local name database, filters, 
 - [Unique Dog Names Nobody Else Is Using](https://dognamegenerator.online/blog/unique-dog-names-nobody-else-is-using): Explore personal names without assuming they are unused elsewhere.
 - [Classic Dog Names That Never Go Out of Style](https://dognamegenerator.online/blog/classic-dog-names-that-never-go-out-of-style): Consider traditional names, personal meaning, and familiar sounds.
 - [Food-Inspired Dog Names](https://dognamegenerator.online/blog/food-inspired-dog-names): Find food-themed ideas inspired by taste, memories, and sound.
-- [Girl Dog Names: Sweet, Strong and Stylish Ideas](https://dognamegenerator.online/blog/girl-dog-names-sweet-strong-and-stylish-ideas): Compare feminine, bold, and unisex name styles.
-- [Boy Dog Names: Strong, Friendly and Fun Ideas](https://dognamegenerator.online/blog/boy-dog-names-strong-friendly-and-fun-ideas): Explore strong, friendly, and playful male dog names.
+- [Girl Dog Names: Sweet, Strong and Stylish Ideas](https://dognamegenerator.online/blog/girl-dog-names-sweet-strong-and-stylish-ideas): 45 curated girl dog names: 15 sweet, 15 strong, 15 stylish, with short notes.
+- [Boy Dog Names: Strong, Friendly and Fun Ideas](https://dognamegenerator.online/blog/boy-dog-names-strong-friendly-and-fun-ideas): 45 curated boy dog names: 15 strong, 15 friendly, 15 fun, with short notes.
 - [Puppy Names for Your First Week Together](https://dognamegenerator.online/blog/puppy-names-for-your-first-week-together): Prepare a puppy name and use it gently at home.
 - [How Long Should a Dog Name Be?](https://dognamegenerator.online/blog/how-long-should-a-dog-name-be): Consider rhythm, pronunciation, nicknames, and everyday clarity.
 - [Dog Names That Are Easy to Call and Train With](https://dognamegenerator.online/blog/dog-names-that-are-easy-to-call-and-train-with): Choose a clear name and use it positively.
