@@ -17,7 +17,6 @@ const toolLinks = [
 const resourceLinks = [
   { label: "About Us", href: "/about" },
   { label: "Contact Us", href: "/contact" },
-  { label: "Blog", href: "/blog" },
   { label: "Write for Us", href: "/write-for-us" },
   { label: "HTML Sitemap", href: "/sitemap" },
 ];

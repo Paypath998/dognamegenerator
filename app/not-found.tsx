@@ -43,6 +43,15 @@ export default function NotFound() {
         <div className="not-found-links">
           <Link href="/">Open the dog name tool</Link>
           <Link href="/blog">Browse dog-naming guides</Link>
+          <Link href="/puppy-name-generator">Puppy name generator</Link>
+          <Link href="/female-dog-name-generator">Female dog names</Link>
+          <Link href="/male-dog-name-generator">Male dog names</Link>
+          <Link href="/blog/girl-dog-names-sweet-strong-and-stylish-ideas">
+            Girl dog names list
+          </Link>
+          <Link href="/blog/how-long-should-a-dog-name-be">
+            How long should a dog name be?
+          </Link>
         </div>
       </article>
     </>

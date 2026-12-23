@@ -122,7 +122,7 @@ export const puppyToolPage: ToolPageDefinition = {
   ],
   examplesHeading: "Puppy name examples from the database",
   examplesIntro:
-    "These puppy-filter examples come from the same local records used by the generator. Their short meanings describe the list entry; they are prompts for discussion, not claims about a puppy's personality.",
+    "These puppy-filter examples come from the same local records used by the generator. Their short style notes describe the list entry; they are prompts for discussion, not claims about a puppy's personality.",
   exampleFilters: { quickFilter: "puppy" },
   accuracy: [
     "The Puppy filter includes entries tagged puppy and entries tagged for any age. It does not claim that a name is scientifically better for a young dog, and the size and personality labels describe how the database categorizes names, not an assessment of an animal.",
@@ -141,7 +141,7 @@ export const puppyToolPage: ToolPageDefinition = {
     {
       title: "Choosing with family",
       description:
-        "Generate a shared set, read the meanings together, and save only names everyone can comfortably say. A visible favorite list gives the discussion a clear place to continue.",
+        "Generate a shared set, read the style notes together, and save only names everyone can comfortably say. A visible favorite list gives the discussion a clear place to continue.",
     },
     {
       title: "Naming a newly adopted puppy",
@@ -187,9 +187,9 @@ export const puppyToolPage: ToolPageDefinition = {
         "Yes. Open Advanced filters and choose size, personality, or style. The labels describe the database entries and should not be treated as predictions about the dog.",
     },
     {
-      question: "Are the name meanings formal etymologies?",
+      question: "Are the name style notes formal etymologies?",
       answer:
-        "The result meanings are short descriptions written for this name list. They are helpful prompts, not scholarly or linguistic claims about every name's origin.",
+        "The result style notes are short descriptions written for this name list. They are helpful prompts, not scholarly or linguistic claims about every name's origin.",
     },
   ],
 };
@@ -200,7 +200,7 @@ export const petToolPage: ToolPageDefinition = {
   heading: "Pet Name Generator",
   seoTitle: "Pet Name Generator for Dogs and Other Pets",
   metaDescription:
-    "Try the pet name generator for dog-first ideas and inspiration for cats and small pets. Filter name ideas, compare meanings, and save favorites in your browser.",
+    "Try the pet name generator for dog-first ideas and inspiration for cats and small pets. Filter name ideas, compare style notes, and save favorites in your browser.",
   heroDescription:
     "Use this pet name generator to browse dog-name ideas and compare size, personality, and style.",
   initialFilters: { quickFilter: "any" },
@@ -221,7 +221,7 @@ export const petToolPage: ToolPageDefinition = {
     {
       title: "See the name context",
       description:
-        "Results include short meanings and descriptive tags so you can compare the character of each name, not just its letters.",
+        "Results include short style notes and descriptive tags so you can compare the character of each name, not just its letters.",
       illustration: "meaning",
       alt: "Illustration of a pet name and its short meaning",
     },
@@ -266,7 +266,7 @@ export const petToolPage: ToolPageDefinition = {
   ],
   examplesHeading: "Pet name examples for a broad search",
   examplesIntro:
-    "These examples are unisex entries from the dog-name list, shown as broad pet-name prompts. The labels and meanings belong to the database record and do not imply a species-specific result.",
+    "These examples are unisex entries from the dog-name list, shown as broad pet-name prompts. The labels and style notes belong to the database record and do not imply a species-specific result.",
   exampleFilters: { quickFilter: "any" },
   unisexExamplesOnly: true,
   accuracy: [
@@ -489,9 +489,9 @@ export const maleToolPage: ToolPageDefinition = {
   key: "male",
   href: "/male-dog-name-generator",
   heading: "Male Dog Name Generator",
-  seoTitle: "Male Dog Name Generator: Ideas and Meanings",
+  seoTitle: "Male Dog Name Generator: Ideas and Style Notes",
   metaDescription:
-    "Browse male dog names with meanings, from classic, strong, and tough-sounding ideas to playful picks. Filter by size, personality, or style and save favorites.",
+    "Browse male dog names with style notes, from classic, strong, and tough-sounding ideas to playful picks. Filter by size, personality, or style and save favorites.",
   heroDescription:
     "Use this male dog name generator to explore male-only names with filters for size, personality, and style.",
   initialFilters: { quickFilter: "male" },
@@ -510,7 +510,7 @@ export const maleToolPage: ToolPageDefinition = {
       alt: "Illustration of a male dog name card",
     },
     {
-      title: "Compare name meanings",
+      title: "Compare name style notes",
       description:
         "Short descriptions appear with each result. Read them as prompts for a name's feel rather than formal claims about its history.",
       illustration: "meaning",
@@ -544,7 +544,7 @@ export const maleToolPage: ToolPageDefinition = {
     },
     {
       name: "Read, say, and compare",
-      text: "Generate six results, read their meanings, and say each name in a normal voice. Consider clarity, comfort, and whether it sounds distinct at home.",
+      text: "Generate six results, read their style notes, and say each name in a normal voice. Consider clarity, comfort, and whether it sounds distinct at home.",
     },
     {
       name: "Keep or replace the batch",
@@ -555,7 +555,7 @@ export const maleToolPage: ToolPageDefinition = {
     "A strong-sounding name does not have to be long or severe. It may come from a crisp consonant, a steady rhythm, a familiar personal name, or a meaning that matters to you. Try more than one tone, since the sound that looks bold in writing may feel different when spoken naturally.",
     "Think about the name in both relaxed and active moments. It should be comfortable for everyone who will use it and distinct from common cues in your home. A short name can be practical, but no single sound pattern guarantees a dog's response. Your consistency and the surrounding routine matter more than a label such as classic or tough.",
   ],
-  examplesHeading: "Male dog names with meanings",
+  examplesHeading: "Male dog names with style notes",
   examplesIntro:
     "These examples match the Male quick filter and contain only records marked male. The meaning column repeats the database description so the page's examples stay consistent with the generator.",
   exampleFilters: { quickFilter: "male" },
@@ -617,9 +617,9 @@ export const maleToolPage: ToolPageDefinition = {
         "Of course. Size labels only filter name records; they do not set a rule for what a dog should be called. Choose a name you enjoy using.",
     },
     {
-      question: "Are the meanings historical definitions?",
+      question: "Are the style notes historical definitions?",
       answer:
-        "Meanings are short descriptions attached to this database's records. Treat them as context and inspiration, not a formal etymological source.",
+        "Style notes are short descriptions attached to this database's records. Treat them as context and inspiration, not a formal etymological source.",
     },
     {
       question: "Can I compare male names with other styles?",
@@ -633,9 +633,9 @@ export const femaleToolPage: ToolPageDefinition = {
   key: "female",
   href: "/female-dog-name-generator",
   heading: "Female Dog Name Generator",
-  seoTitle: "Female Dog Name Generator: Ideas and Meanings",
+  seoTitle: "Female Dog Name Generator: Ideas and Style Notes",
   metaDescription:
-    "Explore female dog names with meanings, from sweet, elegant, or sassy choices to bold, playful ideas. Filter by size, personality, or style and save favorites.",
+    "Explore female dog names with style notes, from sweet, elegant, or sassy choices to bold, playful ideas. Filter by size, personality, or style and save favorites.",
   heroDescription:
     "Use this female dog name generator to explore female-only names with filters for size, personality, and style.",
   initialFilters: { quickFilter: "female" },
@@ -697,11 +697,11 @@ export const femaleToolPage: ToolPageDefinition = {
   ],
   method: [
     "A name's feel is personal. Some people look for a soft ending or a melodic rhythm; others prefer a crisp, confident, or sassy sound, or a name with a connection to a person, place, or memory. Try more than one style and do not assume that a female dog must have a traditionally feminine name.",
-    "Consider how the choice fits ordinary life. It should be pleasant for the household to say, clear enough to distinguish from common cues, and comfortable in public settings. The examples and meanings can help you explore, but they cannot predict how a dog will respond or what a family will prefer over time.",
+    "Consider how the choice fits ordinary life. It should be pleasant for the household to say, clear enough to distinguish from common cues, and comfortable in public settings. The examples and style notes can help you explore, but they cannot predict how a dog will respond or what a family will prefer over time.",
   ],
-  examplesHeading: "Female dog names with meanings",
+  examplesHeading: "Female dog names with style notes",
   examplesIntro:
-    "These examples match the Female quick filter and contain only records marked female. Meanings are reproduced from the local database as brief descriptive prompts.",
+    "These examples match the Female quick filter and contain only records marked female. Style notes are reproduced from the local database as brief descriptive prompts.",
   exampleFilters: { quickFilter: "female" },
   accuracy: [
     "The Female filter returns only records marked female. It excludes male and unisex records; choose Any to include all three gender labels. The life-stage pool stays open unless you select Puppy or add other preferences.",
@@ -761,7 +761,7 @@ export const femaleToolPage: ToolPageDefinition = {
         "You can choose any name you like. If you want to explore beyond this page's preset, switch to Any or browse the main generator.",
     },
     {
-      question: "Are the meanings formal name origins?",
+      question: "Are the style notes formal name origins?",
       answer:
         "The meanings are concise descriptions from the local name database. They are intended as prompts and are not formal etymological research.",
     },
@@ -793,7 +793,20 @@ export function getToolExamples(page: ToolPageDefinition): DogName[] {
     );
   }
 
-  return examples.slice(0, 8);
+  // Balance example tables across genders where the page is not
+  // gender-specific, so puppy/random tables are not all-male.
+  const genders = ["female", "male", "unisex"] as const;
+  const balanced: DogName[] = [];
+  const queues = genders.map((gender) =>
+    examples.filter((name) => name.gender === gender),
+  );
+  while (balanced.length < 8 && queues.some((queue) => queue.length > 0)) {
+    for (const queue of queues) {
+      const next = queue.shift();
+      if (next && balanced.length < 8) balanced.push(next);
+    }
+  }
+  return balanced.length === 8 ? balanced : examples.slice(0, 8);
 }
 
 export function getCompanionExamples(): DogName[] {

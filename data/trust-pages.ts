@@ -48,8 +48,10 @@ const aboutPage: TrustPageDefinition = {
     {
       heading: "How name ideas are curated",
       paragraphs: [
-        "The local name list is organized with short meaning notes and labels used by the filters, including gender, life stage, size, personality, and style. These labels help with browsing; they are not rules about a dog's identity or temperament.",
+        "The local name list is organized with short style notes and labels used by the filters, including gender, life stage, size, personality, and style. These labels help with browsing; they are not rules about a dog's identity or temperament.",
         "Name meanings and associations can vary across languages, sources, and families. Treat short descriptions as inspiration, and check a name's origin independently if that detail matters to you.",
+        "In December 2026 the list was cleaned up after a site audit: two-part compound names were removed, and every result now carries an honest style note describing its feel and fit instead of a claimed meaning. The blog guides were also expanded with real curated name lists so each list post actually contains names.",
+        "Tahir Faheem builds and maintains DogNameGen as part of the Web Master Team's tool websites. He is not a veterinarian or dog trainer, and the site does not give pet-care, health, or training advice; for those questions, ask a qualified professional.",
       ],
     },
   ],
@@ -68,12 +70,12 @@ const aboutPage: TrustPageDefinition = {
     {
       question: "How are names organized in the generator?",
       answer:
-        "Name ideas are stored in a local list with short meaning notes and categories used by the filters, such as life stage, size, personality, and style.",
+        "Name ideas are stored in a local list with short style notes and categories used by the filters, such as life stage, size, personality, and style.",
     },
     {
-      question: "Are the name meanings definitive?",
+      question: "Are the name style notes definitive meanings?",
       answer:
-        "No. Meanings and associations can differ by language and source, so use the notes as inspiration and verify an origin independently when it matters.",
+        "No. The notes describe style and feel, not etymology. Meanings and associations can differ by language and source, so use the notes as inspiration and verify an origin independently when it matters.",
     },
   ],
 };
