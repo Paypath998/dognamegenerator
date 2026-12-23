@@ -48,7 +48,7 @@ export type ToolPageDefinition = {
   faqs: FaqItem[];
 };
 
-const updatedLabel = "Updated December 2026";
+const updatedLabel = "Updated 23 December 2026";
 
 export const puppyToolPage: ToolPageDefinition = {
   key: "puppy",
@@ -58,12 +58,12 @@ export const puppyToolPage: ToolPageDefinition = {
   metaDescription:
     "Use the puppy name generator to explore gentle, playful, and easy-to-call ideas. Filter by size, personality, or style, then save favorites as you decide.",
   heroDescription:
-    "Use this puppy name generator to explore puppy names with filters for size, personality, and style.",
+    "A puppy name generator gives you names tagged for puppies and any age, filtered by size, personality, and style, so you can shortlist before your puppy settles in.",
   initialFilters: { quickFilter: "puppy" },
   updatedLabel,
   overviewHeading: "What the puppy name generator offers",
   overview: [
-    "This puppy name generator brings puppy-stage ideas into one simple place. It starts with the Puppy filter, then lets you refine suggestions by size, personality, and style. Each result includes a short meaning, a life-stage tag, and other details from the local name list, so you can compare choices rather than rely on a name alone.",
+    "This puppy name generator brings puppy-stage ideas into one simple place. It starts with the Puppy filter, then lets you refine suggestions by size, personality, and style. Each result includes a short style note, a life-stage tag, and other details from the local name list, so you can compare choices rather than rely on a name alone.",
     "It is for people preparing for a new puppy, welcoming one home, or helping a family agree on a name. The tool does not decide what a puppy will become or promise how quickly a name will be learned. It offers a starting list; you choose what suits the individual dog and your household.",
   ],
   benefits: [
@@ -77,9 +77,9 @@ export const puppyToolPage: ToolPageDefinition = {
     {
       title: "Compare more than spelling",
       description:
-        "Each result shows a short meaning, personality notes, size, gender, and life stage to help you think about how a name feels.",
+        "Each result shows a short style note, personality notes, size, gender, and life stage to help you think about how a name feels.",
       illustration: "meaning",
-      alt: "Illustration of a name card with meaning and detail marks",
+      alt: "Illustration of a name card with style note and detail marks",
     },
     {
       title: "Try a different direction",
@@ -109,7 +109,7 @@ export const puppyToolPage: ToolPageDefinition = {
     },
     {
       name: "Generate and read the details",
-      text: "Choose Generate Names to see six results. Read each meaning and tag, then say the names in a relaxed voice to hear how they fit your routine.",
+      text: "Choose Generate Names to see six results. Read each style note and tag, then say the names in a relaxed voice to hear how they fit your routine.",
     },
     {
       name: "Save or reroll",
@@ -202,7 +202,7 @@ export const petToolPage: ToolPageDefinition = {
   metaDescription:
     "Try the pet name generator for dog-first ideas and inspiration for cats and small pets. Filter name ideas, compare style notes, and save favorites in your browser.",
   heroDescription:
-    "Use this pet name generator to browse dog-name ideas and compare size, personality, and style.",
+    "A pet name generator browses the same dog-name database with open filters, useful when you want flexible ideas for a dog or another companion.",
   initialFilters: { quickFilter: "any" },
   updatedLabel,
   overviewHeading: "How the pet name generator works",
@@ -223,7 +223,7 @@ export const petToolPage: ToolPageDefinition = {
       description:
         "Results include short style notes and descriptive tags so you can compare the character of each name, not just its letters.",
       illustration: "meaning",
-      alt: "Illustration of a pet name and its short meaning",
+      alt: "Illustration of a pet name and its short style note",
     },
     {
       title: "Browse other-pet prompts",
@@ -253,7 +253,7 @@ export const petToolPage: ToolPageDefinition = {
     },
     {
       name: "Compare the results with your pet",
-      text: "Generate six names, read each short meaning, and consider how the sound fits your pet's household, routines, and the people who will use it.",
+      text: "Generate six names, read each short style note, and consider how the sound fits your pet's household, routines, and the people who will use it.",
     },
     {
       name: "Save, copy, or explore the other-pet section",
@@ -349,7 +349,7 @@ export const randomToolPage: ToolPageDefinition = {
   metaDescription:
     "Use the random dog name generator to discover playful, funny ideas in six-name batches. Adjust style and other filters, save favorites, or reroll for more.",
   heroDescription:
-    "Use this random dog name generator to uncover ideas, then narrow them by size, personality, or style.",
+    "A random dog name generator shows six surprise names at a time; reroll for fresh batches, then narrow by size, personality, or style.",
   initialFilters: { quickFilter: "any", style: "funny" },
   updatedLabel,
   overviewHeading: "What the random dog name generator does",
@@ -400,7 +400,7 @@ export const randomToolPage: ToolPageDefinition = {
     },
     {
       name: "Generate a batch",
-      text: "Choose Generate Names to see six eligible results. Each card includes a meaning and tags so a surprising name still has useful context.",
+      text: "Choose Generate Names to see six eligible results. Each card includes a style note and tags so a surprising name still has useful context.",
     },
     {
       name: "Reroll or save",
@@ -417,11 +417,11 @@ export const randomToolPage: ToolPageDefinition = {
   exampleFilters: { quickFilter: "any", style: "funny" },
   accuracy: [
     "The generator samples only from records that match the selected quick and advanced filters. It can repeat a name after the filtered pool has been used, but it avoids names already shown during the active filter run until that point. Reloading the page starts a new run.",
-    "The Funny style label is a browsing category, not a guarantee that every person will find the name humorous. Humor is personal, and the meaning shown on a card is a short database description. If the style feels wrong, switch it or use Any style and let the next results surprise you.",
+    "The Funny style label is a browsing category, not a guarantee that every person will find the name humorous. Humor is personal, and the style note shown on a card is a short database description. If the style feels wrong, switch it or use Any style and let the next results surprise you.",
   ],
   relationships: [
     "For a more focused search, compare the random page with the general dog name generator, which begins without the funny-style preset. The male, female, and puppy pages offer their own quick-filter starting points while retaining the same core generation behavior.",
-    "A random choice can also be the first stage of a deliberate decision. Save several candidates, then compare their sound, meaning, and fit in your daily routine. The first result is only an option; you remain in control of which name, if any, you choose.",
+    "A random choice can also be the first stage of a deliberate decision. Save several candidates, then compare their sound, style, and fit in your daily routine. The first result is only an option; you remain in control of which name, if any, you choose.",
   ],
   useCases: [
     {
@@ -432,7 +432,7 @@ export const randomToolPage: ToolPageDefinition = {
     {
       title: "Looking for a humorous direction",
       description:
-        "The Funny preset provides a playful starting pool. Review each meaning and decide whether the joke feels comfortable to use in everyday life.",
+        "The Funny preset provides a playful starting pool. Review each style note and decide whether the joke feels comfortable to use in everyday life.",
     },
     {
       title: "Finding a name outside your shortlist",
@@ -493,12 +493,12 @@ export const maleToolPage: ToolPageDefinition = {
   metaDescription:
     "Browse male dog names with style notes, from classic, strong, and tough-sounding ideas to playful picks. Filter by size, personality, or style and save favorites.",
   heroDescription:
-    "Use this male dog name generator to explore male-only names with filters for size, personality, and style.",
+    "A male dog name generator returns only names marked male, filtered by size, personality, and style, with a short style note on every result.",
   initialFilters: { quickFilter: "male" },
   updatedLabel,
   overviewHeading: "How the male dog name generator helps",
   overview: [
-    "This male dog name generator starts with the Male filter selected and returns only database entries marked male. Each result includes a short meaning and descriptive tags, giving you context as you compare classic, strong, tough-sounding, playful, or understated choices. Unisex and female entries are available when you choose Any.",
+    "This male dog name generator starts with the Male filter selected and returns only database entries marked male. Each result includes a short style note and descriptive tags, giving you context as you compare classic, strong, tough-sounding, playful, or understated choices. Unisex and female entries are available when you choose Any.",
     "The page is for anyone choosing a name for a male dog, whether you already have a tone in mind or are still exploring. The filter does not decide what a dog should be called, and a name's category does not define the animal's character. Use the results as a practical shortlist and select a name that feels right to say every day.",
   ],
   benefits: [
@@ -514,7 +514,7 @@ export const maleToolPage: ToolPageDefinition = {
       description:
         "Short descriptions appear with each result. Read them as prompts for a name's feel rather than formal claims about its history.",
       illustration: "meaning",
-      alt: "Illustration of a name meaning beside a dog tag",
+      alt: "Illustration of a name style note beside a dog tag",
     },
     {
       title: "Explore a tone or fit",
@@ -557,7 +557,7 @@ export const maleToolPage: ToolPageDefinition = {
   ],
   examplesHeading: "Male dog names with style notes",
   examplesIntro:
-    "These examples match the Male quick filter and contain only records marked male. The meaning column repeats the database description so the page's examples stay consistent with the generator.",
+    "These examples match the Male quick filter and contain only records marked male. The style-note column repeats the database description so the page's examples stay consistent with the generator.",
   exampleFilters: { quickFilter: "male" },
   accuracy: [
     "The Male quick filter returns only records marked male. It excludes female and unisex records; choose Any to include all three gender labels. Life stage is open unless you select Puppy or adjust another preference.",
@@ -637,13 +637,13 @@ export const femaleToolPage: ToolPageDefinition = {
   metaDescription:
     "Explore female dog names with style notes, from sweet, elegant, or sassy choices to bold, playful ideas. Filter by size, personality, or style and save favorites.",
   heroDescription:
-    "Use this female dog name generator to explore female-only names with filters for size, personality, and style.",
+    "A female dog name generator returns only names marked female, filtered by size, personality, and style, with a short style note on every result.",
   initialFilters: { quickFilter: "female" },
   updatedLabel,
   overviewHeading: "How the female dog name generator helps",
   overview: [
     "This female dog name generator opens with the Female filter selected and returns only database entries marked female. You can browse sweet, elegant, sassy, or playful-sounding ideas, then use size, personality, or style to narrow the results to a more useful shortlist. Unisex and male entries are available when you choose Any.",
-    "Each card includes a short meaning and descriptive tags, but the labels do not determine a dog's personality. The page is for people choosing a name for a female dog and wanting ideas with context. Read the names, say them in your own voice, and save only the ones that feel comfortable for the dog and the household.",
+    "Each card includes a short style note and descriptive tags, but the labels do not determine a dog's personality. The page is for people choosing a name for a female dog and wanting ideas with context. Read the names, say them in your own voice, and save only the ones that feel comfortable for the dog and the household.",
   ],
   benefits: [
     {
@@ -654,7 +654,7 @@ export const femaleToolPage: ToolPageDefinition = {
       alt: "Illustration of a female dog name card",
     },
     {
-      title: "See a short meaning",
+      title: "See a short style note",
       description:
         "Every result includes a concise database description to give each name context while you compare the sound and spelling.",
       illustration: "meaning",
@@ -688,7 +688,7 @@ export const femaleToolPage: ToolPageDefinition = {
     },
     {
       name: "Review the batch",
-      text: "Generate six results and read each short meaning. Say the names aloud in both a quiet and an upbeat voice to see how they feel in use.",
+      text: "Generate six results and read each short style note. Say the names aloud in both a quiet and an upbeat voice to see how they feel in use.",
     },
     {
       name: "Save and compare",
@@ -763,7 +763,7 @@ export const femaleToolPage: ToolPageDefinition = {
     {
       question: "Are the style notes formal name origins?",
       answer:
-        "The meanings are concise descriptions from the local name database. They are intended as prompts and are not formal etymological research.",
+        "The style notes are concise descriptions from the local name database. They are intended as prompts and are not formal etymological research.",
     },
     {
       question: "Can I save several names before deciding?",

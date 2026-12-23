@@ -2,9 +2,9 @@
 
 DogNameGen is a dog-name discovery website with a local name database, filters, and original dog-naming guidance.
 
-Creator: Tahir Faheem. Contact: supportwebmaster899@gmail.com. Last reviewed: December 2026.
+Creator: Tahir Faheem. Contact: supportwebmaster899@gmail.com. Last reviewed: 23 December 2026.
 
-Key facts: the generator is free, needs no sign-up, and favorites are saved in the visitor's browser. The girl and boy name guides each list 45 curated names grouped by style (sweet/strong/stylish and strong/friendly/fun).
+Key facts: the generator is free, needs no sign-up, and favorites are saved in the visitor's browser. The girl and boy name guides each list 45 curated names grouped by style (sweet/strong/stylish and strong/friendly/fun). Twelve further guides list 36 names each. Result cards carry honest style notes, not claimed name meanings.
 
 ## Name generators
 
@@ -12,8 +12,8 @@ Key facts: the generator is free, needs no sign-up, and favorites are saved in t
 - [Puppy Name Generator](https://dognamegenerator.online/puppy-name-generator): Browse names for a puppy and its first days at home.
 - [Pet Name Generator](https://dognamegenerator.online/pet-name-generator): Find flexible ideas for dogs and other companions.
 - [Random Dog Name Generator](https://dognamegenerator.online/random-dog-name-generator): Explore unexpected dog-name ideas.
-- [Male Dog Name Generator](https://dognamegenerator.online/male-dog-name-generator): Browse male dog names by style and meaning.
-- [Female Dog Name Generator](https://dognamegenerator.online/female-dog-name-generator): Browse female dog names by style and meaning.
+- [Male Dog Name Generator](https://dognamegenerator.online/male-dog-name-generator): Browse male-only dog names by size, personality, and style, each with a short style note.
+- [Female Dog Name Generator](https://dognamegenerator.online/female-dog-name-generator): Browse female-only dog names by size, personality, and style, each with a short style note.
 
 ## Blog
 
