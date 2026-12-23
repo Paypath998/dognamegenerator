@@ -54,6 +54,12 @@ export type BlogPost = {
   relatedSlugs: string[];
   sections: BlogPostSection[];
   faqs: [FaqItem, FaqItem, FaqItem];
+  answerBox?: string;
+  dateModified?: string;
+  nameList?: Array<{
+    heading: string;
+    names: Array<{ name: string; note: string }>;
+  }>;
 };
 
 export const blogPosts: BlogPost[] = [
@@ -1023,6 +1029,62 @@ export const blogPosts: BlogPost[] = [
       "cute-dog-names-and-how-to-pick-one",
       "classic-dog-names-that-never-go-out-of-style",
     ],
+    answerBox:
+      "Quick answer: 45 girl dog names below \u2014 15 sweet (Bella, Daisy, Lily), 15 strong (Athena, Freya, Storm) and 15 stylish (Luna, Stella, Violet). Say your favourites aloud and shortlist the ones that feel natural to call every day.",
+    dateModified: "2026-12-23",
+    nameList: [
+      { heading: "Sweet girl dog names", names: [
+        { name: "Bella", note: "Italian for beautiful; soft and familiar." },
+        { name: "Daisy", note: "a cheerful flower name, easy to call." },
+        { name: "Lily", note: "gentle flower name with a light sound." },
+        { name: "Rosie", note: "warm, friendly rose-inspired name." },
+        { name: "Molly", note: "classic, affectionate, two easy syllables." },
+        { name: "Sadie", note: "sweet vintage name that still feels fresh." },
+        { name: "Ruby", note: "short gemstone name with a bright sound." },
+        { name: "Honey", note: "affectionate name for a gentle, golden dog." },
+        { name: "Poppy", note: "lively flower name, bouncy to say." },
+        { name: "Lulu", note: "playful repeated sound, very easy to call." },
+        { name: "Mimi", note: "small, cute name that suits a tiny dog." },
+        { name: "Coco", note: "chic and simple; suits a brown coat." },
+        { name: "Pearl", note: "calm, elegant gemstone name." },
+        { name: "Angel", note: "soft name for a kind, quiet companion." },
+        { name: "Bonnie", note: "Scottish word for pretty; cheerful sound." },
+      ] },
+      { heading: "Strong girl dog names", names: [
+        { name: "Athena", note: "Greek goddess of wisdom and strategy." },
+        { name: "Freya", note: "Norse goddess associated with love and strength." },
+        { name: "Xena", note: "bold warrior-princess name, short and sharp." },
+        { name: "Valkyrie", note: "Norse figure who chose heroes; distinctive." },
+        { name: "Storm", note: "powerful nature name for a fearless dog." },
+        { name: "Raven", note: "dark, intelligent bird; striking and calm." },
+        { name: "Scout", note: "alert, brave name for an exploring dog." },
+        { name: "Harper", note: "modern, confident name with a strong ending." },
+        { name: "Willow", note: "bends without breaking; quiet strength." },
+        { name: "Nova", note: "a star that suddenly shines brighter." },
+        { name: "Phoenix", note: "rises again; symbolic and memorable." },
+        { name: "Sierra", note: "mountain-range name, rugged and pretty." },
+        { name: "Ember", note: "glowing coal; warm but fiery." },
+        { name: "Juno", note: "Roman queen of the gods; short and regal." },
+        { name: "Rogue", note: "independent spirit, for a dog with attitude." },
+      ] },
+      { heading: "Stylish girl dog names", names: [
+        { name: "Luna", note: "Latin for moon; currently very popular." },
+        { name: "Stella", note: "Latin for star; glamorous and clear." },
+        { name: "Chanel", note: "fashion-house name for a pampered dog." },
+        { name: "Audrey", note: "classic Hollywood elegance." },
+        { name: "Violet", note: "refined flower-and-colour name." },
+        { name: "Scarlett", note: "bold colour name with old-Hollywood feel." },
+        { name: "Gigi", note: "chic French-style name, quick to call." },
+        { name: "Cleo", note: "short form linked to Cleopatra; regal." },
+        { name: "Ivy", note: "neat, fashionable plant name." },
+        { name: "Opal", note: "iridescent gemstone, unusual and pretty." },
+        { name: "Fleur", note: "French for flower; soft and stylish." },
+        { name: "Mila", note: "modern, smooth, international sound." },
+        { name: "Zara", note: "sleek name that suits a confident dog." },
+        { name: "Elena", note: "elegant European name, gentle rhythm." },
+        { name: "Bianca", note: "Italian for white; classic and polished." },
+      ] },
+    ],
     sections: [
       {
         heading: "Start with the style you actually like",
@@ -1124,6 +1186,62 @@ export const blogPosts: BlogPost[] = [
     relatedSlugs: [
       "best-names-for-large-dogs",
       "names-for-brave-and-confident-dogs",
+    ],
+    answerBox:
+      "Quick answer: 45 boy dog names below \u2014 15 strong (Max, Rocky, Thor), 15 friendly (Buddy, Charlie, Milo) and 15 fun (Ziggy, Biscuit, Pickle). Say your favourites aloud and shortlist the ones that feel natural to call every day.",
+    dateModified: "2026-12-23",
+    nameList: [
+      { heading: "Strong boy dog names", names: [
+        { name: "Max", note: "short, classic, and unmistakably strong." },
+        { name: "Rocky", note: "tough name made famous by the films." },
+        { name: "Bruno", note: "solid, old-fashioned strength." },
+        { name: "Diesel", note: "powerful engine name for a big dog." },
+        { name: "Tank", note: "heavy and unstoppable; suits a stocky build." },
+        { name: "Thor", note: "Norse god of thunder; short and mighty." },
+        { name: "Atlas", note: "the titan who held up the sky." },
+        { name: "Hunter", note: "alert, outdoorsy, purposeful." },
+        { name: "Rex", note: "Latin for king; a true classic." },
+        { name: "Brutus", note: "Roman name with a heavy, powerful sound." },
+        { name: "Ace", note: "the best card; confident and quick." },
+        { name: "Duke", note: "noble title, dignified and strong." },
+        { name: "Bear", note: "big, brave, and cuddly at the same time." },
+        { name: "Titan", note: "giant of Greek myth; for a large breed." },
+        { name: "Ranger", note: "outdoors protector, steady and brave." },
+      ] },
+      { heading: "Friendly boy dog names", names: [
+        { name: "Buddy", note: "the friendliest name there is." },
+        { name: "Charlie", note: "cheerful classic that suits almost any dog." },
+        { name: "Milo", note: "gentle, modern, and easy to say." },
+        { name: "Teddy", note: "soft toy name for a cuddly dog." },
+        { name: "Archie", note: "warm, slightly cheeky vintage name." },
+        { name: "Benny", note: "friendly short form with a happy sound." },
+        { name: "Leo", note: "lion name, but short and approachable." },
+        { name: "Oliver", note: "polite, classic, and kind-sounding." },
+        { name: "Sammy", note: "relaxed, loyal, everyday companion name." },
+        { name: "Finn", note: "light, friendly, modern name." },
+        { name: "Louie", note: "cheerful name with a wagging-tail feel." },
+        { name: "Hugo", note: "gentle European classic." },
+        { name: "Alfie", note: "sweet, playful, very popular in the UK." },
+        { name: "Buster", note: "energetic and good-natured." },
+        { name: "Chester", note: "old-fashioned, loyal, and warm." },
+      ] },
+      { heading: "Fun boy dog names", names: [
+        { name: "Ziggy", note: "zigzag energy, great for a lively dog." },
+        { name: "Biscuit", note: "cute food name, best for a tan coat." },
+        { name: "Pickle", note: "silly and memorable for a mischievous pup." },
+        { name: "Waffles", note: "funny breakfast name, hard not to smile at." },
+        { name: "Banjo", note: "musical, bouncy, country charm." },
+        { name: "Pepper", note: "spicy name for a speckled or lively dog." },
+        { name: "Noodle", note: "wiggly and goofy; suits a long dog." },
+        { name: "Scooter", note: "fast, fun, always on the move." },
+        { name: "Moose", note: "comically big name, funny on a small dog too." },
+        { name: "Bubbles", note: "light and silly, for a happy-go-lucky dog." },
+        { name: "Gizmo", note: "quirky gadget name for a clever pup." },
+        { name: "Pogo", note: "bouncing energy in four letters." },
+        { name: "Nacho", note: "playful food name with a strong sound." },
+        { name: "Elvis", note: "the King; suits a dog with a big personality." },
+        { name: "Bingo", note: "cheerful call-and-response name kids love." },
+      ] },
     ],
     sections: [
       {

@@ -14,11 +14,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: `${siteUrl}/blog`,
+      lastModified: "2026-12-23",
       changeFrequency: "monthly" as const,
       priority: 0.7,
     },
     ...blogPosts.map((post) => ({
       url: `${siteUrl}/blog/${post.slug}`,
+      lastModified: post.dateModified ?? "2026-12-14",
       changeFrequency: "yearly" as const,
       priority: 0.6,
     })),

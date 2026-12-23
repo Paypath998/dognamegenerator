@@ -58,7 +58,7 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
           description: post.description,
           image: new URL(featuredPhoto.src, siteUrl).toString(),
           datePublished: publishedAt,
-          dateModified: publishedAt,
+          dateModified: post.dateModified ?? publishedAt,
         })}
       />
       <div className="content-width blog-breadcrumbs">
@@ -77,7 +77,7 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
           <p className="blog-summary">{post.summary}</p>
           <p className="blog-byline">
             By Tahir Faheem <span aria-hidden="true">·</span>{" "}
-            <time dateTime={publishedAt}>December 14, 2026</time>
+            {post.dateModified ? (<>Updated <time dateTime={post.dateModified}>December 23, 2026</time></>) : (<time dateTime={publishedAt}>December 14, 2026</time>)}
           </p>
           <figure className="blog-feature-photo">
             <DogPhotoImage
@@ -101,6 +101,26 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
             ))}
           </ul>
         </aside>
+
+        {post.answerBox && (
+          <aside aria-label="Quick answer" className="blog-answer-box">
+            <p>{post.answerBox}</p>
+          </aside>
+        )}
+
+        {post.nameList?.map((group) => (
+          <section className="blog-name-list" key={group.heading}>
+            <h2>{group.heading}</h2>
+            <table className="blog-name-table">
+              <thead><tr><th scope="col">Name</th><th scope="col">Why it works</th></tr></thead>
+              <tbody>
+                {group.names.map((item) => (
+                  <tr key={item.name}><th scope="row">{item.name}</th><td>{item.note}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
+        ))}
 
         <div className="blog-article-body">
           {sections.map((section, index) => {
@@ -158,11 +178,7 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
             <a href="mailto:supportwebmaster899@gmail.com">
               supportwebmaster899@gmail.com
             </a>{" "}
-            or use{" "}
-            <a href="https://api.whatsapp.com/send?phone=923014077533">
-              WhatsApp for development or marketing
-            </a>
-            .
+            with naming questions or corrections.
           </p>
         </aside>
 
@@ -193,7 +209,7 @@ export function getBlogPostMeta(post: BlogPostContent) {
   });
 
   return {
-    title: { absolute: post.title },
+    title: post.title,
     description: post.description,
     alternates: {
       canonical: `/blog/${post.slug}`,
@@ -202,7 +218,7 @@ export function getBlogPostMeta(post: BlogPostContent) {
       ...social.openGraph,
       type: "article" as const,
       publishedTime: publishedAt,
-      modifiedTime: publishedAt,
+      modifiedTime: post.dateModified ?? publishedAt,
       authors: ["Tahir Faheem"],
     },
     twitter: social.twitter,
