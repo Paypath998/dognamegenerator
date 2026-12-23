@@ -21,11 +21,11 @@ export const metadata: Metadata = {
     template: "%s | DogNameGen",
   },
   description:
-    "Browse dog-name ideas with practical filters and original naming guidance. Save favorites in your browser and choose a name that feels right for your companion.",
+    "Browse dog-name ideas with practical filters and original naming guidance. Save favorites in your browser and choose a name that feels right.",
   ...socialMetadata({
     title: "Dog Name Generator | DogNameGen",
     description:
-      "Browse dog-name ideas with practical filters and original naming guidance. Save favorites in your browser and choose a name that feels right for your companion.",
+      "Browse dog-name ideas with practical filters and original naming guidance. Save favorites in your browser and choose a name that feels right.",
     path: "/",
     imageKind: "home",
   }),

@@ -200,7 +200,7 @@ export const petToolPage: ToolPageDefinition = {
   heading: "Pet Name Generator",
   seoTitle: "Pet Name Generator for Dogs and Other Pets",
   metaDescription:
-    "Try the pet name generator for dog-first ideas and inspiration for cats and small pets. Filter name ideas, compare style notes, and save favorites in your browser.",
+    "Try the pet name generator for dog-first ideas and inspiration for cats and small pets. Filter ideas, compare style notes, and save favorites.",
   heroDescription:
     "A pet name generator browses the same dog-name database with open filters, useful when you want flexible ideas for a dog or another companion.",
   initialFilters: { quickFilter: "any" },
@@ -491,7 +491,7 @@ export const maleToolPage: ToolPageDefinition = {
   heading: "Male Dog Name Generator",
   seoTitle: "Male Dog Name Generator: Ideas and Style Notes",
   metaDescription:
-    "Browse male dog names with style notes, from classic, strong, and tough-sounding ideas to playful picks. Filter by size, personality, or style and save favorites.",
+    "Browse male dog names with style notes, from classic and strong ideas to playful picks. Filter by size, personality, or style and save favorites.",
   heroDescription:
     "A male dog name generator returns only names marked male, filtered by size, personality, and style, with a short style note on every result.",
   initialFilters: { quickFilter: "male" },
@@ -635,7 +635,7 @@ export const femaleToolPage: ToolPageDefinition = {
   heading: "Female Dog Name Generator",
   seoTitle: "Female Dog Name Generator: Ideas and Style Notes",
   metaDescription:
-    "Explore female dog names with style notes, from sweet, elegant, or sassy choices to bold, playful ideas. Filter by size, personality, or style and save favorites.",
+    "Explore female dog names with style notes, from sweet and elegant choices to bold, playful ideas. Filter by size, personality, or style and save favorites.",
   heroDescription:
     "A female dog name generator returns only names marked female, filtered by size, personality, and style, with a short style note on every result.",
   initialFilters: { quickFilter: "female" },
