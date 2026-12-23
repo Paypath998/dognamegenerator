@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...TOOL_ROUTES.map((tool) => ({
       url: `${siteUrl}${tool.href}`,
+      lastModified: "2026-12-23",
       changeFrequency: "monthly" as const,
       priority: tool.href === "/" ? 1 : 0.8,
     })),
@@ -26,11 +27,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...trustPageRoutes.map((page) => ({
       url: `${siteUrl}${page.href}`,
+      lastModified: "2026-12-23",
       changeFrequency: "yearly" as const,
       priority: 0.3,
     })),
     {
       url: `${siteUrl}/sitemap`,
+      lastModified: "2026-12-23",
       changeFrequency: "yearly",
       priority: 0.2,
     },

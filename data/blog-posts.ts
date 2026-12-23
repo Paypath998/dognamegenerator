@@ -75,6 +75,30 @@ export const blogPosts: BlogPost[] = [
     answerBox:
       "Quick answer: the best dog name is one your whole household enjoys saying and your dog can learn through kind, consistent practice. Shortlist a few directions, say each name aloud in normal situations, and pick the one that still feels comfortable after the novelty wears off.",
     dateModified: "2026-12-23",
+    nameList: [
+      {
+        heading: "Short and clear to call",
+        names: [
+          { name: "Max", note: "One strong syllable, easy to say across a park." },
+          { name: "Ruby", note: "Bright two-syllable sound with a clear ending." },
+          { name: "Milo", note: "Soft, friendly, and simple for everyone to pronounce." },
+          { name: "Nova", note: "Short and modern, distinct from common commands." },
+          { name: "Bear", note: "Warm and sturdy, one clear syllable." },
+          { name: "Ivy", note: "Gentle nature name that stays easy to call." },
+        ],
+      },
+      {
+        heading: "Warm everyday names",
+        names: [
+          { name: "Daisy", note: "Cheerful and familiar for daily use." },
+          { name: "Teddy", note: "Cuddly feel with a clear two-syllable rhythm." },
+          { name: "Luna", note: "Calm, popular, and easy to say softly." },
+          { name: "Archie", note: "Playful and friendly in tone." },
+          { name: "Rosie", note: "Sweet, warm, and comfortable to repeat." },
+          { name: "Finn", note: "Short, lively, and clear at a distance." },
+        ],
+      },
+    ],
     imageAlt:
       "A cheerful beagle looking attentively toward the camera",
     illustration: "compass",
@@ -181,6 +205,30 @@ export const blogPosts: BlogPost[] = [
     answerBox:
       "Quick answer: gather ideas, test clear sounds aloud, agree on one name as a household, then introduce it with short, patient daily practice. Choose before a busy moment forces the decision, and do not expect a young puppy to understand the word immediately.",
     dateModified: "2026-12-23",
+    nameList: [
+      {
+        heading: "Easy first sounds for a puppy",
+        names: [
+          { name: "Pip", note: "Tiny, bright, and simple to introduce." },
+          { name: "Coco", note: "Repeated sound that is easy to say gently." },
+          { name: "Milo", note: "Soft opening sound, friendly for a young puppy." },
+          { name: "Lola", note: "Clear vowels and an easy rhythm." },
+          { name: "Remy", note: "Light, cheerful, and simple to repeat." },
+          { name: "Nala", note: "Warm two syllables with a soft finish." },
+        ],
+      },
+      {
+        heading: "Names that grow with your puppy",
+        names: [
+          { name: "Atlas", note: "Strong name that suits an adult dog later." },
+          { name: "Willow", note: "Graceful nature name for a grown dog." },
+          { name: "Hugo", note: "Classic, sturdy, and age-proof." },
+          { name: "Maple", note: "Warm nature name that works at any age." },
+          { name: "Otis", note: "Friendly, old-fashioned charm." },
+          { name: "Hazel", note: "Gentle and timeless as your puppy matures." },
+        ],
+      },
+    ],
     imageAlt:
       "A yellow Labrador puppy sitting for a portrait",
     illustration: "puppy",
@@ -1645,6 +1693,30 @@ export const blogPosts: BlogPost[] = [
     answerBox:
       "Quick answer: pick one name your household can all use, introduce it gently, and make brief practice part of ordinary positive moments. The first week is for settling in, not for testing whether the puppy recognises every sound.",
     dateModified: "2026-12-23",
+    nameList: [
+      {
+        heading: "Gentle names for the first week",
+        names: [
+          { name: "Honey", note: "Soft and affectionate for early days at home." },
+          { name: "Sunny", note: "Bright, reassuring tone for a new puppy." },
+          { name: "Maple", note: "Warm and calm to say during routines." },
+          { name: "Willow", note: "Gentle sound that suits quiet bonding time." },
+          { name: "Teddy", note: "Comforting, cuddly feel." },
+          { name: "Rosie", note: "Sweet and easy for the whole household." },
+        ],
+      },
+      {
+        heading: "Short names for daily routines",
+        names: [
+          { name: "Pip", note: "Quick to say during feeding and play." },
+          { name: "June", note: "Calm one-syllable name for gentle calls." },
+          { name: "Milo", note: "Friendly sound for everyday practice." },
+          { name: "Ivy", note: "Soft, short, and clear." },
+          { name: "Finn", note: "Lively and simple to repeat." },
+          { name: "Nova", note: "Distinct sound that stands out from chatter." },
+        ],
+      },
+    ],
     imageAlt:
       "A young Cavalier puppy resting its paws on a soft blanket",
     illustration: "first-week",
@@ -1899,6 +1971,30 @@ export const blogPosts: BlogPost[] = [
     answerBox:
       "Quick answer: an easy-to-call name is comfortable to repeat, clear to pronounce, and distinct from household cues like sit or stay. Pair it with positive attention, but keep the name separate from formal behaviour commands — it is not a training shortcut.",
     dateModified: "2026-12-23",
+    nameList: [
+      {
+        heading: "One-syllable names",
+        names: [
+          { name: "Max", note: "Strong, clear, and hard to mishear." },
+          { name: "Rex", note: "Short and confident sounding." },
+          { name: "Bear", note: "Warm single syllable with a clear start." },
+          { name: "Finn", note: "Bright and quick to call." },
+          { name: "June", note: "Calm, clear, and gentle." },
+          { name: "Scout", note: "Lively name with a crisp ending." },
+        ],
+      },
+      {
+        heading: "Two-syllable names with clear endings",
+        names: [
+          { name: "Ruby", note: "Clear ending that carries well outdoors." },
+          { name: "Milo", note: "Friendly rhythm, easy to repeat." },
+          { name: "Daisy", note: "Cheerful and distinct from commands." },
+          { name: "Archie", note: "Playful with a clear final sound." },
+          { name: "Luna", note: "Soft but still clear at a distance." },
+          { name: "Teddy", note: "Warm two syllables, comfortable to call." },
+        ],
+      },
+    ],
     imageAlt:
       "Two dogs responding to each other during outdoor play",
     illustration: "calling",
@@ -2600,6 +2696,30 @@ export const blogPosts: BlogPost[] = [
     answerBox:
       "Quick answer: you can keep an adopted dog's name or choose a new one — both can be reasonable. Consider whether the dog knows and responds comfortably to the current sound, then introduce any change patiently and consistently with kind attention.",
     dateModified: "2026-12-23",
+    nameList: [
+      {
+        heading: "Fresh-start names",
+        names: [
+          { name: "Hope", note: "A hopeful name for a new chapter together." },
+          { name: "Sunny", note: "Bright name that marks a fresh beginning." },
+          { name: "Nova", note: "New-star feel for a new home." },
+          { name: "Chance", note: "A gentle nod to a second chance." },
+          { name: "Joy", note: "Simple, happy, and easy to introduce." },
+          { name: "River", note: "Calm nature name for a settled new life." },
+        ],
+      },
+      {
+        heading: "Names with a similar sound to common shelter names",
+        names: [
+          { name: "Stella", note: "Similar ending to Bella, so the change is gentle." },
+          { name: "Rudy", note: "Close in sound to Buddy." },
+          { name: "Jax", note: "Short step from Max." },
+          { name: "Maisie", note: "Echoes Daisy while feeling new." },
+          { name: "Rocco", note: "Near Rocky, with a fresh feel." },
+          { name: "Lola", note: "Similar rhythm to Luna." },
+        ],
+      },
+    ],
     imageAlt:
       "A friendly adopted dog resting in a welcoming home",
     illustration: "adopted",
@@ -2705,6 +2825,30 @@ export const blogPosts: BlogPost[] = [
     answerBox:
       "Quick answer: test a name before settling — check its sound, spelling, nicknames, similarity to household cues, and how comfortable you feel calling it in public. A short practical review prevents most naming regrets.",
     dateModified: "2026-12-23",
+    nameList: [
+      {
+        heading: "Clear names that avoid command confusion",
+        names: [
+          { name: "Milo", note: "Distinct from sit, stay, and no." },
+          { name: "Ruby", note: "Clear sound that will not blur with commands." },
+          { name: "Finn", note: "Short and separate from everyday cues." },
+          { name: "Nova", note: "Distinct opening sound, easy to recognise." },
+          { name: "Hazel", note: "Two clear syllables, unlike common cues." },
+          { name: "Otis", note: "Friendly and clearly different from commands." },
+        ],
+      },
+      {
+        heading: "Names to test carefully before choosing",
+        names: [
+          { name: "Kit", note: "Can sound like sit; test it during training." },
+          { name: "Bo", note: "Can blur with no; check how it sounds aloud." },
+          { name: "Ray", note: "Rhymes with stay; test recall carefully." },
+          { name: "Faye", note: "Close to stay in some accents." },
+          { name: "Joe", note: "Can sound like no when called quickly." },
+          { name: "Sid", note: "Near sit; make sure your dog can tell them apart." },
+        ],
+      },
+    ],
     imageAlt:
       "A joyful dog greeting a person at home",
     illustration: "checklist",
