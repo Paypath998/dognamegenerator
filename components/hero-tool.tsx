@@ -187,10 +187,7 @@ export function HeroTool({
   const photoCategory = getPhotoCategory(filters.quickFilter);
 
   useEffect(() => {
-    if (
-      results.length === 0 ||
-      !window.matchMedia("(max-width: 700px)").matches
-    ) {
+    if (results.length === 0) {
       return;
     }
 

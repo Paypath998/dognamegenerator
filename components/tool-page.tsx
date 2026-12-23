@@ -128,6 +128,17 @@ export function ToolPage({ page }: { page: ToolPageDefinition }) {
         >
           <h2 id={`${page.key}-examples-title`}>{page.examplesHeading}</h2>
           <p>{page.examplesIntro}</p>
+          <p>
+            For curated lists, see our{" "}
+            <Link href="/blog/girl-dog-names-sweet-strong-and-stylish-ideas">
+              girl dog names list
+            </Link>{" "}
+            and{" "}
+            <Link href="/blog/how-long-should-a-dog-name-be">
+              how long a dog name should be
+            </Link>
+            .
+          </p>
           <div
             aria-label={`${page.examplesHeading} table`}
             className="tool-table-scroll"
@@ -139,7 +150,7 @@ export function ToolPage({ page }: { page: ToolPageDefinition }) {
               <thead>
                 <tr>
                   <th scope="col">Name</th>
-                  <th scope="col">Meaning</th>
+                  <th scope="col">Style note</th>
                   <th scope="col">Gender</th>
                   <th scope="col">Life stage</th>
                 </tr>

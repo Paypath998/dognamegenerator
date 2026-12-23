@@ -48,26 +48,34 @@ export default function BlogIndexPage() {
           <div className="blog-card-grid">
             {blogPosts.map((post) => (
               <article className="blog-card" key={post.slug}>
-                <Link
-                  aria-label={`Read ${post.title}`}
-                  className="blog-card-photo"
-                  href={`/blog/${post.slug}`}
-                >
+                <div className="blog-card-photo">
                   <DogPhotoImage
                     photo={blogFeaturedPhotos[post.slug]}
                     sizes="(max-width: 700px) 100vw, 33vw"
                   />
-                </Link>
+                </div>
                 <h3>
                   <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                 </h3>
+                <p className="blog-card-meta">
+                  By Tahir Faheem ·{" "}
+                  <time dateTime={post.dateModified ?? "2026-12-14"}>
+                    {new Date(
+                      `${post.dateModified ?? "2026-12-14"}T00:00:00`,
+                    ).toLocaleDateString("en-GB", {
+                      day: "numeric",
+                      month: "long",
+                      year: "numeric",
+                    })}
+                  </time>
+                </p>
                 <p>{post.excerpt}</p>
                 <Link
                   aria-label={`Read ${post.title}`}
                   className="blog-card-link"
                   href={`/blog/${post.slug}`}
                 >
-                  Read the guide
+                  Read: {post.title}
                 </Link>
               </article>
             ))}
