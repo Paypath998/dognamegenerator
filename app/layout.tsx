@@ -16,6 +16,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://dognamegenerator.online"),
+  applicationName: "Dog Name Generator",
   title: {
     default: "Dog Name Generator | DogNameGen",
     template: "%s | DogNameGen",

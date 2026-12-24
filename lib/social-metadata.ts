@@ -30,7 +30,7 @@ export function socialMetadata({
   return {
     openGraph: {
       type,
-      siteName: "DogNameGen",
+      siteName: "Dog Name Generator",
       title,
       description,
       url: `${SITE_URL}${path}`,
