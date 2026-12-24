@@ -28,7 +28,8 @@ export function websiteSchema(): JsonLdValue {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "DogNameGen",
+    name: "Dog Name Generator",
+    alternateName: "DogNameGen",
     url: siteUrl,
   };
 }
@@ -37,7 +38,8 @@ export function organizationSchema(): JsonLdValue {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "DogNameGen",
+    name: "Dog Name Generator",
+    alternateName: "DogNameGen",
     url: siteUrl,
     logo: `${siteUrl}/icon-512.png`,
     email: "supportwebmaster899@gmail.com",
@@ -176,7 +178,8 @@ export function blogPostingSchema({
     },
     publisher: {
       "@type": "Organization",
-      name: "DogNameGen",
+      name: "Dog Name Generator",
+      alternateName: "DogNameGen",
       url: siteUrl,
       logo: {
         "@type": "ImageObject",

@@ -20,7 +20,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="content-width header-inner">
-        <Link aria-label="DogNameGen home" className="brand" href="/">
+        <Link aria-label="Dog Name Generator (DogNameGen) home" className="brand" href="/">
           <span className="paw-mark">
             <PawMark />
           </span>

@@ -33,7 +33,7 @@ export function SiteFooter() {
       <div className="content-width footer-inner">
         <div className="footer-main">
           <div className="footer-brand">
-            <Link aria-label="DogNameGen home" className="brand" href="/">
+            <Link aria-label="Dog Name Generator (DogNameGen) home" className="brand" href="/">
               <span className="paw-mark">
                 <PawMark />
               </span>
