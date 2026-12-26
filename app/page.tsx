@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   ...socialMetadata({
-    title: "Dog Name Generator | DogNameGen",
+    title: "Dog Name Generator",
     description: homepageDescription,
     path: "/",
     imageKind: "home",

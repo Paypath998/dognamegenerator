@@ -33,14 +33,14 @@ export function SiteFooter() {
       <div className="content-width footer-inner">
         <div className="footer-main">
           <div className="footer-brand">
-            <Link aria-label="Dog Name Generator (DogNameGen) home" className="brand" href="/">
+            <Link aria-label="Dog Name Generator home" className="brand" href="/">
               <span className="paw-mark">
                 <PawMark />
               </span>
               <span className="brand-wordmark">
                 <span>Dog</span>
                 <span>Name</span>
-                <span>Gen</span>
+                <span>Generator</span>
               </span>
             </Link>
             <p>Thoughtful name ideas for your companion</p>
@@ -130,7 +130,7 @@ export function SiteFooter() {
               WhatsApp: +92 301 4077533
             </a>
           </p>
-          <p>© 2026 DogNameGen</p>
+          <p>© 2026 Dog Name Generator</p>
         </div>
       </div>
     </footer>

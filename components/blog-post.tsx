@@ -92,6 +92,10 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
         <aside aria-label="Related name tools" className="blog-tool-box">
           <h2>Explore related name tools</h2>
           <p>{post.toolsIntro}</p>
+          <p>
+            Start with the main <Link href="/">Dog Name Generator</Link> to
+            generate and compare names for your dog.
+          </p>
           <ul>
             {post.toolLinks.map((tool) => (
               <li key={tool.href}>
@@ -169,7 +173,7 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
         <aside aria-labelledby="author-title" className="blog-author-box">
           <h2 id="author-title">About the author</h2>
           <p>
-            Tahir Faheem writes practical dog-naming guidance for DogNameGen.
+            Tahir Faheem writes practical dog-naming guidance for the Dog Name Generator.
             He focuses on clear, original advice that helps owners make a
             thoughtful choice for their companion.
           </p>
@@ -191,7 +195,7 @@ export function BlogPostPage({ post }: { post: BlogPostContent }) {
             </p>
           </div>
           <Link className="blog-primary-link" href="/">
-            Explore dog names
+            Dog Name Generator
           </Link>
         </aside>
       </article>
