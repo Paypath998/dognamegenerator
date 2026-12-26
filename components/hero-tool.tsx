@@ -152,7 +152,7 @@ function getPhotoCategory(filter?: QuickFilter) {
 
 export function HeroTool({
   heading = "Dog Name Generator",
-  description = "Use this dog name generator to explore names for your dog with simple filters for gender, puppy stage, size, personality, and style.",
+  description = "The Dog Name Generator is a free tool that helps you find a name for your dog using filters for gender, puppy stage, size, personality, and style.",
   initialFilters,
   pageKey = "home",
 }: HeroToolProps) {
@@ -323,9 +323,21 @@ export function HeroTool({
           <div className="hero-tool-grid">
             <div className="generator-device">
               <div className="hero-tool-copy">
-                <p className="hero-eyebrow">DOGNAMEGEN</p>
+                <p className="hero-eyebrow">DOG NAME GENERATOR</p>
                 <h1 id={titleId}>{heading}</h1>
                 <p className="hero-tool-description">{description}</p>
+                {heading === "Dog Name Generator" ? (
+                  <p className="hero-tool-description">
+                    <strong>Quick answer:</strong> choose a starting point
+                    below, generate names, save your favorites, and try them
+                    aloud before deciding. No sign-up is needed.
+                  </p>
+                ) : (
+                  <p className="hero-tool-description">
+                    Start from the main <a href="/">Dog Name Generator</a> to
+                    compare every name style in one place.
+                  </p>
+                )}
                 <fieldset className="quick-filter-fieldset">
                   <legend>Choose a starting point</legend>
                   <div className="quick-filter-list">

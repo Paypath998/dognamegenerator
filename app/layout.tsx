@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://dognamegenerator.online"),
   applicationName: "Dog Name Generator",
   title: {
-    default: "Dog Name Generator | DogNameGen",
-    template: "%s | DogNameGen",
+    default: "Dog Name Generator",
+    template: "%s | Dog Name Generator",
   },
   description:
     "Browse dog-name ideas with practical filters and original naming guidance. Save favorites in your browser and choose a name that feels right.",
   ...socialMetadata({
-    title: "Dog Name Generator | DogNameGen",
+    title: "Dog Name Generator",
     description:
       "Browse dog-name ideas with practical filters and original naming guidance. Save favorites in your browser and choose a name that feels right.",
     path: "/",

@@ -25,7 +25,7 @@ export function socialMetadata({
   type = "website",
 }: SocialMetadataOptions): Pick<Metadata, "openGraph" | "twitter"> {
   const image = `${SITE_URL}/og/${imageKind}`;
-  const imageAlt = `${title} — DogNameGen`;
+  const imageAlt = `${title} — Dog Name Generator`;
 
   return {
     openGraph: {

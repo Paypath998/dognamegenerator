@@ -20,14 +20,14 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="content-width header-inner">
-        <Link aria-label="Dog Name Generator (DogNameGen) home" className="brand" href="/">
+        <Link aria-label="Dog Name Generator home" className="brand" href="/">
           <span className="paw-mark">
             <PawMark />
           </span>
           <span className="brand-wordmark">
             <span>Dog</span>
             <span>Name</span>
-            <span>Gen</span>
+            <span>Generator</span>
           </span>
         </Link>
         <nav aria-label="Primary navigation" className="primary-nav">

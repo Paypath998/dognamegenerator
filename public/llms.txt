@@ -1,8 +1,8 @@
-# DogNameGen
+# Dog Name Generator
 
-DogNameGen is a dog-name discovery website with a local name database, filters, and original dog-naming guidance.
+The Dog Name Generator is a free dog-name discovery website with a local name database, filters, and original dog-naming guidance.
 
-Creator: Tahir Faheem. Contact: supportwebmaster899@gmail.com. Last reviewed: 23 December 2026.
+Creator: Tahir Faheem. Contact: supportwebmaster899@gmail.com. Last reviewed: 26 December 2026.
 
 Key facts: the generator is free, needs no sign-up, and favorites are saved in the visitor's browser. The girl and boy name guides each list 45 curated names grouped by style (sweet/strong/stylish and strong/friendly/fun). Twelve further guides list 36 names each. Result cards carry honest style notes, not claimed name meanings.
 
@@ -46,7 +46,7 @@ Key facts: the generator is free, needs no sign-up, and favorites are saved in t
 
 ## About and site information
 
-- [About Us](https://dognamegenerator.online/about): Learn who runs DogNameGen and how its name ideas are organized.
+- [About Us](https://dognamegenerator.online/about): Learn who runs the Dog Name Generator and how its name ideas are organized.
 - [Contact Us](https://dognamegenerator.online/contact): Contact supportwebmaster899@gmail.com.
 - [Privacy Policy](https://dognamegenerator.online/privacy-policy): Browser storage and current analytics and advertising practices.
 - [Terms of Use](https://dognamegenerator.online/terms): Terms for using name suggestions and site content.
